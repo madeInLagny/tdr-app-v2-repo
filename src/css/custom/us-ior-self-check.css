@@ -1,0 +1,268 @@
+.ior-main {
+	max-width: 1040px;
+}
+
+.ior-intro {
+	max-width: 850px;
+	padding: 2rem 0 1.5rem;
+}
+
+.ior-intro h1 {
+	line-height: 1.12;
+}
+
+.ior-effective-date,
+.ior-privacy-note {
+	border-left: 4px solid var(--lightSamaritan);
+	background: rgba(255, 255, 255, 0.08);
+	padding: 0.85rem 1rem;
+	border-radius: 0.25rem;
+}
+
+.ior-layout {
+	max-width: 850px;
+}
+
+.ior-tool-card {
+	background: #fff;
+	color: var(--darkSamaritan);
+	border-radius: 0.75rem;
+	padding: clamp(1.25rem, 4vw, 2.5rem);
+	box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+.ior-progress {
+	margin-bottom: 2rem;
+}
+
+.ior-progress-label {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	font-weight: 600;
+	margin-bottom: 0.5rem;
+}
+
+.ior-progress-track {
+	height: 0.45rem;
+	background: #e8eee9;
+	border-radius: 1rem;
+	overflow: hidden;
+}
+
+.ior-progress-fill {
+	width: 25%;
+	height: 100%;
+	background: var(--samaritan);
+	transition: width 180ms ease;
+}
+
+.ior-step h2,
+.ior-results h2 {
+	color: var(--darkSamaritan);
+	font-size: 1.6rem;
+	margin-bottom: 1.5rem;
+}
+
+.ior-question {
+	border: 0;
+	padding: 0;
+	margin: 0 0 1.5rem;
+	min-width: 0;
+}
+
+.ior-question legend {
+	font-weight: 700;
+	color: var(--darkSamaritan);
+	margin-bottom: 0.8rem;
+}
+
+.ior-option {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.65rem;
+	margin: 0.5rem 0;
+	padding: 0.75rem 0.85rem;
+	border: 1px solid #d5ded8;
+	border-radius: 0.35rem;
+	cursor: pointer;
+}
+
+.ior-option:has(input:checked) {
+	border-color: var(--samaritan);
+	background: rgba(57, 127, 92, 0.08);
+}
+
+.ior-option input {
+	margin-top: 0.25rem;
+	accent-color: var(--samaritan);
+}
+
+.ior-help,
+.ior-note {
+	color: #4d5c54;
+	font-size: 0.95rem;
+}
+
+.ior-controls,
+.ior-result-buttons {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 1.5rem;
+}
+
+.ior-controls .button,
+.ior-result-buttons .button {
+	margin: 0;
+}
+
+.ior-error {
+	color: #8d1d1d;
+	font-weight: 600;
+	margin-top: 0.75rem;
+}
+
+.ior-results {
+	border-top: 1px solid #d5ded8;
+	margin-top: 1.5rem;
+	padding-top: 1.5rem;
+}
+
+.ior-result-eyebrow {
+	color: #4d5c54;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	font-size: 0.8rem;
+}
+
+.ior-result-action {
+	padding: 1rem;
+	margin: 1rem 0 1.5rem;
+	border-radius: 0.4rem;
+	background: #eef5f0;
+}
+
+.ior-summary-list {
+	display: grid;
+	grid-template-columns: minmax(160px, 0.8fr) 1.2fr;
+	gap: 0.5rem 1rem;
+}
+
+.ior-summary-list dt {
+	font-weight: 700;
+}
+
+.ior-summary-list dd {
+	margin: 0;
+}
+
+.ior-summary-date {
+	color: #4d5c54;
+	font-size: 0.9rem;
+	margin-top: 1.25rem;
+}
+
+.ior-cta {
+	border-top: 1px solid #d5ded8;
+	margin-top: 1.5rem;
+	padding-top: 1.5rem;
+}
+
+.ior-cta h3 {
+	color: var(--darkSamaritan);
+}
+
+.ior-text-button {
+	border: 0;
+	background: transparent;
+	color: var(--darkSamaritan);
+	text-decoration: underline;
+	padding: 0.6rem;
+	cursor: pointer;
+}
+
+.ior-records,
+.ior-disclaimer,
+.ior-privacy-note {
+	max-width: 850px;
+	margin-top: 1.5rem;
+}
+
+.ior-records {
+	background: #fff;
+	color: var(--darkSamaritan);
+	border-radius: 0.5rem;
+	padding: 1rem 1.25rem;
+}
+
+.ior-records summary {
+	font-size: 1.1rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.ior-records-content {
+	padding-top: 1rem;
+}
+
+.ior-disclaimer {
+	border: 1px solid rgba(255, 255, 255, 0.28);
+	border-radius: 0.5rem;
+	padding: 1.25rem;
+}
+
+.ior-disclaimer h2 {
+	font-size: 1.25rem;
+}
+
+.ior-disclaimer a,
+.ior-records a {
+	text-decoration: underline;
+}
+
+.ior-privacy-note {
+	margin-bottom: 2rem;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+@media (max-width: 575px) {
+	.ior-progress-label {
+		flex-direction: column;
+		gap: 0.15rem;
+	}
+
+	.ior-summary-list {
+		grid-template-columns: 1fr;
+		gap: 0.1rem;
+	}
+
+	.ior-summary-list dd {
+		margin-bottom: 0.65rem;
+	}
+}
+
+@media print {
+	body.printing-summary * {
+		visibility: hidden !important;
+	}
+
+	body.printing-summary #printableSummary,
+	body.printing-summary #printableSummary * {
+		visibility: visible !important;
+	}
+
+	body.printing-summary #printableSummary {
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: 100%;
+		color: #111;
+		padding: 1rem;
+	}
+}

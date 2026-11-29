@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<!-- Lang is required by Cookie Consent -->
+<html dir="ltr" lang="${{ index.language }}$" xmlns:og="http://opengraphprotocol.org/schema/">
+
+<head>
+	@@include('src/blocks/head/cookieConsent/headScript.html')
+
+	@@include('src/blocks/head/metatags.html', {
+	"OGImage":"https://tradedutyrefund.com/images/OGImages/duty-refund-questionnaire-US.jpg",
+	"description": "${{us-ior-self-check.description}}$",
+	"title": "${{us-ior-self-check.title}}$",
+	"path": "${{us-ior-self-check.path}}$"
+	})
+
+	@@include('src/blocks/head/cssImports.html')
+	<link rel="stylesheet" href="./css/custom/samaritan.css">
+	<link rel="stylesheet" href="./css/custom/us-ior-self-check.css">
+</head>
+
+<body class="stretched samaritan-bg">
+	<div id="wrapper">
+		@@include('src/blocks/header.html',{"text-color":"white",
+		"header-bg":"var(--samaritan)",
+		"submenu-bg":"var(--darkSamaritan)",
+		"menu-text-hover":"white"
+		})
+
+		<section id="content">
+			<div class="content-wrap">
+				<main class="container ior-main">
+					<header class="ior-intro">
+						<p class="text-lightSamaritan mb-2">U.S. Importer of Record self-check</p>
+						<h1 class="display-4 fw-normal">Could you qualify as a U.S. Importer of Record?</h1>
+						<p class="lead">Answer a few questions for a preliminary indication under CBP's Interim Final Rule, effective January 5, 2027. Your answers stay in this browser.</p>
+						<div class="ior-effective-date"><strong>Effective date:</strong> January 5, 2027</div>
+					</header>
+
+					<div class="ior-layout">
+						<div class="ior-tool-card">
+							<div class="ior-progress" aria-live="polite">
+								<div class="ior-progress-label"><span id="stepLabel">Step 1</span><span id="stepTitle">Importer type</span></div>
+								<div class="ior-progress-track" role="progressbar" aria-label="Self-check progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1">
+									<div id="progressFill" class="ior-progress-fill"></div>
+								</div>
+							</div>
+
+							<form id="iorCheckForm" novalidate>
+								<section class="ior-step" data-step="type" aria-labelledby="typeHeading">
+									<h2 id="typeHeading">1. Importer type</h2>
+									<fieldset class="ior-question">
+										<legend>Are you importing as an individual or as a business/legal entity?</legend>
+										<label class="ior-option"><input type="radio" name="importerType" value="individual"><span>Individual</span></label>
+										<label class="ior-option"><input type="radio" name="importerType" value="entity"><span>Business / legal entity</span></label>
+									</fieldset>
+									<fieldset class="ior-question ior-conditional" id="individualQuestion" hidden>
+										<legend>Are you a U.S. citizen or Lawful Permanent Resident (LPR)?</legend>
+										<label class="ior-option"><input type="radio" name="individualStatus" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="individualStatus" value="no"><span>No</span></label>
+									</fieldset>
+								</section>
+
+								<section class="ior-step" data-step="organization" aria-labelledby="organizationHeading" hidden>
+									<h2 id="organizationHeading">2. U.S. organization and location</h2>
+									<fieldset class="ior-question">
+										<legend>Is the entity organized under the laws of a U.S. state or territory?</legend>
+										<label class="ior-option"><input type="radio" name="organizedInUs" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="organizedInUs" value="no"><span>No</span></label>
+									</fieldset>
+									<fieldset class="ior-question">
+										<legend>Is the entity physically located in the United States?</legend>
+										<label class="ior-option"><input type="radio" name="locatedInUs" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="locatedInUs" value="no"><span>No</span></label>
+									</fieldset>
+								</section>
+
+								<section class="ior-step" data-step="qualification" aria-labelledby="qualificationHeading" hidden>
+									<h2 id="qualificationHeading">3. Ownership and U.S. real property</h2>
+									<fieldset class="ior-question">
+										<legend>Do U.S. citizens or LPRs who exercise control hold at least 51% of the entity's beneficial ownership?</legend>
+										<p class="ior-help">If the ownership-share calculation and the count of qualifying owners point to different answers, select “Split or unclear” for broker review.</p>
+										<label class="ior-option"><input type="radio" name="ownershipTest" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="ownershipTest" value="no"><span>No</span></label>
+										<label class="ior-option"><input type="radio" name="ownershipTest" value="unclear"><span>Split or unclear — broker review needed</span></label>
+									</fieldset>
+									<fieldset class="ior-question">
+										<legend>Does the entity directly own unencumbered U.S. real property worth at least the greater of $20 million or 100% of its prior-year entered value?</legend>
+										<label class="ior-option"><input type="radio" name="propertyTest" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="propertyTest" value="no"><span>No</span></label>
+										<label class="ior-option"><input type="radio" name="propertyTest" value="unclear"><span>Unsure</span></label>
+									</fieldset>
+									<p class="ior-note">A U.S. state of formation or U.S. EIN alone does not establish that a foreign-owned entity meets the ownership or property criteria.</p>
+								</section>
+
+								<section class="ior-step" data-step="filing" aria-labelledby="filingHeading" hidden>
+									<h2 id="filingHeading">4. Filing and customs broker setup</h2>
+									<fieldset class="ior-question">
+										<legend>Who is named as the Importer of Record on your CBP Form 7501?</legend>
+										<label class="ior-option"><input type="radio" name="form7501Ior" value="self"><span>You / your entity</span></label>
+										<label class="ior-option"><input type="radio" name="form7501Ior" value="other"><span>Another party</span></label>
+										<label class="ior-option"><input type="radio" name="form7501Ior" value="unknown"><span>Not sure / no recent entry to check</span></label>
+									</fieldset>
+									<fieldset class="ior-question">
+										<legend>Is the importer CTPAT-validated?</legend>
+										<label class="ior-option"><input type="radio" name="importerCtpat" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="importerCtpat" value="no"><span>No</span></label>
+										<label class="ior-option"><input type="radio" name="importerCtpat" value="unknown"><span>Not sure</span></label>
+									</fieldset>
+									<fieldset class="ior-question">
+										<legend>Is your licensed customs broker CTPAT-validated?</legend>
+										<label class="ior-option"><input type="radio" name="brokerCtpat" value="yes"><span>Yes</span></label>
+										<label class="ior-option"><input type="radio" name="brokerCtpat" value="no"><span>No</span></label>
+										<label class="ior-option"><input type="radio" name="brokerCtpat" value="unknown"><span>Not sure / I do not have a broker</span></label>
+									</fieldset>
+									<p class="ior-note">Confirm the applicable entry and broker requirements with a licensed customs broker; this self-check does not determine filing eligibility.</p>
+								</section>
+
+								<div id="formError" class="ior-error" role="alert" hidden>Please answer each question on this step before continuing.</div>
+								<div class="ior-controls">
+									<button class="button button-rounded button-light" id="backButton" type="button" hidden>Back</button>
+									<button class="button button-rounded" id="nextButton" type="button">Continue</button>
+								</div>
+							</form>
+
+							<section id="iorResults" class="ior-results" aria-live="polite" hidden>
+								<div id="printableSummary">
+									<p class="ior-result-eyebrow">Preliminary self-check result</p>
+									<h2 id="resultTitle"></h2>
+									<p id="resultDescription"></p>
+									<div id="resultAction" class="ior-result-action"></div>
+									<h3>Broker discussion summary</h3>
+									<dl id="answerSummary" class="ior-summary-list"></dl>
+									<p class="ior-summary-date">Prepared in your browser. Effective date referenced: January 5, 2027.</p>
+								</div>
+								<div class="ior-result-buttons">
+									<button id="downloadButton" class="button button-rounded" type="button">Download summary</button>
+									<button id="printButton" class="button button-rounded button-light" type="button">Print summary</button>
+									<button id="restartButton" class="ior-text-button" type="button">Start over</button>
+								</div>
+								<div class="ior-cta" id="resultCta"></div>
+							</section>
+						</div>
+					</div>
+
+					<details class="ior-records">
+						<summary>Records to prepare for your customs broker</summary>
+						<div class="ior-records-content">
+							<p>Gather records relevant to your circumstances. Examples to discuss with your broker include:</p>
+							<ul>
+								<li>Proof of U.S. citizenship or Lawful Permanent Resident status</li>
+								<li>Corporate charters and other formation documents</li>
+								<li>Financial statements</li>
+								<li>Purchase receipts</li>
+								<li>Documents of title</li>
+							</ul>
+							<p>See <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-111/section-111.29" target="_blank" rel="noopener noreferrer">19 CFR 111.29(a)(2)</a> and ask a licensed customs broker which records apply to your filing.</p>
+						</div>
+					</details>
+
+					<aside class="ior-disclaimer">
+						<h2>Important disclaimer</h2>
+						<p>This tool provides an educational, preliminary status to support discussions with a licensed customs broker. It is not legal advice, does not guarantee acceptance as an Importer of Record, and does not replace review of the rule or your documents. Final determinations rest with U.S. Customs and Border Protection (CBP). Consult the applicable requirements in <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-110" target="_blank" rel="noopener noreferrer">19 CFR Part 110</a> and <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-111" target="_blank" rel="noopener noreferrer">19 CFR Part 111</a>, including any later amendments or guidance.</p>
+					</aside>
+
+					<div class="ior-privacy-note"><strong>Privacy:</strong> Your selections are held only in this page's browser memory to generate your result. They are not submitted to TDR or saved to a database. Refreshing or closing the page clears them.</div>
+				</main>
+			</div>
+		</section>
+
+		@@include('src/blocks/footer.html',{
+		"bg-color":"var(--primary)","text-color":"var(--lightPrimary)"
+		})
+	</div>
+
+	@@include('src/blocks/head/cookieConsent/cookieConsentScript.html')
+	@@include('src/blocks/contactRequest.html')
+	@@include('src/blocks/URLCampaignLogger.html')
+	@@include('src/blocks/linkedInInsideTag.html')
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="js/custom/us-ior-self-check.js"></script>
+</body>
+
+</html>
