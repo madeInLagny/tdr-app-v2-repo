@@ -88,6 +88,10 @@
       overflow: auto;
     }
 
+    .table-orientation-note {
+      display: none;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
@@ -338,6 +342,12 @@
         min-width: 200px;
       }
     }
+
+    @media (max-width: 767px) and (orientation: portrait) {
+      .table-orientation-note {
+        display: block;
+      }
+    }
   </style>
   <link rel="stylesheet" href="./css/custom/samaritan.css">
 </head>
@@ -361,6 +371,9 @@
       </section>
 
       <div class="card">
+        <div class="alert alert-info table-orientation-note" role="alert">
+          For a better experience, view this table in landscape orientation.
+        </div>
         <div class="wrap">
           <table>
             <thead>
