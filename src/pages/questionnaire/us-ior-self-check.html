@@ -123,7 +123,7 @@
 
 							<section id="iorResults" class="ior-results" aria-live="polite" hidden>
 								<div id="printableSummary">
-									<p class="ior-result-eyebrow">Preliminary self-check result</p>
+									<p class="ior-result-eyebrow">Likely status based on your answers</p>
 									<h2 id="resultTitle"></h2>
 									<p id="resultDescription"></p>
 									<div id="resultAction" class="ior-result-action"></div>
@@ -135,6 +135,12 @@
 									<button id="downloadButton" class="button button-rounded" type="button">Download summary</button>
 									<button id="printButton" class="button button-rounded button-light" type="button">Print summary</button>
 									<button id="restartButton" class="ior-text-button" type="button">Start over</button>
+								</div>
+								<div class="ior-share-result">
+									<h3>Share your result with TDR</h3>
+									<p>Would you like TDR to review your answers? We can add your assessment to the contact form so you don’t have to re-enter it. Nothing is sent until you review and submit that form.</p>
+									<button id="shareResultButton" class="button button-rounded" type="button">Continue to contact form with my assessment</button>
+									<p id="shareResultError" class="ior-error" role="alert" hidden></p>
 								</div>
 								<div class="ior-cta" id="resultCta"></div>
 							</section>
@@ -161,7 +167,7 @@
 						<p>This tool provides an educational, preliminary status to support discussions with a licensed customs broker. It is not legal advice, does not guarantee acceptance as an Importer of Record, and does not replace review of the rule or your documents. Final determinations rest with U.S. Customs and Border Protection (CBP). Consult the applicable requirements in <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-110" target="_blank" rel="noopener noreferrer">19 CFR Part 110</a> and <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-111" target="_blank" rel="noopener noreferrer">19 CFR Part 111</a>, including any later amendments or guidance.</p>
 					</aside>
 
-					<div class="ior-privacy-note"><strong>Privacy:</strong> Your selections are held only in this page's browser memory to generate your result. They are not submitted to TDR or saved to a database. Refreshing or closing the page clears them.</div>
+					<div class="ior-privacy-note"><strong>Privacy:</strong> Your selections stay in this browser to generate your result. They are not sent to TDR unless you choose to share the summary through the contact form and submit it. Refreshing or closing this page clears your selections.</div>
 				</main>
 			</div>
 		</section>

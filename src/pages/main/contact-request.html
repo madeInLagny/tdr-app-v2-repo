@@ -113,6 +113,9 @@
                 <div class="col-md-12 form-group">
                   <label for="contact-message">Message</label>
                   <textarea class="form-control" id="contact-message" name="message" rows="6" required></textarea>
+                  <small id="iorShareNotice" class="form-text text-lightSamaritan" role="status" hidden>
+                    Your IOR self-check summary has been added. Please review or edit it before submitting.
+                  </small>
                 </div>
 
                 <div class="w-100"></div>
@@ -179,6 +182,35 @@
 
       document.body.style.overflow = "hidden";
       vpnWarningModal.showModal();
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const shareStorageKey = "tdrIorSelfCheckSummary";
+      const messageField = document.getElementById("contact-message");
+      const shareNotice = document.getElementById("iorShareNotice");
+      let summary;
+
+      try {
+        summary = window.sessionStorage.getItem(shareStorageKey);
+      } catch (error) {
+        console.error("Unable to retrieve the IOR assessment for the contact form.", error);
+        shareNotice.textContent = "Your browser could not retrieve the IOR self-check summary. Please return to the assessment and use Download summary to share it.";
+        shareNotice.hidden = false;
+        return;
+      }
+
+      if (!summary) return;
+
+      messageField.value = messageField.value
+        ? `${messageField.value}\n\n${summary}`
+        : summary;
+      shareNotice.hidden = false;
+
+      try {
+        window.sessionStorage.removeItem(shareStorageKey);
+      } catch (error) {
+        console.error("Unable to clear the staged IOR assessment after pre-filling the contact form.", error);
+      }
     });
 
     document.addEventListener("DOMContentLoaded", function () {

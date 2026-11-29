@@ -11,6 +11,9 @@
 	const errorMessage = document.getElementById("formError");
 	const backButton = document.getElementById("backButton");
 	const nextButton = document.getElementById("nextButton");
+	const shareResultButton = document.getElementById("shareResultButton");
+	const shareResultError = document.getElementById("shareResultError");
+	const shareStorageKey = "tdrIorSelfCheckSummary";
 	const stepNames = {
 		type: "Importer type",
 		organization: "U.S. organization and location",
@@ -102,17 +105,17 @@
 		if (answers.importerType === "individual") {
 			status = answers.individualStatus === "yes" ? "us" : "foreign";
 			description = status === "us"
-				? "Your answers indicate a preliminary U.S. IOR result for an individual who is a U.S. citizen or LPR."
-				: "Your answers indicate a preliminary Foreign IOR result for an individual who is not a U.S. citizen or LPR.";
+				? "Your answers suggest you are likely a U.S. IOR because the individual importer is a U.S. citizen or LPR."
+				: "Your answers suggest you are likely a Foreign IOR because the individual importer is not a U.S. citizen or LPR.";
 		} else if (answers.organizedInUs !== "yes" || answers.locatedInUs !== "yes") {
 			status = "foreign";
-			description = "Your answers indicate a preliminary Foreign IOR result because the entity is not both organized under U.S. law and physically located in the United States.";
+			description = "Your answers suggest you are likely a Foreign IOR because the entity is not both organized under U.S. law and physically located in the United States.";
 		} else if (answers.ownershipTest === "yes" || answers.propertyTest === "yes") {
 			status = "us";
-			description = "At least one of the ownership or U.S. real property tests was answered Yes, indicating a preliminary U.S. IOR result.";
+			description = "Your answers suggest you are likely a U.S. IOR because at least one of the ownership or U.S. real property tests was met.";
 		} else if (answers.ownershipTest === "no" && answers.propertyTest === "no") {
 			status = "foreign";
-			description = "Your answers indicate a preliminary Foreign IOR result because neither the ownership nor the U.S. real property test was met.";
+			description = "Your answers suggest you are likely a Foreign IOR because neither the ownership nor the U.S. real property test was met.";
 		} else {
 			status = "review";
 			needsReview = true;
@@ -133,12 +136,12 @@
 		const summary = document.getElementById("answerSummary");
 		const cta = document.getElementById("resultCta");
 		const titles = {
-			us: "Preliminary indication: U.S. IOR",
-			foreign: "Preliminary indication: Foreign IOR",
-			review: "Broker review recommended",
+			us: "Likely U.S. IOR",
+			foreign: "Likely Foreign IOR",
+			review: "Unable to assess — broker review recommended",
 		};
 		title.textContent = result.needsReview && result.status === "us"
-			? "Preliminary indication: U.S. IOR — broker review recommended"
+			? "Likely U.S. IOR — broker review recommended"
 			: titles[result.status];
 		description.textContent = result.description;
 
@@ -190,6 +193,22 @@
 		results.hidden = false;
 		results.scrollIntoView({ behavior: "smooth", block: "start" });
 	};
+
+	const createSummaryText = () => [
+		document.getElementById("resultTitle").textContent,
+		document.getElementById("resultDescription").textContent,
+		"",
+		"Broker discussion summary",
+		...Array.from(document.querySelectorAll("#answerSummary dt")).flatMap((term) => {
+			const value = term.nextElementSibling;
+			return [`${term.textContent}: ${value.textContent}`];
+		}),
+		"",
+		document.getElementById("resultAction").textContent,
+		"",
+		"Prepared in your browser. Effective date referenced: January 5, 2027.",
+		"This preliminary self-check is not legal advice or a CBP determination. Final determinations rest with CBP.",
+	].join("\n");
 
 	form.addEventListener("change", (event) => {
 		if (event.target.name === "importerType") {
@@ -245,28 +264,25 @@
 	});
 
 	document.getElementById("downloadButton").addEventListener("click", () => {
-		const text = [
-			document.getElementById("resultTitle").textContent,
-			document.getElementById("resultDescription").textContent,
-			"",
-			"Broker discussion summary",
-			...Array.from(document.querySelectorAll("#answerSummary dt")).flatMap((term) => {
-				const value = term.nextElementSibling;
-				return [`${term.textContent}: ${value.textContent}`];
-			}),
-			"",
-			document.getElementById("resultAction").textContent,
-			"",
-			"Prepared in your browser. Effective date referenced: January 5, 2027.",
-			"This preliminary self-check is not legal advice or a CBP determination. Final determinations rest with CBP.",
-		].join("\n");
-		const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+		const blob = new Blob([createSummaryText()], { type: "text/plain;charset=utf-8" });
 		const url = URL.createObjectURL(blob);
 		const link = document.createElement("a");
 		link.href = url;
 		link.download = "us-ior-self-check-summary.txt";
 		link.click();
 		window.setTimeout(() => URL.revokeObjectURL(url), 0);
+	});
+
+	shareResultButton.addEventListener("click", () => {
+		try {
+			window.sessionStorage.setItem(shareStorageKey, createSummaryText());
+		} catch (error) {
+			console.error("Unable to prepare the IOR assessment for sharing.", error);
+			shareResultError.textContent = "Your browser could not prepare the assessment for sharing. You can download the summary and paste it into the contact form instead.";
+			shareResultError.hidden = false;
+			return;
+		}
+		window.location.href = "contact-request.html";
 	});
 
 	document.getElementById("printButton").addEventListener("click", () => {
