@@ -14,6 +14,7 @@ const paths = {
   i18n: "src/i18n/tdr-app-v2-en/**/",
   blocks: "src/blocks/",
   dist: "dist/tdr-app-v2-en",
+  indexNowKey: "5b12ffa958b38b167141d7da21023980.txt",
   assets: {
     css: "src/css/**/*",
     js: "src/js/**/*",
@@ -103,6 +104,10 @@ export const copyInclude = () => {
     .pipe(gulp.dest(path.join(paths.dist, "include")));
 };
 
+export const copyIndexNowKey = () => {
+  return gulp.src(paths.indexNowKey).pipe(gulp.dest(paths.dist));
+};
+
 // Task to watch changes for the specific files, blocks, and localization files
 export const watchSpecificFiles = () => {
   gulp.watch(
@@ -162,7 +167,14 @@ export const createSiteMap = () => {
 // Default task to build and watch all assets and files
 export default gulp.series(
   cleandist,
-  gulp.parallel(buildSpecificHtml, copyCss, copyJs, copyImages, copyInclude),
+  gulp.parallel(
+    buildSpecificHtml,
+    copyCss,
+    copyJs,
+    copyImages,
+    copyInclude,
+    copyIndexNowKey,
+  ),
   createSiteMap,
   watchSpecificFiles,
 );

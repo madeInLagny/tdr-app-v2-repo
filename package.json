@@ -13,7 +13,9 @@
   "version": "1",
   "description": "The easy and fast duty refund process",
   "main": "index.html",
-  "scripts": {},
+  "scripts": {
+    "submit:indexnow": "node scripts/submit-to-indexnow.js"
+  },
   "author": "madeInLagny",
   "license": "ISC",
   "dependencies": {

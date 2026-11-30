@@ -140,3 +140,9 @@ tradedutyrefund.com/get-started-with-US-Duty-Drawback
 tradedutyrefund.com/self-filling-us-duty-drawback-the-smart-cost-effective-solution
 tradedutyrefund.com/contact-us
 tradedutyrefund.com/TDR-US-ancillary-services.html
+
+"Soumission des nouvelles pages dans IndexNow
+
+npm run submit:indexnow -- https://tradedutyrefund.com/nouvelle-page.html
+Fonctionne aussi pour les pages de blog
+

@@ -16,3 +16,16 @@ appointment conversion fires only after a booking is confirmed. Register
 `source_page` as an event-scoped custom dimension in GA4 to report conversions
 by their originating page, and mark `generate_lead` and `appointment_booked`
 as key events in GA4.
+
+## Submitting pages to IndexNow
+
+After publishing new pages on `tradedutyrefund.com`, submit their full HTTPS
+URLs with:
+
+```sh
+npm run submit:indexnow -- https://tradedutyrefund.com/new-page.html
+```
+
+Pass multiple URLs as separate arguments. The script submits them to IndexNow
+using the key file in the repository root. It currently accepts URLs on
+`tradedutyrefund.com` only; other domains need their own verified key file.
