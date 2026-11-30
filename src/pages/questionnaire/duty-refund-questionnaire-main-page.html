@@ -20,6 +20,7 @@
 
 	<!-- Only Required if Samaritan color is required -->
 	<link rel="stylesheet" href="./css/custom/samaritan.css">
+	<link rel="stylesheet" href="./css/custom/duty-refund-questionnaire-main-page.css">
 
 </head>
 
@@ -39,82 +40,51 @@
 
 
 		<section id="content">
-			<div class="container">
-				<div class="row">
-					<!-- Contact Form Overlay -->
-					<div class="contact-form-overlay col-md-8 offset-md-2 p-5">
-						<h2 class="fw-normal ls-0 text-transform-none mb-4 font-primary h1">
-							Smart Savings & Cashflow Optimization Survey </h2>
-						<p class="text-lightSamaritan">Answer these easy questions and find how much you could claim
-							back
-							from overpaid import duties and taxes. An email is required for further communication.
-						</p>
-						<h3>Where do you import into?</h3>
-						<div class="col-md-12 form-group d-flex gap-4 align-items-center">
-							<a href="/duty-refund-questionnaire-US" role="button"><i><svg
-										xmlns="http://www.w3.org/2000/svg" id="flag-icons-us" viewBox="0 0 640 480"
-										height="2.5rem">
-										<path fill="#bd3d44" d="M0 0h640v480H0" />
-										<path stroke="#fff" stroke-width="37"
-											d="M0 55.3h640M0 129h640M0 203h640M0 277h640M0 351h640M0 425h640" />
-										<path fill="#192f5d" d="M0 0h364.8v258.5H0" />
-										<marker id="us-a" markerHeight="30" markerWidth="30">
-											<path fill="#fff" d="m14 0 9 27L0 10h28L5 27z" />
-										</marker>
-										<path fill="none" marker-mid="url(#us-a)"
-											d="m0 0 16 11h61 61 61 61 60L47 37h61 61 60 61L16 63h61 61 61 61 60L47 89h61 61 60 61L16 115h61 61 61 61 60L47 141h61 61 60 61L16 166h61 61 61 61 60L47 192h61 61 60 61L16 218h61 61 61 61 60z" />
-									</svg>
-								</i></a>
-							<a href="/duty-refund-questionnaire-EU" role="button"><i><svg
-										xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-										id="flag-icons-eu" viewBox="0 0 640 480" height="2.5rem">
-										<defs>
-											<g id="eu-d">
-												<g id="eu-b">
-													<path id="eu-a" d="m0-1-.3 1 .5.1z" />
-													<use xlink:href="#eu-a" transform="scale(-1 1)" />
-												</g>
-												<g id="eu-c">
-													<use xlink:href="#eu-b" transform="rotate(72)" />
-													<use xlink:href="#eu-b" transform="rotate(144)" />
-												</g>
-												<use xlink:href="#eu-c" transform="scale(-1 1)" />
-											</g>
-										</defs>
-										<path fill="#039" d="M0 0h640v480H0z" />
-										<g fill="#fc0" transform="translate(320 242.3)scale(23.7037)">
-											<use xlink:href="#eu-d" width="100%" height="100%" y="-6" />
-											<use xlink:href="#eu-d" width="100%" height="100%" y="6" />
-											<g id="eu-e">
-												<use xlink:href="#eu-d" width="100%" height="100%" x="-6" />
-												<use xlink:href="#eu-d" width="100%" height="100%"
-													transform="rotate(-144 -2.3 -2.1)" />
-												<use xlink:href="#eu-d" width="100%" height="100%"
-													transform="rotate(144 -2.1 -2.3)" />
-												<use xlink:href="#eu-d" width="100%" height="100%"
-													transform="rotate(72 -4.7 -2)" />
-												<use xlink:href="#eu-d" width="100%" height="100%"
-													transform="rotate(72 -5 .5)" />
-											</g>
-											<use xlink:href="#eu-e" width="100%" height="100%"
-												transform="scale(-1 1)" />
-										</g>
-									</svg></i></a>
-							<a href="/duty-refund-questionnaire-UK" role="button"><i><svg
-										xmlns="http://www.w3.org/2000/svg" id="flag-icons-gb" viewBox="0 0 640 480"
-										height="2.5rem">
-										<path fill="#012169" d="M0 0h640v480H0z" />
-										<path fill="#FFF"
-											d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-80L320 301 81 480H0v-60l239-178L0 64V0z" />
-										<path fill="#C8102E"
-											d="m424 281 216 159v40L369 281zm-184 20 6 35L54 480H0zM640 0v3L391 191l2-44L590 0zM0 0l239 176h-60L0 42z" />
-										<path fill="#FFF" d="M241 0v480h160V0zM0 160v160h640V160z" />
-										<path fill="#C8102E" d="M0 193v96h640v-96zM273 0v480h96V0z" />
-									</svg></i></a>
+			<div class="container questionnaire-directory">
+				<header class="questionnaire-intro">
+					<p class="questionnaire-eyebrow">Duty refund questionnaires</p>
+					<h1>Explore your duty refund opportunities</h1>
+					<p>Choose the questionnaire for your market to see how your business could benefit from recovering import duties and taxes.</p>
+				</header>
 
-						</div>
-					</div>
-				</div>
+				<nav class="questionnaire-grid" aria-label="Choose a questionnaire">
+					<a class="questionnaire-card" href="/duty-refund-questionnaire-US">
+						<span class="questionnaire-region" aria-hidden="true"><img class="questionnaire-flag" src="./images/flags/us-flag.png" alt=""></span>
+						<span class="questionnaire-card-content">
+							<strong>United States</strong>
+							<span>Review your U.S. import activity for potential duty refunds.</span>
+							<span class="questionnaire-card-link">Start duty refund questionnaire <span aria-hidden="true">&rarr;</span></span>
+						</span>
+					</a>
+
+					<a class="questionnaire-card" href="/duty-refund-questionnaire-EU">
+						<span class="questionnaire-region" aria-hidden="true"><img class="questionnaire-flag" src="./images/flags/eu-flag.png" alt=""></span>
+						<span class="questionnaire-card-content">
+							<strong>European Union</strong>
+							<span>Explore potential duty recovery opportunities in the EU.</span>
+							<span class="questionnaire-card-link">Start duty refund questionnaire <span aria-hidden="true">&rarr;</span></span>
+						</span>
+					</a>
+
+					<a class="questionnaire-card" href="/duty-refund-questionnaire-UK">
+						<span class="questionnaire-region" aria-hidden="true"><img class="questionnaire-flag" src="./images/flags/uk-flag.png" alt=""></span>
+						<span class="questionnaire-card-content">
+							<strong>United Kingdom</strong>
+							<span>Find out whether your UK imports may qualify for duty refunds.</span>
+							<span class="questionnaire-card-link">Start duty refund questionnaire <span aria-hidden="true">&rarr;</span></span>
+						</span>
+					</a>
+
+					<a class="questionnaire-card questionnaire-card-featured" href="/us-ior-self-check.html">
+						<span class="questionnaire-region" aria-hidden="true"><img class="questionnaire-flag" src="./images/flags/us-flag.png" alt=""></span>
+						<span class="questionnaire-card-content">
+							<span class="questionnaire-new-label">New self-check</span>
+							<strong>U.S. Importer of Record</strong>
+							<span>Check whether your business may qualify as a U.S. Importer of Record.</span>
+							<span class="questionnaire-card-link">Start IOR self-check <span aria-hidden="true">&rarr;</span></span>
+						</span>
+					</a>
+				</nav>
 			</div>
 		</section>
 
