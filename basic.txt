@@ -141,8 +141,13 @@ tradedutyrefund.com/self-filling-us-duty-drawback-the-smart-cost-effective-solut
 tradedutyrefund.com/contact-us
 tradedutyrefund.com/TDR-US-ancillary-services.html
 
-"Soumission des nouvelles pages dans IndexNow
+"Soumission des nouvelles pages (y compris pages de blog)
+
+Dans IndexNow (Bing, Amazon...)
 
 npm run submit:indexnow -- https://tradedutyrefund.com/nouvelle-page.html
-Fonctionne aussi pour les pages de blog
+(le fichier 5b12ffa958b38b167141d7da21023980.txt) dans le répertoire racine est la clé IndexNow.
+IndexNow est l'une des sources utilisées par les Install
 
+Dans Google Search Console
+Soumettre les urls manuellement.
