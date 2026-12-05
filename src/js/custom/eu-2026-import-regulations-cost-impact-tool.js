@@ -41,7 +41,7 @@
   const dutyCommentEl = document.getElementById("dutyComment");
 
   const SAME_ITEM_NOTE =
-    "An item is counted by tariff classification (HS code), not by quantity. 5 T-shirts count as 1 item only if they all have exactly the same HS code; T-shirts with different HS codes count separately, and a T-shirt and a watch count as 2 items.";
+    "An item is counted by tariff classification (HS code) and country of origin, not by quantity. 5 T-shirts count as 1 item only if they all have exactly the same HS code and the same country of origin: the same HS code with a different country of origin counts as a separate item. T-shirts with different HS codes count separately, and a T-shirt and a watch count as 2 items.";
 
   // ===== Helpers =====
   function getAsOfDate() {
