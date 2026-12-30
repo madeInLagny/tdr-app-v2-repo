@@ -10,10 +10,18 @@ import flatten from "gulp-flatten";
 
 /* eBooks and downloads removed from delete/copy methods as these assets are static */
 const paths = {
-  specificHtml: ["src/pages/**/*.html", "!src/pages/pagesInDev/*.html"],
+  specificHtml: [
+    "src/pages/**/*.html",
+    "!src/pages/pagesInDev/*.html",
+    "!src/pages/solutions-for-eu-shippers.html",
+  ],
+  localizedLandingPage: "src/pages/solutions-for-eu-shippers.html",
+  localizedLandingI18n: "src/landing-i18n",
   i18n: "src/i18n/tdr-app-v2-en/**/",
   blocks: "src/blocks/",
   dist: "dist/tdr-app-v2-en",
+  localizedLandingPages:
+    "dist/tdr-app-v2-en/{fr,it,de,es,pl}/solutions-for-eu-shippers.html",
   indexNowKey: "5b12ffa958b38b167141d7da21023980.txt",
   assets: {
     css: "src/css/**/*",
@@ -22,6 +30,8 @@ const paths = {
     include: "src/include/**/*",
   },
 };
+
+const localizedLandingLocales = ["fr", "it", "de", "es", "pl"];
 
 // Function to dynamically determine available locales
 const getLocales = () => {
@@ -40,6 +50,9 @@ const cleandist = () => {
     "dist/tdr-app-v2-en/css",
     "dist/tdr-app-v2-en/js",
     "dist/tdr-app-v2-en/images",
+    ...localizedLandingLocales.map((locale) =>
+      path.join(paths.dist, locale, "solutions-for-eu-shippers.html"),
+    ),
     // here we use a globbing pattern to match everything inside the `mobile` folder
     // we don't want to clean this file though so we negate the pattern
     /* "!dist/mobile/deploy.json", */
@@ -67,6 +80,26 @@ export const buildSpecificHtml = () => {
     .pipe(entities("decode"))
     .pipe(flatten())
     .pipe(gulp.dest("dist/tdr-app-v2-en"));
+};
+
+export const buildLocalizedLandingPages = () => {
+  return gulp
+    .src(paths.localizedLandingPage)
+    .pipe(
+      fileInclude({
+        prefix: "@@",
+        basepath: "@root",
+      }),
+    )
+    .pipe(
+      i18n({
+        locales: localizedLandingLocales,
+        localeDir: path.resolve(paths.localizedLandingI18n),
+        schema: "directory",
+      }),
+    )
+    .pipe(entities("decode"))
+    .pipe(gulp.dest(paths.dist));
 };
 
 // Task to copy
@@ -118,6 +151,13 @@ export const watchSpecificFiles = () => {
     ],
     buildSpecificHtml,
   );
+  gulp.watch(
+    [
+      paths.localizedLandingPage,
+      `${paths.localizedLandingI18n}/**/*.json`,
+    ],
+    buildLocalizedLandingPages,
+  );
   gulp.watch(paths.assets.css, copyCss);
   gulp.watch(paths.assets.js, copyJs);
   gulp.watch(paths.assets.images, copyImages);
@@ -130,6 +170,7 @@ export const createSiteMap = () => {
     .src(
       [
         "dist/tdr-app-v2-en/*.html",
+        paths.localizedLandingPages,
 
         // Thank-you / confirmation pages (also add noindex in their <head>)
         "!dist/tdr-app-v2-en/contact-confirmation.html",
@@ -169,6 +210,7 @@ export default gulp.series(
   cleandist,
   gulp.parallel(
     buildSpecificHtml,
+    buildLocalizedLandingPages,
     copyCss,
     copyJs,
     copyImages,

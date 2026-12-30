@@ -1,5 +1,19 @@
 This site holds the source code of the tradedutyrefund.com, fr.tradedutyrefund.com and it.tradedutyrefund.com sites.
 
+## Localized EU shipper landing pages
+
+The EU shipper landing page is also available in French, Italian, German, Spanish, and Polish at:
+
+- `https://tradedutyrefund.com/fr/solutions-for-eu-shippers.html`
+- `https://tradedutyrefund.com/it/solutions-for-eu-shippers.html`
+- `https://tradedutyrefund.com/de/solutions-for-eu-shippers.html`
+- `https://tradedutyrefund.com/es/solutions-for-eu-shippers.html`
+- `https://tradedutyrefund.com/pl/solutions-for-eu-shippers.html`
+
+These are standalone localized landing pages; the rest of the site remains unchanged. Build them with
+`npx gulp buildLocalizedLandingPages`. The default Gulp build also generates these pages and includes
+them in the sitemap.
+
 ## GA4 conversion tracking
 
 The shared tracking script sends `cta_click`, `generate_lead` (contact form), and

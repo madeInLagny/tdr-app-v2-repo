@@ -166,6 +166,138 @@ CookieConsent.run({
           ],
         },
       },
+      de: {
+        consentModal: {
+          title: "Cookies auf TradeDutyRefund.com",
+          description:
+            "Wir verwenden notwendige Cookies, damit diese Website funktioniert. Mit Ihrer Zustimmung verwenden wir weitere Cookies, um die Nutzung zu verstehen und unsere Dienste zu verbessern.",
+          acceptAllBtn: "Alle akzeptieren",
+          acceptNecessaryBtn: "",
+          showPreferencesBtn: "Einstellungen verwalten",
+          footer: "",
+        },
+        preferencesModal: {
+          title: "Cookie-Einstellungen",
+          acceptAllBtn: "Alle akzeptieren",
+          acceptNecessaryBtn: "Alle ablehnen",
+          savePreferencesBtn: "Einstellungen speichern",
+          closeIconLabel: "Fenster schließen",
+          serviceCounterLabel: "Dienste",
+          sections: [
+            {
+              title: "Verwendung von Cookies",
+              description:
+                "Cookies sind Dateien, die beim Besuch einer Website auf Ihrem Gerät gespeichert werden. Wir verwenden sie, um die Nutzung dieser Website zu verstehen.",
+            },
+            {
+              title:
+                'Unbedingt erforderliche Cookies <span class="pm__badge">Immer aktiv</span>',
+              description:
+                "Diese Cookies sind für die grundlegenden Funktionen der Website erforderlich und immer aktiv.",
+              linkedCategory: "necessary",
+            },
+            {
+              title: "Analyse-Cookies",
+              description:
+                "Google-Analytics-Cookies helfen uns zu verstehen, wie Sie diese Website nutzen. Dazu gehören besuchte Seiten und Interaktionen.",
+              linkedCategory: "analytics",
+            },
+            {
+              title: "Weitere Informationen",
+              description:
+                'Bei Fragen zu unserer Cookie-Richtlinie oder Ihren Einstellungen <a class="cc__link" href="mailto:contact@tradedutyrefund.com">kontaktieren Sie uns</a>.',
+            },
+          ],
+        },
+      },
+      es: {
+        consentModal: {
+          title: "Cookies en TradeDutyRefund.com",
+          description:
+            "Utilizamos cookies necesarias para que este sitio web funcione. Con su consentimiento, utilizaremos otras cookies para comprender su uso y mejorar nuestros servicios.",
+          acceptAllBtn: "Aceptar todas",
+          acceptNecessaryBtn: "",
+          showPreferencesBtn: "Gestionar preferencias",
+          footer: "",
+        },
+        preferencesModal: {
+          title: "Preferencias de cookies",
+          acceptAllBtn: "Aceptar todas",
+          acceptNecessaryBtn: "Rechazar todas",
+          savePreferencesBtn: "Guardar preferencias",
+          closeIconLabel: "Cerrar ventana",
+          serviceCounterLabel: "Servicios",
+          sections: [
+            {
+              title: "Uso de cookies",
+              description:
+                "Las cookies son archivos que se guardan en su dispositivo cuando visita un sitio web. Las utilizamos para comprender cómo se usa este sitio.",
+            },
+            {
+              title:
+                'Cookies estrictamente necesarias <span class="pm__badge">Siempre activas</span>',
+              description:
+                "Estas cookies son necesarias para las funciones básicas del sitio web y siempre están activas.",
+              linkedCategory: "necessary",
+            },
+            {
+              title: "Cookies de análisis",
+              description:
+                "Las cookies de Google Analytics nos ayudan a comprender cómo utiliza este sitio web, incluidas las páginas visitadas y las interacciones.",
+              linkedCategory: "analytics",
+            },
+            {
+              title: "Más información",
+              description:
+                'Si tiene preguntas sobre nuestra política de cookies o sus preferencias, <a class="cc__link" href="mailto:contact@tradedutyrefund.com">póngase en contacto con nosotros</a>.',
+            },
+          ],
+        },
+      },
+      pl: {
+        consentModal: {
+          title: "Pliki cookie w TradeDutyRefund.com",
+          description:
+            "Używamy niezbędnych plików cookie, aby ta witryna działała. Za Twoją zgodą możemy używać dodatkowych plików cookie, aby analizować korzystanie z witryny i ulepszać nasze usługi.",
+          acceptAllBtn: "Akceptuj wszystkie",
+          acceptNecessaryBtn: "",
+          showPreferencesBtn: "Zarządzaj ustawieniami",
+          footer: "",
+        },
+        preferencesModal: {
+          title: "Ustawienia plików cookie",
+          acceptAllBtn: "Akceptuj wszystkie",
+          acceptNecessaryBtn: "Odrzuć wszystkie",
+          savePreferencesBtn: "Zapisz ustawienia",
+          closeIconLabel: "Zamknij okno",
+          serviceCounterLabel: "Usługi",
+          sections: [
+            {
+              title: "Korzystanie z plików cookie",
+              description:
+                "Pliki cookie są zapisywane na urządzeniu podczas odwiedzania witryny. Używamy ich, aby analizować sposób korzystania z tej witryny.",
+            },
+            {
+              title:
+                'Niezbędne pliki cookie <span class="pm__badge">Zawsze aktywne</span>',
+              description:
+                "Te pliki cookie są wymagane do podstawowego działania witryny i są zawsze aktywne.",
+              linkedCategory: "necessary",
+            },
+            {
+              title: "Analityczne pliki cookie",
+              description:
+                "Pliki cookie Google Analytics pomagają nam zrozumieć, jak korzystasz z witryny, w tym które strony odwiedzasz i z czym wchodzisz w interakcję.",
+              linkedCategory: "analytics",
+            },
+            {
+              title: "Więcej informacji",
+              description:
+                'W razie pytań dotyczących zasad stosowania plików cookie lub ustawień <a class="cc__link" href="mailto:contact@tradedutyrefund.com">skontaktuj się z nami</a>.',
+            },
+          ],
+        },
+      },
     },
   },
   disablePageInteraction: true,

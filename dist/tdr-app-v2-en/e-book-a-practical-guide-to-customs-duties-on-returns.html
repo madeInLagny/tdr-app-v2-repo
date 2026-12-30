@@ -20,7 +20,7 @@
     gtag('config', 'G-EGJMGN0WP7');
   }
 </script>
-<script src="./js/ga4-events.js" defer></script>
+<script src="/js/ga4-events.js" defer></script>
 	<!-- End Google Tag Manager -->
 
 	<!-- Metatags Import -->
@@ -544,7 +544,7 @@
                 </li>
                 <li class="menu-item">
                   <a class="menu-link" href="eu-2026-import-regulations-cost-impact-tool.html">
-                    <div>EU 2026 Customs Cost Impact Tool</div>
+                    <div>EU 2026 Import Regulations Cost Impact Tool</div>
                   </a>
                 </li>
                 <li class="menu-item">
@@ -859,7 +859,7 @@
   // Function to load the CDN script
   function loadCDN(GDPR) {
     var script = document.createElement('script');
-    script.src = GDPR ? "./js/cookieConsent/gdpr-config.js" : "./js/cookieConsent/row-config.js";
+    script.src = GDPR ? "/js/cookieConsent/gdpr-config.js" : "/js/cookieConsent/row-config.js";
     script.async = true;
     document.body.appendChild(script);
     script.onerror = function () {
@@ -869,6 +869,10 @@
 
   // Function to check if the user is in the EU
   function checkEULocation() {
+    if (!ccScript) {
+      return;
+    }
+
     fetch('https://ipinfo.io/json')
       .then(response => response.json())
       .then(data => {
@@ -881,7 +885,7 @@
         }
         
         // If ccScript is not loaded yet, wait for it
-        if (ccScript && ccScript.readyState === 'loading') {
+        if (ccScript.readyState === 'loading') {
           // ccScript will trigger loadCDN on load
         } else {
           // ccScript was not created (localhost) or already loaded
