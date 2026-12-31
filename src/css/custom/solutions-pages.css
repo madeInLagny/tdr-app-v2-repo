@@ -1,4 +1,9 @@
 /* Hero Section for solution Shippers */
+        .eu-shipper-content {
+            color: var(--darkSamaritan);
+            --cnvs-heading-color: var(--darkSamaritan);
+        }
+
         .hero-section-solution {
             padding: 60px 0;
             position: relative;
@@ -103,6 +108,10 @@
             cursor: pointer;
             position: relative;
             overflow: hidden;
+        }
+
+        .hero-card-static {
+            cursor: default;
         }
 
         .hero-card-link {

@@ -24,16 +24,16 @@
   <link rel="alternate" hreflang="es" href="https://tradedutyrefund.com/es/solutions-for-eu-shippers.html" />
   <link rel="alternate" hreflang="pl" href="https://tradedutyrefund.com/pl/solutions-for-eu-shippers.html" />
   <link rel="alternate" hreflang="x-default" href="https://tradedutyrefund.com/solutions-for-eu-shippers.html" />
-  <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/png" href="../images/favicon/favicon-96x96.png" sizes="96x96" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&family=Signika+Negative:wght@500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.min.css" />
-  <link rel="stylesheet" href="/css/custom/custom.css" />
-  <link rel="stylesheet" href="/css/custom/samaritan.css" />
-  <link rel="stylesheet" href="/css/custom/solutions-pages.css" />
+  <link rel="stylesheet" href="../css/style.min.css" />
+  <link rel="stylesheet" href="../css/custom/custom.css" />
+  <link rel="stylesheet" href="../css/custom/samaritan.css" />
+  <link rel="stylesheet" href="../css/custom/solutions-pages.css" />
   <link rel="stylesheet"
     href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@v3.0.0-rc.16/dist/cookieconsent.css" />
 
@@ -53,12 +53,13 @@
   <div id="wrapper">
     <header class="container py-3">
       <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3">
-        <a class="d-inline-flex align-items-center" href="/" aria-label="Trade Duty Refund">
-          <img class="img-fluid" width="110" srcset="/images/logo.png, /images/logo@2x.png 2x"
-            src="/images/logo@2x.png" alt="Trade Duty Refund" />
+        <a class="d-inline-flex align-items-center" href="${{solutions-for-eu-shippers.pageUrl}}$"
+          aria-label="Trade Duty Refund">
+          <img class="img-fluid" width="110" srcset="../images/logo.png, ../images/logo@2x.png 2x"
+            src="../images/logo@2x.png" alt="Trade Duty Refund" />
         </a>
         <nav class="d-flex align-items-center" aria-label="${{solutions-for-eu-shippers.contact-nav-label}}$">
-          <a class="button button-rounded" href="/contact-request.html">
+          <a class="button button-rounded" href="#contact-form">
             ${{solutions-for-eu-shippers.contact-cta}}$
           </a>
         </nav>
@@ -75,7 +76,7 @@
           <p class="fw-light">
             ${{solutions-for-eu-shippers.intro-text}}$
           </p>
-          <a class="button button-rounded" href="/contact-request.html">
+          <a class="button button-rounded" href="#contact-form">
             ${{solutions-for-eu-shippers.contact-cta}}$
           </a>
         </div>
@@ -87,47 +88,183 @@
             ${{solutions-for-eu-shippers.solutions-heading}}$
           </h2>
           <div class="hero-cards-grid">
-            <a class="hero-card hero-card-link" href="/TDR-Duty-Drawback-in-the-EU.html">
+            <article class="hero-card hero-card-static">
               <div class="hero-card-icon" aria-hidden="true">
                 <i class="bi bi-arrow-return-left"></i>
               </div>
               <h3>${{solutions-for-eu-shippers.card1-title}}$</h3>
               <p class="hero-card-description">${{solutions-for-eu-shippers.card1-description}}$</p>
-              <span class="hero-card-link-indicator" aria-hidden="true">
-                <i class="bi bi-arrow-right-circle"></i>
-              </span>
-            </a>
-            <a class="hero-card hero-card-link" href="/TDR-returned-goods-relief-in-the-EU.html">
+            </article>
+            <article class="hero-card hero-card-static">
               <div class="hero-card-icon" aria-hidden="true">
                 <i class="bi bi-shield-check"></i>
               </div>
               <h3>${{solutions-for-eu-shippers.card2-title}}$</h3>
               <p class="hero-card-description">${{solutions-for-eu-shippers.card2-description}}$</p>
-              <span class="hero-card-link-indicator" aria-hidden="true">
-                <i class="bi bi-arrow-right-circle"></i>
-              </span>
-            </a>
-            <a class="hero-card hero-card-link" href="/consulting.html">
+            </article>
+            <article class="hero-card hero-card-static">
               <div class="hero-card-icon" aria-hidden="true">
                 <i class="bi bi-graph-up"></i>
               </div>
               <h3>${{solutions-for-eu-shippers.card3-title}}$</h3>
               <p class="hero-card-description">${{solutions-for-eu-shippers.card3-description}}$</p>
-              <span class="hero-card-link-indicator" aria-hidden="true">
-                <i class="bi bi-arrow-right-circle"></i>
-              </span>
-            </a>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section bg-transparent">
-        <div class="container text-center">
-          <h2 class="h2">${{solutions-for-eu-shippers.contact-heading}}$</h2>
-          <p>${{solutions-for-eu-shippers.eligibility-note}}$</p>
-          <a class="button button-rounded" href="/contact-request.html">
-            ${{solutions-for-eu-shippers.contact-cta}}$
-          </a>
+      <section class="section bg-white eu-shipper-content" aria-labelledby="drawback-details-heading">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <h2 id="drawback-details-heading" class="h2">
+                ${{solutions-for-eu-shippers.drawback-details-heading}}$
+              </h2>
+              <p>${{solutions-for-eu-shippers.drawback-details-intro}}$</p>
+              <h3 class="h4">${{solutions-for-eu-shippers.drawback-fit-heading}}$</h3>
+              <ul>
+                <li>${{solutions-for-eu-shippers.drawback-fit-1}}$</li>
+                <li>${{solutions-for-eu-shippers.drawback-fit-2}}$</li>
+                <li>${{solutions-for-eu-shippers.drawback-fit-3}}$</li>
+                <li>${{solutions-for-eu-shippers.drawback-fit-4}}$</li>
+              </ul>
+              <p class="mb-0">${{solutions-for-eu-shippers.drawback-details-note}}$</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section lightSamaritan-bg eu-shipper-content" aria-labelledby="rgr-details-heading">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <h2 id="rgr-details-heading" class="h2">
+                ${{solutions-for-eu-shippers.rgr-details-heading}}$
+              </h2>
+              <p>${{solutions-for-eu-shippers.rgr-details-intro}}$</p>
+              <ul>
+                <li>${{solutions-for-eu-shippers.rgr-condition-1}}$</li>
+                <li>${{solutions-for-eu-shippers.rgr-condition-2}}$</li>
+                <li>${{solutions-for-eu-shippers.rgr-condition-3}}$</li>
+                <li>${{solutions-for-eu-shippers.rgr-condition-4}}$</li>
+              </ul>
+              <p class="mb-0">${{solutions-for-eu-shippers.rgr-vat-note}}$</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-white eu-shipper-content" aria-labelledby="process-heading">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <h2 id="process-heading" class="h2">${{solutions-for-eu-shippers.process-heading}}$</h2>
+              <p>${{solutions-for-eu-shippers.process-intro}}$</p>
+              <ol>
+                <li class="mb-3">
+                  <strong>${{solutions-for-eu-shippers.process-step-1-title}}$</strong>
+                  ${{solutions-for-eu-shippers.process-step-1-copy}}$
+                </li>
+                <li class="mb-3">
+                  <strong>${{solutions-for-eu-shippers.process-step-2-title}}$</strong>
+                  ${{solutions-for-eu-shippers.process-step-2-copy}}$
+                </li>
+                <li class="mb-3">
+                  <strong>${{solutions-for-eu-shippers.process-step-3-title}}$</strong>
+                  ${{solutions-for-eu-shippers.process-step-3-copy}}$
+                </li>
+                <li>
+                  <strong>${{solutions-for-eu-shippers.process-step-4-title}}$</strong>
+                  ${{solutions-for-eu-shippers.process-step-4-copy}}$
+                </li>
+              </ol>
+              <h3 class="h4 mt-4">${{solutions-for-eu-shippers.documents-heading}}$</h3>
+              <ul>
+                <li>${{solutions-for-eu-shippers.documents-1}}$</li>
+                <li>${{solutions-for-eu-shippers.documents-2}}$</li>
+                <li>${{solutions-for-eu-shippers.documents-3}}$</li>
+                <li>${{solutions-for-eu-shippers.documents-4}}$</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact-form" class="section lightSamaritan-bg eu-shipper-content" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="row">
+            <div class="contact-form-overlay col-lg-8 offset-lg-2 p-4 p-md-5">
+              <h2 id="contact-heading" class="h2">${{solutions-for-eu-shippers.contact-heading}}$</h2>
+              <p>${{solutions-for-eu-shippers.form-description}}$</p>
+              <p id="contact-form-status" class="alert alert-success" role="status" hidden>
+                ${{solutions-for-eu-shippers.form-success}}$
+              </p>
+              <form class="row mb-0" id="contactForm" action="https://api.staticforms.xyz/submit" method="post">
+                <input type="hidden" name="accessKey" value="e86b9da0-06b6-4d49-a19d-0825c9b33446">
+                <input type="hidden" name="redirectTo"
+                  value="${{solutions-for-eu-shippers.pageUrl}}$?submitted=1#contact-form">
+                <input type="hidden" name="subject" value="${{solutions-for-eu-shippers.form-subject}}$">
+                <input type="text" name="honeypot" tabindex="-1" autocomplete="off" style="display:none">
+
+                <div class="col-md-6 form-group">
+                  <label for="contact-first-name">${{solutions-for-eu-shippers.form-first-name}}$</label>
+                  <input type="text" id="contact-first-name" name="$firstName" class="form-control" autocomplete="given-name" required>
+                </div>
+                <div class="col-md-6 form-group">
+                  <label for="contact-last-name">${{solutions-for-eu-shippers.form-last-name}}$</label>
+                  <input type="text" id="contact-last-name" name="name" class="form-control" autocomplete="family-name" required>
+                </div>
+                <div class="col-md-6 form-group">
+                  <label for="contact-email">${{solutions-for-eu-shippers.form-email}}$</label>
+                  <input type="email" id="contact-email" name="email" class="form-control" autocomplete="email"
+                    aria-describedby="contact-email-help" required>
+                  <small id="contact-email-help" class="form-text text-samaritan">
+                    ${{solutions-for-eu-shippers.form-email-help}}$
+                  </small>
+                </div>
+                <div class="col-md-6 form-group">
+                  <label for="contact-company">${{solutions-for-eu-shippers.form-company}}$</label>
+                  <input type="text" id="contact-company" name="$company" class="form-control" autocomplete="organization" required>
+                </div>
+                <div class="col-12 form-group">
+                  <label for="contact-message">${{solutions-for-eu-shippers.form-message}}$</label>
+                  <textarea id="contact-message" name="message" class="form-control" rows="5"
+                    placeholder="${{solutions-for-eu-shippers.form-message-placeholder}}$" required></textarea>
+                </div>
+                <fieldset class="col-12 form-group">
+                  <legend class="h6">${{solutions-for-eu-shippers.form-newsletter-heading}}$</legend>
+                  <div class="form-check">
+                    <input class="form-check-input" id="contact-newsletter-yes" name="$subscribeNewsletter"
+                      type="radio" value="Yes" required>
+                    <label class="form-check-label" for="contact-newsletter-yes">
+                      ${{solutions-for-eu-shippers.form-newsletter-yes}}$
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" id="contact-newsletter-no" name="$subscribeNewsletter"
+                      type="radio" value="No" required>
+                    <label class="form-check-label" for="contact-newsletter-no">
+                      ${{solutions-for-eu-shippers.form-newsletter-no}}$
+                    </label>
+                  </div>
+                </fieldset>
+                <div class="col-12 form-group">
+                  <label class="form-check-label" for="privacyCB">
+                    <input id="privacyCB" class="form-check-input" type="checkbox" required>
+                    ${{solutions-for-eu-shippers.form-privacy-intro}}$
+                    <a href="/privacy.html" class="text-decoration-underline">
+                      ${{solutions-for-eu-shippers.form-privacy-link}}$
+                    </a>.
+                  </label>
+                </div>
+                <div class="col-12 form-group mb-0">
+                  <button class="button button-rounded" type="submit">
+                    ${{solutions-for-eu-shippers.contact-cta}}$
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -142,6 +279,12 @@
   </div>
 
   @@include('src/blocks/head/cookieConsent/cookieConsentScript.html')
+  <script>
+    if (new URLSearchParams(window.location.search).get("submitted") === "1") {
+      document.getElementById("contact-form-status").hidden = false;
+      document.body.dataset.ga4Conversion = "contact";
+    }
+  </script>
 </body>
 
 </html>

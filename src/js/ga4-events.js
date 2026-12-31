@@ -11,6 +11,8 @@
   };
   const sessionSourceKey = "tdr_ga4_source_page";
   const currentPath = getPagePath(window.location);
+  const localizedLandingContactPath =
+    /^\/(?:fr|it|de|es|pl)\/solutions-for-eu-shippers\.html$/.test(currentPath);
 
   function getPagePath(url) {
     return url.pathname;
@@ -205,7 +207,10 @@
   });
 
   document.addEventListener("submit", function (event) {
-    if (event.target.id !== "contactForm" || !currentPath.endsWith(contactPath)) {
+    if (
+      event.target.id !== "contactForm" ||
+      (!currentPath.endsWith(contactPath) && !localizedLandingContactPath)
+    ) {
       return;
     }
 
