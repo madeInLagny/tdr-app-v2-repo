@@ -81,18 +81,96 @@ export const buildSpecificHtml = () => {
     .pipe(gulp.dest("dist/tdr-app-v2-en"));
 };
 
-const euLandingLocales = [
-  { source: "tdr-app-v2-fr", destination: "fr" },
-  { source: "tdr-app-v2-de", destination: "de" },
-  { source: "tdr-app-v2-it", destination: "it" },
-  { source: "tdr-app-v2-es", destination: "es" },
-  { source: "tdr-app-v2-pl", destination: "pl" },
+const hreflangGroups = {
+  europe: [
+    ["fr", "https://fr.tradedutyrefund.com/eu-customs-recovery.html"],
+    ["de", "https://de.tradedutyrefund.com/eu-customs-recovery.html"],
+    ["it", "https://it.tradedutyrefund.com/eu-customs-recovery.html"],
+    ["es", "https://es.tradedutyrefund.com/eu-customs-recovery.html"],
+    ["pl", "https://pl.tradedutyrefund.com/eu-customs-recovery.html"],
+  ],
+  china: [["zh-CN", "https://zh.tradedutyrefund.com/index.html"]],
+  india: [
+    ["en-IN", "https://in.tradedutyrefund.com/index.html"],
+    ["hi-IN", "https://hi.tradedutyrefund.com/index.html"],
+  ],
+};
+
+const localizedLandingLocales = [
+  {
+    source: "tdr-app-v2-fr",
+    destination: "fr",
+    filename: "eu-customs-recovery.html",
+    canonicalUrl: "https://fr.tradedutyrefund.com/eu-customs-recovery.html",
+    hreflangGroup: "europe",
+  },
+  {
+    source: "tdr-app-v2-de",
+    destination: "de",
+    filename: "eu-customs-recovery.html",
+    canonicalUrl: "https://de.tradedutyrefund.com/eu-customs-recovery.html",
+    hreflangGroup: "europe",
+  },
+  {
+    source: "tdr-app-v2-it",
+    destination: "it",
+    filename: "eu-customs-recovery.html",
+    canonicalUrl: "https://it.tradedutyrefund.com/eu-customs-recovery.html",
+    hreflangGroup: "europe",
+  },
+  {
+    source: "tdr-app-v2-es",
+    destination: "es",
+    filename: "eu-customs-recovery.html",
+    canonicalUrl: "https://es.tradedutyrefund.com/eu-customs-recovery.html",
+    hreflangGroup: "europe",
+  },
+  {
+    source: "tdr-app-v2-pl",
+    destination: "pl",
+    filename: "eu-customs-recovery.html",
+    canonicalUrl: "https://pl.tradedutyrefund.com/eu-customs-recovery.html",
+    hreflangGroup: "europe",
+  },
+  {
+    source: "tdr-app-v2-zh",
+    destination: "zh",
+    filename: "index.html",
+    canonicalUrl: "https://zh.tradedutyrefund.com/index.html",
+    hreflangGroup: "china",
+  },
+  {
+    source: "tdr-app-v2-en-in",
+    destination: "in",
+    filename: "index.html",
+    canonicalUrl: "https://in.tradedutyrefund.com/index.html",
+    hreflangGroup: "india",
+  },
+  {
+    source: "tdr-app-v2-hi",
+    destination: "hi",
+    filename: "index.html",
+    canonicalUrl: "https://hi.tradedutyrefund.com/index.html",
+    hreflangGroup: "india",
+  },
 ];
 const euLandingTemplate = "src/pages/eu-customs-recovery.html";
 const euLandingAssets = {
   css: "src/css/custom/eu-customs-recovery.css",
   js: "src/js/eu-customs-recovery.js",
 };
+const renderHreflangs = (group) =>
+  group
+    .map(
+      ([language, url]) =>
+        `<link rel="alternate" hreflang="${language}" href="${url}">`,
+    )
+    .join("\n  ");
+const rawLandingMarkupKeys = new Set([
+  "generated.hreflang",
+  "generated.caseStudy",
+  "generated.solutions",
+]);
 
 const escapeHtml = (value) =>
   String(value)
@@ -102,37 +180,211 @@ const escapeHtml = (value) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
 
-export const buildEuLocalizedLanding = async () => {
+const solutionIcons = [
+  '<svg viewBox="0 0 24 24"><path d="M4 8.5h10.5a3 3 0 0 1 0 6H8.2M4 8.5l3-3M4 8.5l3 3M20 15.5H9.5a3 3 0 0 1 0-6h6.3M20 15.5l-3 3M20 15.5l-3-3"/></svg>',
+  '<svg viewBox="0 0 24 24"><path d="M12 3.5v17M17 7.5c0-1.7-2.1-3-5-3S7 5.8 7 7.5 9.1 10.4 12 11s5 1.8 5 3.5-2.1 3-5 3-5-1.3-5-3M5 6.5h2M5 17.5h2"/></svg>',
+  '<svg viewBox="0 0 24 24"><path d="M4 7.5h13.5a3 3 0 0 1 0 6H8.2M4 7.5l3-3M4 7.5l3 3M20 16.5H6.5a3 3 0 0 1 0-6h9.3M20 16.5l-3 3M20 16.5l-3-3"/></svg>',
+];
+
+const requireText = (value, label, source) => {
+  if (typeof value !== "string") {
+    throw new Error(`Missing landing text "${label}" for "${source}"`);
+  }
+  return value;
+};
+
+const renderCaseStep = (title, subtitle, amount, details, toggleLabel, source) => {
+  if (!Array.isArray(details)) {
+    throw new Error(`Missing landing details for "${title}" in "${source}"`);
+  }
+
+  return `
+    <article class="case-step">
+      <div class="case-step-heading">
+        <div>
+          <h3>${escapeHtml(requireText(title, "case step title", source))}</h3>
+          <p>${escapeHtml(requireText(subtitle, "case step subtitle", source))}</p>
+        </div>
+        <strong class="step-amount">${escapeHtml(requireText(amount, "case step amount", source))}</strong>
+      </div>
+      <details class="case-details">
+        <summary>${escapeHtml(toggleLabel)}</summary>
+        <ul>${details
+          .map((detail) => `<li>${escapeHtml(requireText(detail, "case detail", source))}</li>`)
+          .join("")}</ul>
+      </details>
+    </article>`;
+};
+
+const renderCasePanel = (market, caseStudy, source, index) => {
+  const label = requireText(caseStudy.tabs[market], `case_study.tabs.${market}`, source);
+  const scenario = caseStudy[`${market}_scenario`];
+  if (!scenario) {
+    throw new Error(`Missing landing scenario "${market}" for "${source}"`);
+  }
+
+  const panelContent = Array.isArray(scenario.blocks)
+    ? `<div class="case-steps">${scenario.blocks
+        .map((block) =>
+          renderCaseStep(
+            block.title,
+            block.net_savings && block.net_savings.badge,
+            block.net_savings && block.net_savings.amount,
+            block.details,
+            caseStudy.toggle_label,
+            source,
+          ),
+        )
+        .join("")}</div>
+      <div class="case-panel-cta">
+        <a class="action action-primary case-cta" href="#contact">${escapeHtml(
+          requireText(caseStudy.cta, "case_study.cta", source),
+        )}</a>
+      </div>`
+    : (() => {
+        const steps = [scenario.step1, scenario.step2].filter(Boolean);
+        if (!steps.length || !scenario.net_savings) {
+          throw new Error(`Invalid legacy scenario "${market}" for "${source}"`);
+        }
+
+        return `<div class="case-steps">${steps
+          .map((step) =>
+            renderCaseStep(
+              step.title,
+              step.subtitle,
+              step.amount,
+              step.details,
+              caseStudy.toggle_label,
+              source,
+            ),
+          )
+          .join("")}</div>
+          <div class="net-savings">
+            <div class="net-copy">
+              <span>${escapeHtml(
+                requireText(
+                  scenario.net_savings.label,
+                  `case_study.${market}_scenario.net_savings.label`,
+                  source,
+                ),
+              )}</span>
+              <strong>${escapeHtml(
+                requireText(scenario.net_savings.amount, "net savings amount", source),
+              )}</strong>
+              <small>${escapeHtml(
+                requireText(scenario.net_savings.badge, "net savings badge", source),
+              )}</small>
+            </div>
+            <a class="action action-primary case-cta" href="#contact">${escapeHtml(
+              requireText(caseStudy.cta, "case_study.cta", source),
+            )}</a>
+          </div>`;
+      })();
+
+  return `<section class="case-panel" id="case-${market}" aria-label="${escapeHtml(
+    label,
+  )}" data-case-panel="${market}"${index ? " hidden" : ""}>
+    ${panelContent}
+  </section>`;
+};
+
+const renderCaseStudy = (caseStudy, source) => {
+  const markets = ["us", "uk", "eu"].filter((market) => caseStudy.tabs[market]);
+  if (markets.length < 2) {
+    throw new Error(`Expected two or three case study tabs for "${source}"`);
+  }
+
+  const tabs = markets
+    .map(
+      (market, index) =>
+        `<a class="case-tab" href="#case-${market}" data-case-tab="${market}"${
+          index ? "" : ' aria-current="true"'
+        }>${escapeHtml(
+          requireText(caseStudy.tabs[market], `case_study.tabs.${market}`, source),
+        )}</a>`,
+    )
+    .join("");
+  const panels = markets
+    .map((market, index) => renderCasePanel(market, caseStudy, source, index))
+    .join("");
+
+  return `<nav class="case-tabs" data-tab-count="${markets.length}" aria-label="${escapeHtml(
+    requireText(caseStudy.title, "case_study.title", source),
+  )}">${tabs}</nav>${panels}`;
+};
+
+const renderSolutions = (solutions, source) => {
+  const cards = solutions.us_drawback_title
+    ? [
+        [solutions.us_drawback_title, solutions.us_drawback_desc],
+        [solutions.uk_drawback_title, solutions.uk_drawback_desc],
+        [solutions.eu_drawback_title, solutions.eu_drawback_desc],
+      ]
+    : [
+        [solutions.us_uk_title, solutions.us_uk_desc],
+        [solutions.eu_drawback_title, solutions.eu_drawback_desc],
+        [solutions.rgr_title, solutions.rgr_desc],
+      ];
+
+  return cards
+    .map(([title, description], index) => {
+      const cardTitle = requireText(title, `solutions card ${index + 1} title`, source);
+      const cardDescription = requireText(
+        description,
+        `solutions card ${index + 1} description`,
+        source,
+      );
+      return `<article class="solution">
+        <span class="solution-icon" aria-hidden="true">${solutionIcons[index]}</span>
+        <h3>${escapeHtml(cardTitle)}</h3>
+        <p>${escapeHtml(cardDescription)}</p>
+      </article>`;
+    })
+    .join("");
+};
+
+export const buildLocalizedLanding = async () => {
   const template = readFileSync(euLandingTemplate, "utf8");
 
-  euLandingLocales.forEach(({ source, destination }) => {
+  localizedLandingLocales.forEach(
+    ({ source, destination, filename, canonicalUrl, hreflangGroup }) => {
     const data = JSON.parse(
       readFileSync(path.join("src", "i18n", source, "landing.json"), "utf8"),
     );
+    const renderData = {
+      ...data,
+      generated: {
+        canonicalUrl,
+        hreflang: renderHreflangs(hreflangGroups[hreflangGroup]),
+        caseStudy: renderCaseStudy(data.case_study, source),
+        solutions: renderSolutions(data.solutions, source),
+      },
+    };
     const html = template.replace(
       /\{\{([\w.-]+)\}\}/g,
       (match, key) => {
         const value = key.split(".").reduce((current, part) => {
           if (current === undefined || current === null) return undefined;
           return current[part];
-        }, data);
+        }, renderData);
 
         if (value === undefined || value === null) {
           throw new Error(`Missing landing translation "${key}" for "${source}"`);
         }
 
-        return escapeHtml(value);
+        return rawLandingMarkupKeys.has(key) ? value : escapeHtml(value);
       },
     );
     const outputDirectory = path.join("dist", destination);
 
     mkdirSync(outputDirectory, { recursive: true });
-    writeFileSync(path.join(outputDirectory, "eu-customs-recovery.html"), html);
-  });
+    writeFileSync(path.join(outputDirectory, filename), html);
+    },
+  );
 };
 
-export const copyEuLandingCss = async () => {
-  euLandingLocales.forEach(({ destination }) => {
+export const copyLocalizedLandingCss = async () => {
+  localizedLandingLocales.forEach(({ destination }) => {
     const outputDirectory = path.join("dist", destination);
     mkdirSync(outputDirectory, { recursive: true });
     copyFileSync(
@@ -142,8 +394,8 @@ export const copyEuLandingCss = async () => {
   });
 };
 
-export const copyEuLandingJs = async () => {
-  euLandingLocales.forEach(({ destination }) => {
+export const copyLocalizedLandingJs = async () => {
+  localizedLandingLocales.forEach(({ destination }) => {
     const outputDirectory = path.join("dist", destination);
     mkdirSync(outputDirectory, { recursive: true });
     copyFileSync(
@@ -152,6 +404,10 @@ export const copyEuLandingJs = async () => {
     );
   });
 };
+
+export const buildEuLocalizedLanding = buildLocalizedLanding;
+export const copyEuLandingCss = copyLocalizedLandingCss;
+export const copyEuLandingJs = copyLocalizedLandingJs;
 
 // Task to copy
 export const copyCss = () => {
@@ -208,14 +464,14 @@ export const watchSpecificFiles = () => {
   gulp.watch(
     [
       euLandingTemplate,
-      ...euLandingLocales.map(
+      ...localizedLandingLocales.map(
         ({ source }) => `src/i18n/${source}/landing.json`,
       ),
     ],
-    buildEuLocalizedLanding,
+    buildLocalizedLanding,
   );
-  gulp.watch(euLandingAssets.css, copyEuLandingCss);
-  gulp.watch(euLandingAssets.js, copyEuLandingJs);
+  gulp.watch(euLandingAssets.css, copyLocalizedLandingCss);
+  gulp.watch(euLandingAssets.js, copyLocalizedLandingJs);
 };
 
 // Task to create a site map from the html files in the dist directory,
@@ -264,9 +520,9 @@ export default gulp.series(
   cleandist,
   gulp.parallel(
     buildSpecificHtml,
-    buildEuLocalizedLanding,
-    copyEuLandingCss,
-    copyEuLandingJs,
+    buildLocalizedLanding,
+    copyLocalizedLandingCss,
+    copyLocalizedLandingJs,
     copyCss,
     copyJs,
     copyImages,

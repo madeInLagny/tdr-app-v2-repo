@@ -1,0 +1,136 @@
+{
+  "lang": "en-in",
+  "inLanguage": "en-IN",
+  "slug": "in",
+  "meta": {
+    "title": "Customs Duty Recovery for Indian Exporters | Trade Duty Refund",
+    "description": "Recover eligible import duties and taxes on e-commerce returns to the US, UK and EU. Support for Indian brands and exporters selling internationally."
+  },
+  "hero": {
+    "h1": "Protect your export margins when international orders come back.",
+    "subtitle": "Customs duty recovery for Indian e-commerce brands and exporters selling online to customers in the US, UK and European Union.",
+    "cta_primary": "Check my eligibility",
+    "cta_secondary": "Speak with a customs expert"
+  },
+  "ai_summary": {
+    "heading": "Duty recovery for Indian e-commerce exporters",
+    "definition": "Trade Duty Refund helps India-based brands and exporters assess and claim eligible customs duties and import taxes paid in the US, UK and EU when goods are returned or re-exported.",
+    "eligibility": [
+      "Your business or e-commerce brand is based in India and sells online to customers in the US, UK or EU.",
+      "Import duties or taxes have been paid in the destination market and the goods are subsequently returned or re-exported.",
+      "You want support assessing the applicable drawback route, including preferential-origin documentation where relevant."
+    ]
+  },
+  "solutions": {
+    "heading": "Three duty recovery routes for your export markets",
+    "intro": "The destination market and the return or re-export journey determine which recovery route to assess.",
+    "us_drawback_title": "US Duty Drawback (US CBP)",
+    "us_drawback_desc": "Claim eligible US import duties, including MFN duties and applicable additional tariffs, when goods are returned or re-exported.",
+    "uk_drawback_title": "UK Duty Drawback (HMRC)",
+    "uk_drawback_desc": "Seek repayment of UK customs duties and import VAT paid in the United Kingdom when goods qualify for drawback.",
+    "eu_drawback_title": "EU Duty Drawback",
+    "eu_drawback_desc": "Seek repayment of customs duties and import VAT paid across the EU's 27 Member States; the example uses an average import VAT rate of 20%."
+  },
+  "form": {
+    "title": "Review your customs recovery opportunity",
+    "intro": "Share your export markets, returns process and annual shipment volumes with our team.",
+    "name_label": "Full name",
+    "email_label": "Business email",
+    "company_label": "Company / e-commerce brand",
+    "message_label": "Markets served (US, UK, EU) and annual shipment volumes",
+    "submit_button": "Send my enquiry"
+  },
+  "case_study": {
+    "badge": "Worked example · Cross-border fashion e-commerce",
+    "title": "A returned wool jumper should not mean lost customs duties.",
+    "subtitle": "A worked example for a wool jumper valued at €300, made in India and sold online to consumers in the US, UK or EU before being returned unused. The figures show the duties and import taxes that may be recoverable.",
+    "tabs": {
+      "us": "🇺🇸 Return from the US",
+      "uk": "🇬🇧 Return from the UK",
+      "eu": "🇪🇺 Return from the EU"
+    },
+    "us_scenario": {
+      "title": "US Duty Drawback (US CBP)",
+      "blocks": [
+        {
+          "title": "Eligible US duty refund on return or re-export",
+          "net_savings": {
+            "amount": "€47.99",
+            "badge": "16% of the product value"
+          },
+          "details": [
+            "US declared value (exchange rate 1.06): $317.91",
+            "MFN base duty (16% · HS code 6110.11): $50.87",
+            "Section 301 additional tariff: Not applicable (Indian origin)",
+            "Total refund ($50.87 converted to €): €47.99"
+          ]
+        }
+      ]
+    },
+    "uk_scenario": {
+      "title": "UK Duty Drawback (HMRC) · India-UK FTA",
+      "blocks": [
+        {
+          "title": "A — Without proof of preferential origin (common B2C case)",
+          "net_savings": {
+            "amount": "+ €103.26",
+            "badge": "34% of the product value"
+          },
+          "details": [
+            "UK declared value (exchange rate 0.834): £250.34",
+            "UK customs duty (12%): £30.04",
+            "UK import VAT (20% on £280.38): £56.08",
+            "Total refund (£86.12 converted to €): €103.26"
+          ]
+        },
+        {
+          "title": "B — With proof of preferential origin (India-UK FTA)",
+          "net_savings": {
+            "amount": "+ €60.04",
+            "badge": "20% of the product value"
+          },
+          "details": [
+            "UK declared value (exchange rate 0.834): £250.34",
+            "UK customs duty (0%): £0.00",
+            "UK import VAT (20% on £250.34): £50.07",
+            "Total refund (£50.07 converted to €): €60.04"
+          ]
+        }
+      ]
+    },
+    "eu_scenario": {
+      "title": "EU Duty Drawback · India-EU FTA",
+      "blocks": [
+        {
+          "title": "A — Without proof of preferential origin (common B2C case)",
+          "net_savings": {
+            "amount": "+ €103.20",
+            "badge": "34% of the product value"
+          },
+          "details": [
+            "EU declared value: €300.00",
+            "EU customs duty (12%): €36.00",
+            "Average EU import VAT (20% on €336.00): €67.20",
+            "Total refund: €103.20"
+          ]
+        },
+        {
+          "title": "B — With proof of preferential origin (India-EU FTA)",
+          "net_savings": {
+            "amount": "+ €60.00",
+            "badge": "20% of the product value"
+          },
+          "details": [
+            "EU declared value: €300.00",
+            "EU customs duty (0%): €0.00",
+            "Average EU import VAT (20% on €300.00): €60.00",
+            "Total refund: €60.00"
+          ]
+        }
+      ]
+    },
+    "toggle_label": "View the breakdown",
+    "helper_text": "Select a market and expand a scenario to review its customs calculation.",
+    "cta": "Estimate my recovery →"
+  }
+}

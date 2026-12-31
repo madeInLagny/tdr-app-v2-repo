@@ -17,6 +17,36 @@
   text-rendering: optimizeLegibility;
 }
 
+html:lang(zh) {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Roboto", sans-serif;
+}
+
+html:lang(hi) {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Roboto", sans-serif;
+}
+
+:lang(zh) .hero h1,
+:lang(zh) .case-study > h2,
+:lang(zh) .case-step h3,
+:lang(zh) .step-amount,
+:lang(zh) .net-copy > strong,
+:lang(zh) .takeaways h2,
+:lang(zh) .section-intro h2,
+:lang(zh) .contact-inner h2,
+:lang(zh) .solution h3,
+:lang(hi) .hero h1,
+:lang(hi) .case-study > h2,
+:lang(hi) .case-step h3,
+:lang(hi) .step-amount,
+:lang(hi) .net-copy > strong,
+:lang(hi) .takeaways h2,
+:lang(hi) .section-intro h2,
+:lang(hi) .contact-inner h2,
+:lang(hi) .solution h3 {
+  font-family: inherit;
+  letter-spacing: normal;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -191,8 +221,13 @@ a {
   background: var(--eu-slate);
 }
 
+.case-tabs[data-tab-count="3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .case-tab {
   display: flex;
+  min-width: 0;
   min-height: 42px;
   align-items: center;
   justify-content: center;
@@ -242,6 +277,10 @@ a {
   align-items: flex-start;
   justify-content: space-between;
   gap: 14px;
+}
+
+.case-step-heading > div {
+  min-width: 0;
 }
 
 .case-step h3 {
@@ -341,6 +380,10 @@ a {
   min-height: 42px;
   padding: 9px 12px;
   font-size: 0.78rem;
+}
+
+.case-panel-cta {
+  margin-top: 14px;
 }
 
 .case-helper {
@@ -613,6 +656,11 @@ a {
   .case-study {
     width: 100%;
     padding: 21px 16px;
+  }
+
+  .case-tabs,
+  .case-tabs[data-tab-count="3"] {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .net-savings {
