@@ -40,16 +40,74 @@
     "message_label": "Marchés concernés (US, UK, UE) et volume annuel d'expéditions",
     "submit_button": "Envoyer ma demande"
   },
-  "visualization": {
-    "heading": "Illustration des droits à examiner",
-    "range_label": "Ajustez le montant annuel de droits acquittés",
-    "range_help": "Le curseur modifie uniquement le montant illustratif, exprimé en euros.",
-    "example_amount": "12 000 €",
-    "amount_label": "Droits acquittés à examiner",
-    "potential_label": "Montant récupérable",
-    "potential_note": "À confirmer selon le pays et l'éligibilité",
-    "import_label": "Importation",
-    "return_label": "Retour / réexportation",
-    "disclaimer": "Exemple en euros uniquement, ni estimation ni garantie de remboursement. L'éligibilité dépend du pays, des marchandises, des justificatifs et de la procédure douanière."
+  "case_study": {
+    "badge": "Cas concret • E-commerce Mode",
+    "title": "Ne laissez plus les retours internationaux détruire vos marges",
+    "subtitle": "Exemple réel pour le retour d'un pull en laine (valeur 300 €), fabriqué au Vietnam et expédié via UPS.",
+    "tabs": {
+      "us": "🇺🇸 Retour depuis les États-Unis",
+      "uk": "🇬🇧 Retour depuis le Royaume-Uni"
+    },
+    "us_scenario": {
+      "step1": {
+        "title": "1. Récupération à l'export",
+        "subtitle": "Remboursement des droits de douane payés aux US ($90,60)",
+        "amount": "+ 85,47 €",
+        "details": [
+          "Valeur déclarée US (taux 1,06) : $317,91",
+          "Droits de base MFN (16 % • code HS 6110.11) : $50,87",
+          "Surtaxe origine Vietnam (Section 301 • 12,5 %) : $39,74",
+          "Total remboursé ($90,60 convertis en €) : 85,47 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Réimportation en UE (Procédure RGR)",
+        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais UPS évités",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Droits de douane UE évités (12 % sur 300 €) : 36,00 €",
+          "TVA import évitée (20 % sur 336 €) : 67,20 €",
+          "Frais d'avance de fonds UPS évités (19,50 € HT + TVA) : 23,40 €",
+          "Total économisé grâce au régime RGR : 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Économie nette récupérée par TDR",
+        "badge": "Soit 71 % de la valeur du produit sauvée",
+        "amount": "212,07 €"
+      }
+    },
+    "uk_scenario": {
+      "step1": {
+        "title": "1. Récupération à l'export",
+        "subtitle": "Remboursement des droits et taxes perçus au UK (£86,12)",
+        "amount": "+ 103,26 €",
+        "details": [
+          "Valeur déclarée UK (taux 0,834) : £250,34",
+          "Droits de douane UK (12 % sans preuve d'origine) : £30,04",
+          "TVA UK à l'importation (20 % sur £280,38) : £56,08",
+          "Total remboursé (£86,12 convertis en €) : 103,26 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Réimportation en UE (Procédure RGR)",
+        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais UPS évités",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Droits de douane UE évités (12 % sur 300 €) : 36,00 €",
+          "TVA import évitée (20 % sur 336 €) : 67,20 €",
+          "Frais d'avance de fonds UPS évités (19,50 € HT + TVA) : 23,40 €",
+          "Total économisé grâce au régime RGR : 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Économie nette récupérée par TDR",
+        "badge": "Soit 77 % de la valeur du produit sauvée",
+        "amount": "229,86 €"
+      }
+    },
+    "toggle_label": "Voir le détail",
+    "helper_text": "Cliquez sur chaque étape pour afficher le détail du calcul douanier.",
+    "cta": "Estimer mes économies →"
   }
 }

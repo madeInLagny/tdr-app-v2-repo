@@ -40,16 +40,74 @@
     "message_label": "Relevante Märkte (USA, UK, EU) und jährliches Versandvolumen",
     "submit_button": "Anfrage absenden"
   },
-  "visualization": {
-    "heading": "Beispiel für zu prüfende Zölle",
-    "range_label": "Jährlich gezahlte Zölle anpassen",
-    "range_help": "Der Regler ändert nur den in Euro angezeigten Beispielbetrag.",
-    "example_amount": "12.000 €",
-    "amount_label": "Gezahlte Zölle zur Prüfung",
-    "potential_label": "Mögliche Rückerstattung",
-    "potential_note": "Abhängig von Markt und Anspruchsberechtigung",
-    "import_label": "Einfuhr",
-    "return_label": "Retoure / Wiederausfuhr",
-    "disclaimer": "Nur ein Beispiel in Euro, keine Rückerstattungsschätzung oder -zusage. Die Anspruchsberechtigung hängt vom Markt, den Waren, den Nachweisen und dem Zollverfahren ab."
+  "case_study": {
+    "badge": "Praxisbeispiel • Mode-E-Commerce",
+    "title": "Lassen Sie internationale Retouren Ihre Margen nicht länger belasten",
+    "subtitle": "Beispiel einer Retoure: Wollpullover im Wert von 300 €, hergestellt in Vietnam und mit UPS versandt.",
+    "tabs": {
+      "us": "🇺🇸 Retoure aus den USA",
+      "uk": "🇬🇧 Retoure aus dem Vereinigten Königreich"
+    },
+    "us_scenario": {
+      "step1": {
+        "title": "1. Rückerstattung bei der Ausfuhr",
+        "subtitle": "Erstattung der in den USA gezahlten Zölle ($90,60)",
+        "amount": "+ 85,47 €",
+        "details": [
+          "In den USA angemeldeter Warenwert (Kurs 1,06): $317,91",
+          "MFN-Zoll (16 % • HS-Code 6110.11): $50,87",
+          "Zusatzabgabe für Ursprung Vietnam (Section 301 • 12,5 %): $39,74",
+          "Gesamterstattung ($90,60 umgerechnet in €): 85,47 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Wiedereinfuhr in die EU (Rückwarenregelung, RGR)",
+        "subtitle": "Ersparnis durch Befreiung von Zoll (12 %), MwSt. (20 %) und UPS-Gebühren",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Vermiedener EU-Zoll (12 % auf 300 €): 36,00 €",
+          "Vermiedene Einfuhrumsatzsteuer (20 % auf 336 €): 67,20 €",
+          "Vermiedene UPS-Auslagepauschale (19,50 € netto zzgl. MwSt.): 23,40 €",
+          "Gesamtersparnis durch die Rückwarenregelung (RGR): 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Von TDR erzielte Nettoersparnis",
+        "badge": "Das entspricht 71 % des Warenwerts",
+        "amount": "212,07 €"
+      }
+    },
+    "uk_scenario": {
+      "step1": {
+        "title": "1. Rückerstattung bei der Ausfuhr",
+        "subtitle": "Erstattung der im Vereinigten Königreich erhobenen Zölle und Steuern (£86,12)",
+        "amount": "+ 103,26 €",
+        "details": [
+          "Im Vereinigten Königreich angemeldeter Warenwert (Kurs 0,834): £250,34",
+          "Britischer Zoll (12 % ohne Ursprungsnachweis): £30,04",
+          "Britische Einfuhrumsatzsteuer (20 % auf £280,38): £56,08",
+          "Gesamterstattung (£86,12 umgerechnet in €): 103,26 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Wiedereinfuhr in die EU (Rückwarenregelung, RGR)",
+        "subtitle": "Ersparnis durch Befreiung von Zoll (12 %), MwSt. (20 %) und UPS-Gebühren",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Vermiedener EU-Zoll (12 % auf 300 €): 36,00 €",
+          "Vermiedene Einfuhrumsatzsteuer (20 % auf 336 €): 67,20 €",
+          "Vermiedene UPS-Auslagepauschale (19,50 € netto zzgl. MwSt.): 23,40 €",
+          "Gesamtersparnis durch die Rückwarenregelung (RGR): 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Von TDR erzielte Nettoersparnis",
+        "badge": "Das entspricht 77 % des Warenwerts",
+        "amount": "229,86 €"
+      }
+    },
+    "toggle_label": "Details anzeigen",
+    "helper_text": "Klicken Sie auf einen Schritt, um die Berechnung der Zollabgaben anzuzeigen.",
+    "cta": "Einsparpotenzial berechnen →"
   }
 }

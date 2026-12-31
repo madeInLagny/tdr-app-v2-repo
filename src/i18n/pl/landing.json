@@ -40,16 +40,74 @@
     "message_label": "Obsługiwane rynki (USA, UK, UE) i roczny wolumen przesyłek",
     "submit_button": "Wyślij zapytanie"
   },
-  "visualization": {
-    "heading": "Przykład cła do analizy",
-    "range_label": "Dostosuj roczną kwotę zapłaconego cła",
-    "range_help": "Suwak zmienia wyłącznie kwotę przykładową wyświetlaną w euro.",
-    "example_amount": "12 000 €",
-    "amount_label": "Zapłacone cło do weryfikacji",
-    "potential_label": "Kwota możliwa do odzyskania",
-    "potential_note": "Do potwierdzenia po sprawdzeniu rynku i kwalifikowalności",
-    "import_label": "Import",
-    "return_label": "Zwrot / powrotny wywóz",
-    "disclaimer": "To wyłącznie przykład w euro, a nie szacunek ani gwarancja zwrotu. Kwalifikowalność zależy od rynku, towarów, dokumentacji i procedury celnej."
+  "case_study": {
+    "badge": "Przykład z praktyki • Moda e-commerce",
+    "title": "Nie pozwól, by międzynarodowe zwroty obniżały Twoje marże",
+    "subtitle": "Przykład zwrotu wełnianego swetra o wartości 300 €, wyprodukowanego w Wietnamie i wysłanego przez UPS.",
+    "tabs": {
+      "us": "🇺🇸 Zwrot ze Stanów Zjednoczonych",
+      "uk": "🇬🇧 Zwrot z Wielkiej Brytanii"
+    },
+    "us_scenario": {
+      "step1": {
+        "title": "1. Odzyskanie należności przy wywozie",
+        "subtitle": "Zwrot należności celnych zapłaconych w USA ($90,60)",
+        "amount": "+ 85,47 €",
+        "details": [
+          "Wartość zgłoszona w USA (kurs 1,06): $317,91",
+          "Podstawowa stawka celna MFN (16 % • kod HS 6110.11): $50,87",
+          "Dodatkowa opłata za pochodzenie z Wietnamu (Section 301 • 12,5 %): $39,74",
+          "Łączny zwrot ($90,60 przeliczone na €): 85,47 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Powrotny przywóz do UE (procedura RGR)",
+        "subtitle": "Zwolnienie z cła (12 %), VAT (20 %) oraz uniknięte opłaty UPS",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Uniknięte cło UE (12 % od 300 €): 36,00 €",
+          "Uniknięty VAT importowy (20 % od 336 €): 67,20 €",
+          "Uniknięta opłata UPS za wyłożenie środków (19,50 € netto + VAT): 23,40 €",
+          "Łączna oszczędność dzięki procedurze RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Oszczędność netto odzyskana przez TDR",
+        "badge": "Odzyskano 71 % wartości produktu",
+        "amount": "212,07 €"
+      }
+    },
+    "uk_scenario": {
+      "step1": {
+        "title": "1. Odzyskanie należności przy wywozie",
+        "subtitle": "Zwrot należności celnych i podatków pobranych w Wielkiej Brytanii (£86,12)",
+        "amount": "+ 103,26 €",
+        "details": [
+          "Wartość zgłoszona w Wielkiej Brytanii (kurs 0,834): £250,34",
+          "Cło w Wielkiej Brytanii (12 % bez dowodu pochodzenia): £30,04",
+          "Brytyjski VAT importowy (20 % od £280,38): £56,08",
+          "Łączny zwrot (£86,12 przeliczone na €): 103,26 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Powrotny przywóz do UE (procedura RGR)",
+        "subtitle": "Zwolnienie z cła (12 %), VAT (20 %) oraz uniknięte opłaty UPS",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Uniknięte cło UE (12 % od 300 €): 36,00 €",
+          "Uniknięty VAT importowy (20 % od 336 €): 67,20 €",
+          "Uniknięta opłata UPS za wyłożenie środków (19,50 € netto + VAT): 23,40 €",
+          "Łączna oszczędność dzięki procedurze RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Oszczędność netto odzyskana przez TDR",
+        "badge": "Odzyskano 77 % wartości produktu",
+        "amount": "229,86 €"
+      }
+    },
+    "toggle_label": "Pokaż szczegóły",
+    "helper_text": "Kliknij każdy etap, aby wyświetlić szczegóły kalkulacji celnej.",
+    "cta": "Oblicz moje oszczędności →"
   }
 }

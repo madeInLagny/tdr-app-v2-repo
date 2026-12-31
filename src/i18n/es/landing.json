@@ -40,16 +40,74 @@
     "message_label": "Mercados objetivo (EE. UU., Reino Unido, UE) y volumen anual de envíos",
     "submit_button": "Enviar consulta"
   },
-  "visualization": {
-    "heading": "Ejemplo de derechos que se analizarán",
-    "range_label": "Ajuste los derechos abonados al año",
-    "range_help": "El control solo cambia el importe ilustrativo expresado en euros.",
-    "example_amount": "12.000 €",
-    "amount_label": "Derechos abonados que se analizarán",
-    "potential_label": "Importe recuperable",
-    "potential_note": "Sujeto a comprobar el mercado y su elegibilidad",
-    "import_label": "Importación",
-    "return_label": "Devolución / reexportación",
-    "disclaimer": "Solo es un ejemplo en euros; no constituye una estimación ni una garantía de reembolso. La elegibilidad depende del mercado, las mercancías, la documentación y el procedimiento aduanero."
+  "case_study": {
+    "badge": "Caso práctico • E-commerce de moda",
+    "title": "No permita que las devoluciones internacionales reduzcan sus márgenes",
+    "subtitle": "Ejemplo de devolución de un jersey de lana (valor: 300 €), fabricado en Vietnam y enviado por UPS.",
+    "tabs": {
+      "us": "🇺🇸 Devolución desde Estados Unidos",
+      "uk": "🇬🇧 Devolución desde el Reino Unido"
+    },
+    "us_scenario": {
+      "step1": {
+        "title": "1. Recuperación al exportar",
+        "subtitle": "Reembolso de los derechos de aduana pagados en EE. UU. ($90,60)",
+        "amount": "+ 85,47 €",
+        "details": [
+          "Valor declarado en EE. UU. (tipo de cambio 1,06): $317,91",
+          "Arancel base MFN (16 % • código HS 6110.11): $50,87",
+          "Recargo por origen Vietnam (Section 301 • 12,5 %): $39,74",
+          "Total reembolsado ($90,60 convertidos a €): 85,47 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Reimportación en la UE (régimen RGR)",
+        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos de UPS evitados",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Derechos de aduana de la UE evitados (12 % sobre 300 €): 36,00 €",
+          "IVA a la importación evitado (20 % sobre 336 €): 67,20 €",
+          "Gastos de anticipo de fondos de UPS evitados (19,50 € + IVA): 23,40 €",
+          "Ahorro total gracias al régimen RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Ahorro neto recuperado por TDR",
+        "badge": "Se recupera el 71 % del valor del producto",
+        "amount": "212,07 €"
+      }
+    },
+    "uk_scenario": {
+      "step1": {
+        "title": "1. Recuperación al exportar",
+        "subtitle": "Reembolso de los derechos e impuestos percibidos en el Reino Unido (£86,12)",
+        "amount": "+ 103,26 €",
+        "details": [
+          "Valor declarado en el Reino Unido (tipo de cambio 0,834): £250,34",
+          "Derechos de aduana del Reino Unido (12 % sin prueba de origen): £30,04",
+          "IVA a la importación del Reino Unido (20 % sobre £280,38): £56,08",
+          "Total reembolsado (£86,12 convertidos a €): 103,26 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Reimportación en la UE (régimen RGR)",
+        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos de UPS evitados",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Derechos de aduana de la UE evitados (12 % sobre 300 €): 36,00 €",
+          "IVA a la importación evitado (20 % sobre 336 €): 67,20 €",
+          "Gastos de anticipo de fondos de UPS evitados (19,50 € + IVA): 23,40 €",
+          "Ahorro total gracias al régimen RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Ahorro neto recuperado por TDR",
+        "badge": "Se recupera el 77 % del valor del producto",
+        "amount": "229,86 €"
+      }
+    },
+    "toggle_label": "Ver el detalle",
+    "helper_text": "Seleccione cada paso para ver el detalle del cálculo aduanero.",
+    "cta": "Calcular mi ahorro →"
   }
 }

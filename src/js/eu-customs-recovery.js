@@ -1,20 +1,41 @@
 (() => {
-  const range = document.getElementById("duty-amount");
-  const output = document.getElementById("duty-output");
+  const tabs = Array.from(document.querySelectorAll("[data-case-tab]"));
+  const panels = Array.from(document.querySelectorAll("[data-case-panel]"));
 
-  if (!range || !output) return;
+  if (!tabs.length || !panels.length) return;
 
-  const formatter = new Intl.NumberFormat(document.documentElement.lang, {
-    style: "currency",
-    currency: "EUR",
-    maximumFractionDigits: 0,
-  });
+  const activateCase = (selectedTab) => {
+    const activeCase = selectedTab.dataset.caseTab;
 
-  const updateAmount = () => {
-    output.value = formatter.format(Number(range.value));
-    output.textContent = output.value;
+    tabs.forEach((tab) => {
+      if (tab === selectedTab) {
+        tab.setAttribute("aria-current", "true");
+      } else {
+        tab.removeAttribute("aria-current");
+      }
+    });
+
+    panels.forEach((panel) => {
+      panel.hidden = panel.dataset.casePanel !== activeCase;
+    });
   };
 
-  range.addEventListener("input", updateAmount);
-  updateAmount();
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", (event) => {
+      event.preventDefault();
+      activateCase(tab);
+    });
+
+    tab.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      const currentIndex = tabs.indexOf(tab);
+      const step = event.key === "ArrowRight" ? 1 : -1;
+      const nextTab = tabs[(currentIndex + step + tabs.length) % tabs.length];
+      nextTab.focus();
+      activateCase(nextTab);
+    });
+  });
+
+  activateCase(tabs.find((tab) => tab.getAttribute("aria-current") === "true") || tabs[0]);
 })();

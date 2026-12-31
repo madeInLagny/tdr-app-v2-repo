@@ -40,16 +40,74 @@
     "message_label": "Mercati di riferimento (USA, UK, UE) e volume annuo di spedizioni",
     "submit_button": "Invia richiesta"
   },
-  "visualization": {
-    "heading": "Esempio dei dazi da verificare",
-    "range_label": "Modifica l'importo annuo dei dazi pagati",
-    "range_help": "Il cursore modifica solo l'importo illustrativo espresso in euro.",
-    "example_amount": "12.000 €",
-    "amount_label": "Dazi pagati da verificare",
-    "potential_label": "Importo recuperabile",
-    "potential_note": "Da verificare in base al mercato e all'idoneità",
-    "import_label": "Importazione",
-    "return_label": "Reso / riesportazione",
-    "disclaimer": "Solo un esempio in euro, non una stima né una garanzia di rimborso. L'idoneità dipende dal mercato, dalle merci, dai documenti e dalla procedura doganale."
+  "case_study": {
+    "badge": "Caso pratico • E-commerce moda",
+    "title": "Non lasciare che i resi internazionali erodano i tuoi margini",
+    "subtitle": "Esempio di reso di un maglione di lana (valore 300 €), prodotto in Vietnam e spedito con UPS.",
+    "tabs": {
+      "us": "🇺🇸 Reso dagli Stati Uniti",
+      "uk": "🇬🇧 Reso dal Regno Unito"
+    },
+    "us_scenario": {
+      "step1": {
+        "title": "1. Recupero all'esportazione",
+        "subtitle": "Rimborso dei dazi doganali pagati negli USA ($90,60)",
+        "amount": "+ 85,47 €",
+        "details": [
+          "Valore dichiarato negli USA (tasso 1,06): $317,91",
+          "Dazio di base MFN (16 % • codice HS 6110.11): $50,87",
+          "Sovrattassa per origine Vietnam (Section 301 • 12,5 %): $39,74",
+          "Totale rimborsato ($90,60 convertiti in €): 85,47 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Reimportazione nell'UE (regime RGR)",
+        "subtitle": "Esenzione da dazi doganali (12 %), IVA (20 %) e spese UPS evitate",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Dazi doganali UE evitati (12 % su 300 €): 36,00 €",
+          "IVA all'importazione evitata (20 % su 336 €): 67,20 €",
+          "Spese UPS di anticipazione fondi evitate (19,50 € + IVA): 23,40 €",
+          "Risparmio totale grazie al regime RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Risparmio netto recuperato da TDR",
+        "badge": "Il 71 % del valore del prodotto recuperato",
+        "amount": "212,07 €"
+      }
+    },
+    "uk_scenario": {
+      "step1": {
+        "title": "1. Recupero all'esportazione",
+        "subtitle": "Rimborso dei dazi e delle imposte riscosse nel Regno Unito (£86,12)",
+        "amount": "+ 103,26 €",
+        "details": [
+          "Valore dichiarato nel Regno Unito (tasso 0,834): £250,34",
+          "Dazi doganali UK (12 % senza prova dell'origine): £30,04",
+          "IVA UK all'importazione (20 % su £280,38): £56,08",
+          "Totale rimborsato (£86,12 convertiti in €): 103,26 €"
+        ]
+      },
+      "step2": {
+        "title": "2. Reimportazione nell'UE (regime RGR)",
+        "subtitle": "Esenzione da dazi doganali (12 %), IVA (20 %) e spese UPS evitate",
+        "amount": "+ 126,60 €",
+        "details": [
+          "Dazi doganali UE evitati (12 % su 300 €): 36,00 €",
+          "IVA all'importazione evitata (20 % su 336 €): 67,20 €",
+          "Spese UPS di anticipazione fondi evitate (19,50 € + IVA): 23,40 €",
+          "Risparmio totale grazie al regime RGR: 126,60 €"
+        ]
+      },
+      "net_savings": {
+        "label": "Risparmio netto recuperato da TDR",
+        "badge": "Il 77 % del valore del prodotto recuperato",
+        "amount": "229,86 €"
+      }
+    },
+    "toggle_label": "Mostra i dettagli",
+    "helper_text": "Seleziona ogni fase per visualizzare il dettaglio del calcolo doganale.",
+    "cta": "Calcola il mio risparmio →"
   }
 }
