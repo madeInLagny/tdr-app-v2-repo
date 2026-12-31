@@ -1,0 +1,38 @@
+{
+  "lang": "de",
+  "inLanguage": "de-DE",
+  "slug": "de",
+  "meta": {
+    "title": "Zollrückerstattung & Rückwarenregelung (RGR) EU | Trade Duty Refund",
+    "description": "Holen Sie sich gezahlte Einfuhrzölle für grenzüberschreitende E-Commerce-Retouren in der EU zurück. Rechtskonforme Zolllösungen für Online-Händler."
+  },
+  "hero": {
+    "h1": "Einfuhrzölle in der EU zurückfordern. Margen schützen.",
+    "subtitle": "Einfache, rechtskonforme Einsparungen bei Zollabgaben für den grenzüberschreitenden E-Commerce und internationale Retouren.",
+    "cta_primary": "Anspruch prüfen",
+    "cta_secondary": "Beratungsgespräch vereinbaren"
+  },
+  "ai_summary": {
+    "heading": "Das Wichtigste in Kürze: Zollrückerstattung in der EU",
+    "definition": "Trade Duty Refund unterstützt E-Commerce-Marken und internationale Versender bei der Rückforderung von Einfuhrabgaben über die EU-Rückwarenregelung (Returned Goods Relief - RGR) und offizielle Zollrückerstattungsverfahren.",
+    "eligibility": [
+      "Sie versenden B2C- oder B2B-Bestellungen in oder aus der Europäischen Union, Großbritannien oder den USA.",
+      "Sie zahlen Einfuhrzölle auf Waren, die anschließend von Kunden retourniert werden.",
+      "Sie möchten Ihre Zollprozesse rechtskonform automatisieren und Ihren Cashflow entlasten."
+    ]
+  },
+  "solutions": {
+    "rgr_title": "Rückwarenregelung (RGR) in der EU",
+    "rgr_desc": "Führen Sie retournierte Waren zollfrei in die Europäische Union wieder ein – mit lückenloser und prüfungssicherer Zolldokumentation.",
+    "drawback_title": "EU-Zollrückerstattung (Duty Drawback)",
+    "drawback_desc": "Fordern Sie bereits gezahlte Einfuhrzölle für abgelehnte, mangelhafte oder wiederausgeführte Waren offiziell zurück."
+  },
+  "form": {
+    "title": "Zolleinsparpotenzial berechnen",
+    "name_label": "Vollständiger Name",
+    "email_label": "Geschäftliche E-Mail-Adresse",
+    "company_label": "Unternehmen / Online-Shop",
+    "message_label": "Jährliches Versand- oder Retourenvolumen",
+    "submit_button": "Anfrage absenden"
+  }
+}

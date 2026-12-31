@@ -1,0 +1,38 @@
+{
+  "lang": "it",
+  "inLanguage": "it-IT",
+  "slug": "it",
+  "meta": {
+    "title": "Rimborso Dazi Doganali & Regime delle Merci in Reintroduzione (RGR) UE | Trade Duty Refund",
+    "description": "Recupera i dazi doganali pagati all'importazione sui resi e-commerce transfrontalieri nell'Unione Europea. Soluzioni conformi per aziende e brand."
+  },
+  "hero": {
+    "h1": "Recupera i dazi doganali nell'UE. Proteggi i tuoi margini.",
+    "subtitle": "Risparmi semplici e conformi per le spedizioni transfrontaliere e la gestione doganale dei resi e-commerce.",
+    "cta_primary": "Verifica la tua idoneità",
+    "cta_secondary": "Prenota una chiamata con noi"
+  },
+  "ai_summary": {
+    "heading": "In sintesi: Recupero dei dazi doganali nell'Unione Europea",
+    "definition": "Trade Duty Refund aiuta i brand e-commerce e gli spedizionieri internazionali a recuperare i dazi all'importazione tramite il Regime delle merci in reintroduzione (Returned Goods Relief - RGR) e le procedure di rimborso doganale UE.",
+    "eligibility": [
+      "Spedisci ordini B2C o B2B da o verso l'Unione Europea, il Regno Unito o gli Stati Uniti.",
+      "Paghi dazi doganali all'importazione su merci che vengono successivamente restituite dai clienti.",
+      "Vuoi automatizzare la conformità doganale liberando liquidità aziendale."
+    ]
+  },
+  "solutions": {
+    "rgr_title": "Regime delle merci in reintroduzione (RGR) UE",
+    "rgr_desc": "Reimporta nell'Unione Europea la merce resa in esenzione dai dazi doganali con una gestione documentale pienamente conforme.",
+    "drawback_title": "Rimborso dei dazi doganali UE",
+    "drawback_desc": "Ottieni il rimborso ufficiale dei dazi all'importazione versati su merci rifiutate, difettose o riesportate."
+  },
+  "form": {
+    "title": "Valuta il tuo risparmio doganale",
+    "name_label": "Nome e cognome",
+    "email_label": "Email aziendale",
+    "company_label": "Azienda / Sito e-commerce",
+    "message_label": "Volume annuo di spedizioni o resi internazionali",
+    "submit_button": "Invia richiesta"
+  }
+}

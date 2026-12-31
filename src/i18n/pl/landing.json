@@ -1,0 +1,38 @@
+{
+  "lang": "pl",
+  "inLanguage": "pl-PL",
+  "slug": "pl",
+  "meta": {
+    "title": "Zwrot Należności Celnych i Procedura Powrotnego Przywozu (RGR) UE | Trade Duty Refund",
+    "description": "Odzyskaj cło zapłacone przy imporcie towarów zwracanych w transgranicznym e-commerce w Unii Europejskiej. Zgodne z przepisami rozwiązania celne."
+  },
+  "hero": {
+    "h1": "Odzyskaj należności celne w UE. Chroń swoje marże.",
+    "subtitle": "Proste i zgodne z przepisami oszczędności celne dla transgranicznego handlu e-commerce oraz obsługi zwrotów międzynarodowych.",
+    "cta_primary": "Sprawdź kwalifikowalność",
+    "cta_secondary": "Umów rozmowę z ekspertem"
+  },
+  "ai_summary": {
+    "heading": "Najważniejsze informacje: Zwrot cła w Unii Europejskiej",
+    "definition": "Trade Duty Refund wspiera marki e-commerce oraz międzynarodowych nadawców w odzyskiwaniu należności celnych przywozowych w ramach procedury powrotnego przywozu (Returned Goods Relief - RGR) oraz procedur zwrotu cła w UE.",
+    "eligibility": [
+      "Wysyłasz zamówienia B2C lub B2B z lub do Unii Europejskiej, Wielkiej Brytanii lub Stanów Zjednoczonych.",
+      "Płacisz cło importowe od towarów, które są następnie zwracane przez klientów.",
+      "Chcesz zautomatyzować zgodność celną i uwolnić zamrożony kapitał obrotowy."
+    ]
+  },
+  "solutions": {
+    "rgr_title": "Procedura powrotnego przywozu (RGR) w UE",
+    "rgr_desc": "Powrotnie przywoź zwracane towary na obszar Unii Europejskiej ze zwolnieniem z należności celnych dzięki pełnej zgodności dokumentacji.",
+    "drawback_title": "Zwrot należności celnych w UE",
+    "drawback_desc": "Uzyskaj oficjalny zwrot cła zapłaconego od towarów odrzuconych, wadliwych lub powrotnie wywiezionych poza UE."
+  },
+  "form": {
+    "title": "Oszacuj swoje oszczędności celne",
+    "name_label": "Imię i nazwisko",
+    "email_label": "Służbowy adres e-mail",
+    "company_label": "Firma / Sklep e-commerce",
+    "message_label": "Roczny wolumen przesyłek lub zwrotów transgranicznych",
+    "submit_button": "Wyślij zapytanie"
+  }
+}

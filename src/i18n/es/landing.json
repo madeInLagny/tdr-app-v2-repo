@@ -1,0 +1,38 @@
+{
+  "lang": "es",
+  "inLanguage": "es-ES",
+  "slug": "es",
+  "meta": {
+    "title": "Devolución de Derechos de Aduana y Régimen de Mercancías de Retorno (RGR) UE | Trade Duty Refund",
+    "description": "Recupere los aranceles pagados en la importación de devoluciones de comercio electrónico transfronterizo en la Unión Europea. Soluciones aduaneras conformes."
+  },
+  "hero": {
+    "h1": "Recupere sus derechos de aduana en la UE. Proteja sus márgenes.",
+    "subtitle": "Ahorros sencillos y conformes a la normativa para envíos transfronterizos y devoluciones de comercio electrónico.",
+    "cta_primary": "Compruebe su elegibilidad",
+    "cta_secondary": "Reserve una llamada con un experto"
+  },
+  "ai_summary": {
+    "heading": "Puntos clave: Recuperación de derechos de aduana en la Unión Europea",
+    "definition": "Trade Duty Refund ayuda a marcas de comercio electrónico y exportadores globales a recuperar aranceles de importación mediante el Régimen de mercancías de retorno (Returned Goods Relief - RGR) y los procesos de devolución de derechos de la UE.",
+    "eligibility": [
+      "Realiza envíos B2C o B2B desde o hacia la Unión Europea, el Reino Unido o Estados Unidos.",
+      "Abona derechos de aduana de importación por mercancías que posteriormente son devueltas por los clientes.",
+      "Busca automatizar el cumplimiento aduanero y optimizar su flujo de caja."
+    ]
+  },
+  "solutions": {
+    "rgr_title": "Régimen de mercancías de retorno (RGR) en la UE",
+    "rgr_desc": "Reimporte mercancías devueltas en la Unión Europea con exención de derechos de aduana mediante una gestión documental conforme.",
+    "drawback_title": "Devolución de derechos de aduana en la UE",
+    "drawback_desc": "Solicite el reembolso oficial de los aranceles pagados por mercancías rechazadas, defectuosas o reexportadas."
+  },
+  "form": {
+    "title": "Evalúe su ahorro aduanero",
+    "name_label": "Nombre completo",
+    "email_label": "Correo electrónico corporativo",
+    "company_label": "Empresa / Tienda online",
+    "message_label": "Volumen anual de envíos o devoluciones internacionales",
+    "submit_button": "Enviar consulta"
+  }
+}

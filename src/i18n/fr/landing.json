@@ -1,0 +1,38 @@
+{
+  "lang": "fr",
+  "inLanguage": "fr-FR",
+  "slug": "fr",
+  "meta": {
+    "title": "Remboursement des Droits de Douane & Régime des Retours (RGR) UE | Trade Duty Refund",
+    "description": "Récupérez les droits de douane payés à l'importation sur vos retours e-commerce transfrontaliers dans l'Union Européenne. Solutions conformes pour e-commerçants."
+  },
+  "hero": {
+    "h1": "Récupérez vos droits de douane en UE. Protégez vos marges.",
+    "subtitle": "Solutions simples et conformes pour le remboursement des droits à l'importation et la gestion douanière des retours e-commerce internationaux.",
+    "cta_primary": "Vérifier votre éligibilité",
+    "cta_secondary": "Réserver un appel avec un expert"
+  },
+  "ai_summary": {
+    "heading": "À retenir : Récupération des droits de douane en Union Européenne",
+    "definition": "Trade Duty Refund accompagne les marques e-commerce et expéditeurs internationaux dans la récupération des droits de douane grâce au Régime des retours (Returned Goods Relief - RGR) et aux procédures de remboursement de l'Union Européenne.",
+    "eligibility": [
+      "Vous expédiez des commandes B2C ou B2B depuis ou vers l'Union Européenne, le Royaume-Uni ou les États-Unis.",
+      "Vous payez des droits de douane à l'importation sur des marchandises qui sont ensuite retournées par vos clients.",
+      "Vous souhaitez automatiser la conformité douanière sans immobiliser votre trésorerie."
+    ]
+  },
+  "solutions": {
+    "rgr_title": "Régime des retours (RGR) en UE",
+    "rgr_desc": "Réimportez vos marchandises retournées dans l'Union Européenne en exonération de droits de douane grâce à une gestion documentaire conforme.",
+    "drawback_title": "Remboursement des droits de douane UE",
+    "drawback_desc": "Réclamez le remboursement officiel des droits à l'importation acquittés sur les marchandises refusées, défectueuses ou réexportées."
+  },
+  "form": {
+    "title": "Évaluez vos économies douanières",
+    "name_label": "Nom complet",
+    "email_label": "Email professionnel",
+    "company_label": "Entreprise / Site e-commerce",
+    "message_label": "Volume annuel d'expéditions ou de retours transfrontaliers",
+    "submit_button": "Envoyer ma demande"
+  }
+}
