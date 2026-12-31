@@ -43,7 +43,7 @@
   "case_study": {
     "badge": "Cas concret • E-commerce Mode",
     "title": "Ne laissez plus les retours internationaux détruire vos marges",
-    "subtitle": "Exemple réel pour le retour d'un pull en laine (valeur 300 €), fabriqué au Vietnam et expédié via UPS.",
+    "subtitle": "Exemple concret d'un pull en laine (valeur 300 €) fabriqué au Vietnam et importé en Union Européenne. L'article est vendu en ligne à des consommateurs UK et US, puis renvoyé sans avoir été utilisé. Découvrez les frais auxquels le vendeur est exposé et l'économie substantielle que TDR lui apporte.",
     "tabs": {
       "us": "🇺🇸 Retour depuis les États-Unis",
       "uk": "🇬🇧 Retour depuis le Royaume-Uni"
@@ -62,12 +62,12 @@
       },
       "step2": {
         "title": "2. Réimportation en UE (Procédure RGR)",
-        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais UPS évités",
+        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais du transporteur express évités",
         "amount": "+ 126,60 €",
         "details": [
           "Droits de douane UE évités (12 % sur 300 €) : 36,00 €",
           "TVA import évitée (20 % sur 336 €) : 67,20 €",
-          "Frais d'avance de fonds UPS évités (19,50 € HT + TVA) : 23,40 €",
+          "Frais d'avance de fonds du transporteur express évités (19,50 € HT + TVA) : 23,40 €",
           "Total économisé grâce au régime RGR : 126,60 €"
         ]
       },
@@ -91,12 +91,12 @@
       },
       "step2": {
         "title": "2. Réimportation en UE (Procédure RGR)",
-        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais UPS évités",
+        "subtitle": "Exonération des droits de douane (12 %), TVA (20 %) et frais du transporteur express évités",
         "amount": "+ 126,60 €",
         "details": [
           "Droits de douane UE évités (12 % sur 300 €) : 36,00 €",
           "TVA import évitée (20 % sur 336 €) : 67,20 €",
-          "Frais d'avance de fonds UPS évités (19,50 € HT + TVA) : 23,40 €",
+          "Frais d'avance de fonds du transporteur express évités (19,50 € HT + TVA) : 23,40 €",
           "Total économisé grâce au régime RGR : 126,60 €"
         ]
       },

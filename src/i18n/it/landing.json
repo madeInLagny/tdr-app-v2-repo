@@ -43,7 +43,7 @@
   "case_study": {
     "badge": "Caso pratico • E-commerce moda",
     "title": "Non lasciare che i resi internazionali erodano i tuoi margini",
-    "subtitle": "Esempio di reso di un maglione di lana (valore 300 €), prodotto in Vietnam e spedito con UPS.",
+    "subtitle": "Esempio concreto di un maglione di lana (valore 300 €) prodotto in Vietnam e importato nell'Unione Europea. L'articolo viene venduto online a consumatori nel Regno Unito e negli Stati Uniti, quindi restituito senza essere stato utilizzato. Scopri i costi a cui è esposto il venditore e il risparmio sostanziale offerto da TDR.",
     "tabs": {
       "us": "🇺🇸 Reso dagli Stati Uniti",
       "uk": "🇬🇧 Reso dal Regno Unito"
@@ -62,12 +62,12 @@
       },
       "step2": {
         "title": "2. Reimportazione nell'UE (regime RGR)",
-        "subtitle": "Esenzione da dazi doganali (12 %), IVA (20 %) e spese UPS evitate",
+        "subtitle": "Esenzione dai dazi doganali (12 %), IVA (20 %) e oneri del corriere espresso evitati",
         "amount": "+ 126,60 €",
         "details": [
           "Dazi doganali UE evitati (12 % su 300 €): 36,00 €",
           "IVA all'importazione evitata (20 % su 336 €): 67,20 €",
-          "Spese UPS di anticipazione fondi evitate (19,50 € + IVA): 23,40 €",
+          "Oneri di anticipo del corriere espresso evitati (19,50 € + IVA): 23,40 €",
           "Risparmio totale grazie al regime RGR: 126,60 €"
         ]
       },
@@ -91,12 +91,12 @@
       },
       "step2": {
         "title": "2. Reimportazione nell'UE (regime RGR)",
-        "subtitle": "Esenzione da dazi doganali (12 %), IVA (20 %) e spese UPS evitate",
+        "subtitle": "Esenzione dai dazi doganali (12 %), IVA (20 %) e oneri del corriere espresso evitati",
         "amount": "+ 126,60 €",
         "details": [
           "Dazi doganali UE evitati (12 % su 300 €): 36,00 €",
           "IVA all'importazione evitata (20 % su 336 €): 67,20 €",
-          "Spese UPS di anticipazione fondi evitate (19,50 € + IVA): 23,40 €",
+          "Oneri di anticipo del corriere espresso evitati (19,50 € + IVA): 23,40 €",
           "Risparmio totale grazie al regime RGR: 126,60 €"
         ]
       },

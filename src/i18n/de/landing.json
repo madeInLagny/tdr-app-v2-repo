@@ -43,7 +43,7 @@
   "case_study": {
     "badge": "Praxisbeispiel • Mode-E-Commerce",
     "title": "Lassen Sie internationale Retouren Ihre Margen nicht länger belasten",
-    "subtitle": "Beispiel einer Retoure: Wollpullover im Wert von 300 €, hergestellt in Vietnam und mit UPS versandt.",
+    "subtitle": "Praxisbeispiel eines Wollpullovers (Wert: 300 €), der in Vietnam hergestellt und in die Europäische Union eingeführt wurde. Der Artikel wird online an Verbraucher in Großbritannien und den USA verkauft und anschließend unbenutzt zurückgesendet. Entdecken Sie die Abgaben, denen der Händler ausgesetzt ist, und die erhebliche Ersparnis durch TDR.",
     "tabs": {
       "us": "🇺🇸 Retoure aus den USA",
       "uk": "🇬🇧 Retoure aus dem Vereinigten Königreich"
@@ -62,12 +62,12 @@
       },
       "step2": {
         "title": "2. Wiedereinfuhr in die EU (Rückwarenregelung, RGR)",
-        "subtitle": "Ersparnis durch Befreiung von Zoll (12 %), MwSt. (20 %) und UPS-Gebühren",
+        "subtitle": "Befreiung von Einfuhrzöllen (12 %), Einfuhrumsatzsteuer (20 %) und Gebühren des Expressdienstleisters",
         "amount": "+ 126,60 €",
         "details": [
           "Vermiedener EU-Zoll (12 % auf 300 €): 36,00 €",
           "Vermiedene Einfuhrumsatzsteuer (20 % auf 336 €): 67,20 €",
-          "Vermiedene UPS-Auslagepauschale (19,50 € netto zzgl. MwSt.): 23,40 €",
+          "Vermiedene Vorlageprovision des Expressdienstleisters (19,50 € netto + MwSt.): 23,40 €",
           "Gesamtersparnis durch die Rückwarenregelung (RGR): 126,60 €"
         ]
       },
@@ -91,12 +91,12 @@
       },
       "step2": {
         "title": "2. Wiedereinfuhr in die EU (Rückwarenregelung, RGR)",
-        "subtitle": "Ersparnis durch Befreiung von Zoll (12 %), MwSt. (20 %) und UPS-Gebühren",
+        "subtitle": "Befreiung von Einfuhrzöllen (12 %), Einfuhrumsatzsteuer (20 %) und Gebühren des Expressdienstleisters",
         "amount": "+ 126,60 €",
         "details": [
           "Vermiedener EU-Zoll (12 % auf 300 €): 36,00 €",
           "Vermiedene Einfuhrumsatzsteuer (20 % auf 336 €): 67,20 €",
-          "Vermiedene UPS-Auslagepauschale (19,50 € netto zzgl. MwSt.): 23,40 €",
+          "Vermiedene Vorlageprovision des Expressdienstleisters (19,50 € netto + MwSt.): 23,40 €",
           "Gesamtersparnis durch die Rückwarenregelung (RGR): 126,60 €"
         ]
       },

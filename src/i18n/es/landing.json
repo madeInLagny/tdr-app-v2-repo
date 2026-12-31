@@ -43,7 +43,7 @@
   "case_study": {
     "badge": "Caso práctico • E-commerce de moda",
     "title": "No permita que las devoluciones internacionales reduzcan sus márgenes",
-    "subtitle": "Ejemplo de devolución de un jersey de lana (valor: 300 €), fabricado en Vietnam y enviado por UPS.",
+    "subtitle": "Ejemplo concreto de un jersey de lana (valor: 300 €) fabricado en Vietnam e importado en la Unión Europea. El artículo se vende en línea a consumidores del Reino Unido y Estados Unidos, y posteriormente se devuelve sin haber sido utilizado. Descubra los costes a los que se expone el vendedor y el ahorro sustancial que TDR le aporta.",
     "tabs": {
       "us": "🇺🇸 Devolución desde Estados Unidos",
       "uk": "🇬🇧 Devolución desde el Reino Unido"
@@ -62,12 +62,12 @@
       },
       "step2": {
         "title": "2. Reimportación en la UE (régimen RGR)",
-        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos de UPS evitados",
+        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos del transportista exprés evitados",
         "amount": "+ 126,60 €",
         "details": [
           "Derechos de aduana de la UE evitados (12 % sobre 300 €): 36,00 €",
           "IVA a la importación evitado (20 % sobre 336 €): 67,20 €",
-          "Gastos de anticipo de fondos de UPS evitados (19,50 € + IVA): 23,40 €",
+          "Gastos de adelanto de fondos del transportista exprés evitados (19,50 € + IVA): 23,40 €",
           "Ahorro total gracias al régimen RGR: 126,60 €"
         ]
       },
@@ -91,12 +91,12 @@
       },
       "step2": {
         "title": "2. Reimportación en la UE (régimen RGR)",
-        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos de UPS evitados",
+        "subtitle": "Exención de derechos de aduana (12 %), IVA (20 %) y gastos del transportista exprés evitados",
         "amount": "+ 126,60 €",
         "details": [
           "Derechos de aduana de la UE evitados (12 % sobre 300 €): 36,00 €",
           "IVA a la importación evitado (20 % sobre 336 €): 67,20 €",
-          "Gastos de anticipo de fondos de UPS evitados (19,50 € + IVA): 23,40 €",
+          "Gastos de adelanto de fondos del transportista exprés evitados (19,50 € + IVA): 23,40 €",
           "Ahorro total gracias al régimen RGR: 126,60 €"
         ]
       },

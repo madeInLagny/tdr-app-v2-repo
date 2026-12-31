@@ -43,7 +43,7 @@
   "case_study": {
     "badge": "Przykład z praktyki • Moda e-commerce",
     "title": "Nie pozwól, by międzynarodowe zwroty obniżały Twoje marże",
-    "subtitle": "Przykład zwrotu wełnianego swetra o wartości 300 €, wyprodukowanego w Wietnamie i wysłanego przez UPS.",
+    "subtitle": "Konkretny przykład wełnianego swetra (wartość 300 €) wyprodukowanego w Wietnamie i zaimportowanego do Unii Europejskiej. Produkt jest sprzedawany online konsumentom w Wielkiej Brytanii i USA, a następnie zwracany w stanie nieużywanym. Poznaj koszty, na jakie narażony jest sprzedawca, oraz znaczące oszczędności, jakie zapewnia TDR.",
     "tabs": {
       "us": "🇺🇸 Zwrot ze Stanów Zjednoczonych",
       "uk": "🇬🇧 Zwrot z Wielkiej Brytanii"
@@ -62,12 +62,12 @@
       },
       "step2": {
         "title": "2. Powrotny przywóz do UE (procedura RGR)",
-        "subtitle": "Zwolnienie z cła (12 %), VAT (20 %) oraz uniknięte opłaty UPS",
+        "subtitle": "Zwolnienie z cła (12 %), podatku VAT (20 %) oraz uniknięcie opłat kuriera ekspresowego",
         "amount": "+ 126,60 €",
         "details": [
           "Uniknięte cło UE (12 % od 300 €): 36,00 €",
           "Uniknięty VAT importowy (20 % od 336 €): 67,20 €",
-          "Uniknięta opłata UPS za wyłożenie środków (19,50 € netto + VAT): 23,40 €",
+          "Uniknięte opłaty manipulacyjne kuriera ekspresowego (19,50 € netto + VAT): 23,40 €",
           "Łączna oszczędność dzięki procedurze RGR: 126,60 €"
         ]
       },
@@ -91,12 +91,12 @@
       },
       "step2": {
         "title": "2. Powrotny przywóz do UE (procedura RGR)",
-        "subtitle": "Zwolnienie z cła (12 %), VAT (20 %) oraz uniknięte opłaty UPS",
+        "subtitle": "Zwolnienie z cła (12 %), podatku VAT (20 %) oraz uniknięcie opłat kuriera ekspresowego",
         "amount": "+ 126,60 €",
         "details": [
           "Uniknięte cło UE (12 % od 300 €): 36,00 €",
           "Uniknięty VAT importowy (20 % od 336 €): 67,20 €",
-          "Uniknięta opłata UPS za wyłożenie środków (19,50 € netto + VAT): 23,40 €",
+          "Uniknięte opłaty manipulacyjne kuriera ekspresowego (19,50 € netto + VAT): 23,40 €",
           "Łączna oszczędność dzięki procedurze RGR: 126,60 €"
         ]
       },
