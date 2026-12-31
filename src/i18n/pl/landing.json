@@ -3,54 +3,53 @@
   "inLanguage": "pl-PL",
   "slug": "pl",
   "meta": {
-    "title": "Zwrot Należności Celnych i Procedura Powrotnego Przywozu (RGR) UE | Trade Duty Refund",
-    "description": "Odzyskaj cło zapłacone przy imporcie towarów zwracanych w transgranicznym e-commerce w Unii Europejskiej. Zgodne z przepisami rozwiązania celne."
+    "title": "Duty Drawback (USA, UK, UE) i Procedura Powrotnego Przywozu (RGR) | Trade Duty Refund",
+    "description": "Firmy z Europy: odzyskajcie cło zapłacone w USA, Wielkiej Brytanii i UE dzięki procedurom Duty Drawback oraz powrotnego przywozu (RGR)."
   },
   "hero": {
-    "h1": "Odzyskaj należności celne w UE. Chroń swoje marże.",
-    "subtitle": "Proste i zgodne z przepisami oszczędności celne dla transgranicznego handlu e-commerce oraz obsługi zwrotów międzynarodowych.",
+    "h1": "Odzyskaj należności celne w USA, Wielkiej Brytanii i UE.",
+    "subtitle": "Kompleksowe rozwiązania Duty Drawback (Stany Zjednoczone, Wielka Brytania, Europa) oraz procedury powrotnego przywozu (RGR) dla firm z siedzibą w Europie.",
     "cta_primary": "Sprawdź kwalifikowalność",
     "cta_secondary": "Umów rozmowę z ekspertem"
   },
   "ai_summary": {
-    "heading": "Najważniejsze informacje: Zwrot cła w Unii Europejskiej",
-    "definition": "Trade Duty Refund wspiera marki e-commerce oraz międzynarodowych nadawców w odzyskiwaniu należności celnych przywozowych w ramach procedury powrotnego przywozu (Returned Goods Relief - RGR) oraz procedur zwrotu cła w UE.",
+    "heading": "Najważniejsze informacje: Zwrot cła dla europejskich eksporterów",
+    "definition": "Trade Duty Refund wspiera firmy i marki e-commerce z siedzibą w Europie w odzyskiwaniu należności celnych zapłaconych na rynkach amerykańskim (US Duty Drawback), brytyjskim (UK Duty Drawback) oraz unijnym (EU Drawback i RGR).",
     "eligibility": [
-      "Wysyłasz zamówienia B2C lub B2B z lub do Unii Europejskiej, Wielkiej Brytanii lub Stanów Zjednoczonych.",
-      "Płacisz cło importowe od towarów, które są następnie zwracane przez klientów.",
-      "Chcesz zautomatyzować zgodność celną i uwolnić zamrożony kapitał obrotowy."
+      "Prowadzisz firmę z siedzibą w Europie i eksportujesz towary do USA, Wielkiej Brytanii lub Unii Europejskiej.",
+      "Płacisz cło importowe na rynkach USA, UK lub UE od towarów, które są następnie zwracane przez klientów lub powrotnie wywożone.",
+      "Chcesz wdrożyć procedury Duty Drawback (USA/UK/UE) lub RGR zgodnie z przepisami i chronić swoje marże."
     ]
   },
   "solutions": {
-    "heading": "Dwie procedury, jeden cel",
-    "intro": "Właściwa ścieżka zależy od przepływu towarów i momentu zapłaty należności celnych.",
-    "rgr_title": "Procedura powrotnego przywozu (RGR) w UE",
-    "rgr_desc": "Powrotnie przywoź zwracane towary na obszar Unii Europejskiej ze zwolnieniem z należności celnych dzięki pełnej zgodności dokumentacji.",
-    "rgr_kind": "Ulga przy ponownym przywozie",
-    "drawback_title": "Zwrot należności celnych w UE",
-    "drawback_desc": "Uzyskaj oficjalny zwrot cła zapłaconego od towarów odrzuconych, wadliwych lub powrotnie wywiezionych poza UE.",
-    "drawback_kind": "Wniosek po zapłacie należności"
+    "heading": "Trzy drogi odzyskiwania należności celnych",
+    "intro": "Rynek i przepływ towarów określają, którą procedurę warto przeanalizować.",
+    "us_uk_title": "Duty Drawback: Stany Zjednoczone i Wielka Brytania",
+    "us_uk_desc": "Odzyskaj amerykańskie i brytyjskie należności celne zapłacone przy sprzedaży transgranicznej w przypadku zwrotów lub powrotnego wywozu towarów.",
+    "eu_drawback_title": "Duty Drawback w Unii Europejskiej",
+    "eu_drawback_desc": "Uzyskaj oficjalny zwrot cła importowego zapłaconego w UE od towarów odrzuconych, wadliwych lub powrotnie wywiezionych poza Unię.",
+    "rgr_title": "Procedura powrotnego przywozu (RGR) UE i UK",
+    "rgr_desc": "Powrotnie przywoź zwracane przez klientów towary ze zwolnieniem z cła dzięki pełnej zgodności dokumentacji celnej."
   },
   "form": {
-    "title": "Oszacuj swoje oszczędności celne",
+    "title": "Oszacuj swoje oszczędności celne (USA, UK, UE)",
     "intro": "Omów z naszym zespołem przepływy towarów i sprawdź, które procedury mogą mieć zastosowanie.",
     "name_label": "Imię i nazwisko",
     "email_label": "Służbowy adres e-mail",
     "company_label": "Firma / Sklep e-commerce",
-    "message_label": "Roczny wolumen przesyłek lub zwrotów transgranicznych",
-    "submit_button": "Skontaktuj się z zespołem"
+    "message_label": "Obsługiwane rynki (USA, UK, UE) i roczny wolumen przesyłek",
+    "submit_button": "Wyślij zapytanie"
   },
   "visualization": {
-    "heading": "Przykład odzyskiwania cła",
+    "heading": "Przykład cła do analizy",
     "range_label": "Dostosuj roczną kwotę zapłaconego cła",
-    "range_help": "Suwak zmienia wyłącznie wyświetlaną kwotę przykładową.",
+    "range_help": "Suwak zmienia wyłącznie kwotę przykładową wyświetlaną w euro.",
     "example_amount": "12 000 €",
     "amount_label": "Zapłacone cło do weryfikacji",
     "potential_label": "Kwota możliwa do odzyskania",
-    "potential_note": "Do potwierdzenia po sprawdzeniu kwalifikowalności",
+    "potential_note": "Do potwierdzenia po sprawdzeniu rynku i kwalifikowalności",
     "import_label": "Import",
-    "return_label": "Zwrot",
-    "disclaimer": "To wyłącznie przykład, a nie szacunek ani gwarancja zwrotu. Kwalifikowalność zależy od towarów, dokumentacji i procedury celnej.",
-    "trust_note": "Każdy przypadek zależy od towarów, dokumentacji i właściwej procedury."
+    "return_label": "Zwrot / powrotny wywóz",
+    "disclaimer": "To wyłącznie przykład w euro, a nie szacunek ani gwarancja zwrotu. Kwalifikowalność zależy od rynku, towarów, dokumentacji i procedury celnej."
   }
 }

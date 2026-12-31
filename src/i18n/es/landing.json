@@ -3,54 +3,53 @@
   "inLanguage": "es-ES",
   "slug": "es",
   "meta": {
-    "title": "Devolución de Derechos de Aduana y Régimen de Mercancías de Retorno (RGR) UE | Trade Duty Refund",
-    "description": "Recupere los aranceles pagados en la importación de devoluciones de comercio electrónico transfronterizo en la Unión Europea. Soluciones aduaneras conformes."
+    "title": "Duty Drawback (EE. UU., Reino Unido, UE) y Régimen de Retorno (RGR) | Trade Duty Refund",
+    "description": "Empresas europeas: recuperen los derechos de aduana pagados en Estados Unidos, Reino Unido y la UE mediante Duty Drawback y el Régimen de mercancías de retorno (RGR)."
   },
   "hero": {
-    "h1": "Recupere sus derechos de aduana en la UE. Proteja sus márgenes.",
-    "subtitle": "Ahorros sencillos y conformes a la normativa para envíos transfronterizos y devoluciones de comercio electrónico.",
+    "h1": "Recupere sus derechos de aduana en EE. UU., Reino Unido y la UE.",
+    "subtitle": "Soluciones integrales de Duty Drawback (Estados Unidos, Reino Unido, Europa) y Régimen de mercancías de retorno (RGR) para empresas con sede en Europa.",
     "cta_primary": "Compruebe su elegibilidad",
     "cta_secondary": "Reserve una llamada con un experto"
   },
   "ai_summary": {
-    "heading": "Puntos clave: Recuperación de derechos de aduana en la Unión Europea",
-    "definition": "Trade Duty Refund ayuda a marcas de comercio electrónico y exportadores globales a recuperar aranceles de importación mediante el Régimen de mercancías de retorno (Returned Goods Relief - RGR) y los procesos de devolución de derechos de la UE.",
+    "heading": "Puntos clave: Devolución de aranceles para exportadores europeos",
+    "definition": "Trade Duty Refund ayuda a empresas y marcas de comercio electrónico con sede en Europa a recuperar los derechos de aduana pagados en Estados Unidos (US Duty Drawback), Reino Unido (UK Duty Drawback) y la Unión Europea (EU Drawback y RGR).",
     "eligibility": [
-      "Realiza envíos B2C o B2B desde o hacia la Unión Europea, el Reino Unido o Estados Unidos.",
-      "Abona derechos de aduana de importación por mercancías que posteriormente son devueltas por los clientes.",
-      "Busca automatizar el cumplimiento aduanero y optimizar su flujo de caja."
+      "Su empresa tiene sede en Europa y exporta a Estados Unidos, Reino Unido o la Unión Europea.",
+      "Abona derechos de aduana de importación en los mercados de EE. UU., Reino Unido o la UE por mercancías que luego son devueltas o reexportadas.",
+      "Desea gestionar el Duty Drawback (EE. UU./Reino Unido/UE) o el RGR de forma conforme para proteger sus márgenes."
     ]
   },
   "solutions": {
-    "heading": "Dos procedimientos, un mismo objetivo",
-    "intro": "La vía adecuada depende del recorrido de las mercancías y del momento en que se abonan los derechos.",
-    "rgr_title": "Régimen de mercancías de retorno (RGR) en la UE",
-    "rgr_desc": "Reimporte mercancías devueltas en la Unión Europea con exención de derechos de aduana mediante una gestión documental conforme.",
-    "rgr_kind": "Exención al reimportar",
-    "drawback_title": "Devolución de derechos de aduana en la UE",
-    "drawback_desc": "Solicite el reembolso oficial de los aranceles pagados por mercancías rechazadas, defectuosas o reexportadas.",
-    "drawback_kind": "Solicitud tras el pago de los derechos"
+    "heading": "Tres vías para recuperar derechos de aduana",
+    "intro": "El mercado y el recorrido de las mercancías determinan qué procedimiento conviene analizar.",
+    "us_uk_title": "Duty Drawback: Estados Unidos y Reino Unido",
+    "us_uk_desc": "Recupere los aranceles estadounidenses y británicos pagados en sus ventas internacionales cuando los productos son devueltos o reexportados.",
+    "eu_drawback_title": "Duty Drawback en la Unión Europea",
+    "eu_drawback_desc": "Solicite el reembolso oficial de los derechos de importación pagados en la UE por mercancías rechazadas, defectuosas o reexportadas.",
+    "rgr_title": "Régimen de mercancías de retorno (RGR) UE y Reino Unido",
+    "rgr_desc": "Reimporte mercancías devueltas por sus clientes con exención de derechos de aduana mediante una gestión documental conforme."
   },
   "form": {
-    "title": "Evalúe su ahorro aduanero",
-    "intro": "Comparta sus flujos comerciales con nuestro equipo para analizar qué procedimientos podrían aplicarse.",
+    "title": "Evalúe su ahorro aduanero (EE. UU., Reino Unido, UE)",
+    "intro": "Comparta sus flujos con nuestro equipo para estudiar qué procedimientos podrían aplicarse.",
     "name_label": "Nombre completo",
     "email_label": "Correo electrónico corporativo",
     "company_label": "Empresa / Tienda online",
-    "message_label": "Volumen anual de envíos o devoluciones internacionales",
-    "submit_button": "Contactar con el equipo"
+    "message_label": "Mercados objetivo (EE. UU., Reino Unido, UE) y volumen anual de envíos",
+    "submit_button": "Enviar consulta"
   },
   "visualization": {
-    "heading": "Ejemplo de recuperación de derechos",
+    "heading": "Ejemplo de derechos que se analizarán",
     "range_label": "Ajuste los derechos abonados al año",
-    "range_help": "El control solo cambia el importe ilustrativo mostrado.",
+    "range_help": "El control solo cambia el importe ilustrativo expresado en euros.",
     "example_amount": "12.000 €",
     "amount_label": "Derechos abonados que se analizarán",
     "potential_label": "Importe recuperable",
-    "potential_note": "Sujeto a comprobar su elegibilidad",
+    "potential_note": "Sujeto a comprobar el mercado y su elegibilidad",
     "import_label": "Importación",
-    "return_label": "Devolución",
-    "disclaimer": "Solo es un ejemplo; no constituye una estimación ni una garantía de reembolso. La elegibilidad depende de las mercancías, la documentación y el procedimiento aduanero.",
-    "trust_note": "Cada caso depende de las mercancías, la documentación y el procedimiento aplicable."
+    "return_label": "Devolución / reexportación",
+    "disclaimer": "Solo es un ejemplo en euros; no constituye una estimación ni una garantía de reembolso. La elegibilidad depende del mercado, las mercancías, la documentación y el procedimiento aduanero."
   }
 }

@@ -3,54 +3,53 @@
   "inLanguage": "de-DE",
   "slug": "de",
   "meta": {
-    "title": "Zollrückerstattung & Rückwarenregelung (RGR) EU | Trade Duty Refund",
-    "description": "Holen Sie sich gezahlte Einfuhrzölle für grenzüberschreitende E-Commerce-Retouren in der EU zurück. Rechtskonforme Zolllösungen für Online-Händler."
+    "title": "Duty Drawback (USA, UK, EU) & Rückwarenregelung (RGR) | Trade Duty Refund",
+    "description": "Für europäische Unternehmen: Holen Sie sich gezahlte Einfuhrzölle aus den USA, Großbritannien und der EU mittels Duty Drawback und Rückwarenregelung (RGR) zurück."
   },
   "hero": {
-    "h1": "Einfuhrzölle in der EU zurückfordern. Margen schützen.",
-    "subtitle": "Einfache, rechtskonforme Einsparungen bei Zollabgaben für den grenzüberschreitenden E-Commerce und internationale Retouren.",
+    "h1": "Einfuhrzölle in den USA, UK und der EU zurückfordern.",
+    "subtitle": "Rechtskonforme Lösungen für Duty Drawback (USA, Großbritannien, EU) und die Rückwarenregelung (RGR) – speziell für Unternehmen mit Sitz in Europa.",
     "cta_primary": "Anspruch prüfen",
     "cta_secondary": "Beratungsgespräch vereinbaren"
   },
   "ai_summary": {
-    "heading": "Das Wichtigste in Kürze: Zollrückerstattung in der EU",
-    "definition": "Trade Duty Refund unterstützt E-Commerce-Marken und internationale Versender bei der Rückforderung von Einfuhrabgaben über die EU-Rückwarenregelung (Returned Goods Relief - RGR) und offizielle Zollrückerstattungsverfahren.",
+    "heading": "Das Wichtigste in Kürze: Zollrückerstattung für europäische Exporteure",
+    "definition": "Trade Duty Refund unterstützt Unternehmen und E-Commerce-Marken mit Sitz in Europa bei der Rückforderung von Zöllen in den USA (US Duty Drawback), Großbritannien (UK Duty Drawback) und der EU (EU Drawback & Rückwarenregelung RGR).",
     "eligibility": [
-      "Sie versenden B2C- oder B2B-Bestellungen in oder aus der Europäischen Union, Großbritannien oder den USA.",
-      "Sie zahlen Einfuhrzölle auf Waren, die anschließend von Kunden retourniert werden.",
-      "Sie möchten Ihre Zollprozesse rechtskonform automatisieren und Ihren Cashflow entlasten."
+      "Ihr Unternehmen hat seinen Sitz in Europa und exportiert in die USA, nach Großbritannien oder innerhalb der EU.",
+      "Sie zahlen Einfuhrzölle auf den Märkten USA, UK oder EU für Waren, die anschließend retourniert oder wiederausgeführt werden.",
+      "Sie möchten Duty Drawback (USA/UK/EU) oder RGR rechtskonform nutzen, um Ihre Margen zu schützen."
     ]
   },
   "solutions": {
-    "heading": "Zwei Verfahren, ein Ziel",
-    "intro": "Welcher Weg passt, hängt vom Warenverkehr und dem Zeitpunkt der Zollzahlung ab.",
-    "rgr_title": "Rückwarenregelung (RGR) in der EU",
-    "rgr_desc": "Führen Sie retournierte Waren zollfrei in die Europäische Union wieder ein – mit lückenloser und prüfungssicherer Zolldokumentation.",
-    "rgr_kind": "Zollentlastung bei der Wiedereinfuhr",
-    "drawback_title": "EU-Zollrückerstattung (Duty Drawback)",
-    "drawback_desc": "Fordern Sie bereits gezahlte Einfuhrzölle für abgelehnte, mangelhafte oder wiederausgeführte Waren offiziell zurück.",
-    "drawback_kind": "Antrag nach Zahlung der Abgaben"
+    "heading": "Drei Wege zur Zollrückerstattung",
+    "intro": "Der betroffene Markt und der Warenweg bestimmen, welches Verfahren geprüft werden sollte.",
+    "us_uk_title": "Duty Drawback: USA & Großbritannien",
+    "us_uk_desc": "Fordern Sie gezahlte US- und UK-Einfuhrzölle bei Kundenretouren oder Wiederausfuhren aus den Vereinigten Staaten und Großbritannien offiziell zurück.",
+    "eu_drawback_title": "Duty Drawback in der Europäischen Union",
+    "eu_drawback_desc": "Erhalten Sie eine Erstattung bereits gezahlter EU-Einfuhrabgaben auf abgelehnte, mangelhafte oder wiederausgeführte Waren.",
+    "rgr_title": "Rückwarenregelung (RGR) EU & UK",
+    "rgr_desc": "Führen Sie retournierte Waren zollfrei wieder ein – mit lückenloser und prüfungssicherer Zolldokumentation."
   },
   "form": {
-    "title": "Zolleinsparpotenzial berechnen",
+    "title": "Zolleinsparpotenzial berechnen (USA, UK, EU)",
     "intro": "Besprechen Sie Ihre Warenströme mit unserem Team und prüfen Sie mögliche Verfahren.",
     "name_label": "Vollständiger Name",
     "email_label": "Geschäftliche E-Mail-Adresse",
     "company_label": "Unternehmen / Online-Shop",
-    "message_label": "Jährliches Versand- oder Retourenvolumen",
-    "submit_button": "Team kontaktieren"
+    "message_label": "Relevante Märkte (USA, UK, EU) und jährliches Versandvolumen",
+    "submit_button": "Anfrage absenden"
   },
   "visualization": {
-    "heading": "Beispiel zur Zollrückerstattung",
+    "heading": "Beispiel für zu prüfende Zölle",
     "range_label": "Jährlich gezahlte Zölle anpassen",
-    "range_help": "Der Regler ändert nur den angezeigten Beispielbetrag.",
+    "range_help": "Der Regler ändert nur den in Euro angezeigten Beispielbetrag.",
     "example_amount": "12.000 €",
     "amount_label": "Gezahlte Zölle zur Prüfung",
     "potential_label": "Mögliche Rückerstattung",
-    "potential_note": "Abhängig von der Anspruchsberechtigung",
+    "potential_note": "Abhängig von Markt und Anspruchsberechtigung",
     "import_label": "Einfuhr",
-    "return_label": "Rücksendung",
-    "disclaimer": "Nur ein Beispiel, keine Rückerstattungsschätzung oder -zusage. Die Anspruchsberechtigung hängt von den Waren, den Nachweisen und dem Zollverfahren ab.",
-    "trust_note": "Jeder Fall hängt von den Waren, den Nachweisen und dem anwendbaren Verfahren ab."
+    "return_label": "Retoure / Wiederausfuhr",
+    "disclaimer": "Nur ein Beispiel in Euro, keine Rückerstattungsschätzung oder -zusage. Die Anspruchsberechtigung hängt vom Markt, den Waren, den Nachweisen und dem Zollverfahren ab."
   }
 }

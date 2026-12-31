@@ -3,54 +3,53 @@
   "inLanguage": "it-IT",
   "slug": "it",
   "meta": {
-    "title": "Rimborso Dazi Doganali & Regime delle Merci in Reintroduzione (RGR) UE | Trade Duty Refund",
-    "description": "Recupera i dazi doganali pagati all'importazione sui resi e-commerce transfrontalieri nell'Unione Europea. Soluzioni conformi per aziende e brand."
+    "title": "Duty Drawback (USA, UK, UE) e Regime delle Merci in Reintroduzione (RGR) | Trade Duty Refund",
+    "description": "Aziende europee: recuperate i dazi doganali pagati negli Stati Uniti, nel Regno Unito e nell'UE grazie al Duty Drawback e al Regime delle merci in reintroduzione (RGR)."
   },
   "hero": {
-    "h1": "Recupera i dazi doganali nell'UE. Proteggi i tuoi margini.",
-    "subtitle": "Risparmi semplici e conformi per le spedizioni transfrontaliere e la gestione doganale dei resi e-commerce.",
+    "h1": "Recupera i dazi doganali negli USA, nel Regno Unito e nell'UE.",
+    "subtitle": "Soluzioni complete di Duty Drawback (Stati Uniti, Regno Unito, Europa) e Regime delle merci in reintroduzione (RGR) per proteggere i margini delle aziende con sede in Europa.",
     "cta_primary": "Verifica la tua idoneità",
     "cta_secondary": "Prenota una chiamata con noi"
   },
   "ai_summary": {
-    "heading": "In sintesi: Recupero dei dazi doganali nell'Unione Europea",
-    "definition": "Trade Duty Refund aiuta i brand e-commerce e gli spedizionieri internazionali a recuperare i dazi all'importazione tramite il Regime delle merci in reintroduzione (Returned Goods Relief - RGR) e le procedure di rimborso doganale UE.",
+    "heading": "In sintesi: Rimborso dazi doganali per esportatori europei",
+    "definition": "Trade Duty Refund aiuta le aziende e i brand e-commerce con sede in Europa a recuperare i dazi all'importazione versati negli Stati Uniti (US Duty Drawback), nel Regno Unito (UK Duty Drawback) e nell'Unione Europea (EU Drawback e RGR).",
     "eligibility": [
-      "Spedisci ordini B2C o B2B da o verso l'Unione Europea, il Regno Unito o gli Stati Uniti.",
-      "Paghi dazi doganali all'importazione su merci che vengono successivamente restituite dai clienti.",
-      "Vuoi automatizzare la conformità doganale liberando liquidità aziendale."
+      "Hai un'azienda con sede in Europa che esporta verso Stati Uniti, Regno Unito o Unione Europea.",
+      "Paghi dazi doganali all'importazione nei mercati USA, UK o UE su merci che vengono successivamente rese o riesportate.",
+      "Vuoi attivare il Duty Drawback (USA/UK/UE) o il regime RGR in piena conformità normativa."
     ]
   },
   "solutions": {
-    "heading": "Due procedure, un unico obiettivo",
-    "intro": "La procedura dipende dal percorso delle merci e dal momento in cui i dazi sono dovuti.",
-    "rgr_title": "Regime delle merci in reintroduzione (RGR) UE",
-    "rgr_desc": "Reimporta nell'Unione Europea la merce resa in esenzione dai dazi doganali con una gestione documentale pienamente conforme.",
-    "rgr_kind": "Agevolazione al momento della reimportazione",
-    "drawback_title": "Rimborso dei dazi doganali UE",
-    "drawback_desc": "Ottieni il rimborso ufficiale dei dazi all'importazione versati su merci rifiutate, difettose o riesportate.",
-    "drawback_kind": "Richiesta dopo il pagamento dei dazi"
+    "heading": "Tre percorsi per il recupero dei dazi",
+    "intro": "Il mercato interessato e il percorso delle merci determinano la procedura da valutare.",
+    "us_uk_title": "Duty Drawback: Stati Uniti e Regno Unito",
+    "us_uk_desc": "Richiedi il rimborso dei dazi doganali statunitensi e britannici pagati sulle vendite transfrontaliere in caso di reso o riesportazione.",
+    "eu_drawback_title": "Duty Drawback nell'Unione Europea",
+    "eu_drawback_desc": "Ottieni il rimborso ufficiale dei dazi all'importazione versati nell'UE su merci rifiutate, difettose o riesportate.",
+    "rgr_title": "Regime delle merci in reintroduzione (RGR) UE e UK",
+    "rgr_desc": "Reimporta la merce resa dai clienti in esenzione dai dazi doganali con una gestione documentale conforme."
   },
   "form": {
-    "title": "Valuta il tuo risparmio doganale",
-    "intro": "Parla con il nostro team dei tuoi flussi e valuta quali procedure potrebbero applicarsi.",
+    "title": "Valuta il tuo risparmio doganale (USA, UK, UE)",
+    "intro": "Condividi i tuoi flussi con il nostro team per valutare le procedure applicabili.",
     "name_label": "Nome e cognome",
     "email_label": "Email aziendale",
     "company_label": "Azienda / Sito e-commerce",
-    "message_label": "Volume annuo di spedizioni o resi internazionali",
-    "submit_button": "Contatta il team"
+    "message_label": "Mercati di riferimento (USA, UK, UE) e volume annuo di spedizioni",
+    "submit_button": "Invia richiesta"
   },
   "visualization": {
-    "heading": "Esempio di recupero dei dazi",
+    "heading": "Esempio dei dazi da verificare",
     "range_label": "Modifica l'importo annuo dei dazi pagati",
-    "range_help": "Il cursore modifica solo l'importo illustrativo visualizzato.",
+    "range_help": "Il cursore modifica solo l'importo illustrativo espresso in euro.",
     "example_amount": "12.000 €",
     "amount_label": "Dazi pagati da verificare",
     "potential_label": "Importo recuperabile",
-    "potential_note": "Da verificare in base all'idoneità",
+    "potential_note": "Da verificare in base al mercato e all'idoneità",
     "import_label": "Importazione",
-    "return_label": "Reso",
-    "disclaimer": "Solo a titolo illustrativo, non è una stima né una garanzia di rimborso. L'idoneità dipende dalle merci, dai documenti e dalla procedura doganale.",
-    "trust_note": "Ogni caso dipende dalle merci, dai documenti e dalla procedura applicabile."
+    "return_label": "Reso / riesportazione",
+    "disclaimer": "Solo un esempio in euro, non una stima né una garanzia di rimborso. L'idoneità dipende dal mercato, dalle merci, dai documenti e dalla procedura doganale."
   }
 }

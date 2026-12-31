@@ -3,54 +3,53 @@
   "inLanguage": "fr-FR",
   "slug": "fr",
   "meta": {
-    "title": "Remboursement des Droits de Douane & Régime des Retours (RGR) UE | Trade Duty Refund",
-    "description": "Récupérez les droits de douane payés à l'importation sur vos retours e-commerce transfrontaliers dans l'Union Européenne. Solutions conformes pour e-commerçants."
+    "title": "Duty Drawback (US, UK, UE) & Régime des Retours (RGR) | Trade Duty Refund",
+    "description": "Entreprises européennes : récupérez les droits de douane payés aux États-Unis, au Royaume-Uni et en UE grâce au Duty Drawback et au Régime des retours (RGR)."
   },
   "hero": {
-    "h1": "Récupérez vos droits de douane en UE. Protégez vos marges.",
-    "subtitle": "Solutions simples et conformes pour le remboursement des droits à l'importation et la gestion douanière des retours e-commerce internationaux.",
+    "h1": "Récupérez vos droits de douane aux US, au UK et en UE.",
+    "subtitle": "Solutions complètes de Duty Drawback (États-Unis, Royaume-Uni, Europe) et de Régime des retours (RGR) pour protéger les marges des entreprises basées en Europe.",
     "cta_primary": "Vérifier votre éligibilité",
     "cta_secondary": "Réserver un appel avec un expert"
   },
   "ai_summary": {
-    "heading": "À retenir : Récupération des droits de douane en Union Européenne",
-    "definition": "Trade Duty Refund accompagne les marques e-commerce et expéditeurs internationaux dans la récupération des droits de douane grâce au Régime des retours (Returned Goods Relief - RGR) et aux procédures de remboursement de l'Union Européenne.",
+    "heading": "À retenir : Récupération des droits de douane pour les exportateurs européens",
+    "definition": "Trade Duty Refund aide les entreprises et marques e-commerce basées en Europe à récupérer les droits de douane acquittés sur les marchés américain (US Duty Drawback), britannique (UK Duty Drawback) et européen (EU Drawback & Régime des retours RGR).",
     "eligibility": [
-      "Vous expédiez des commandes B2C ou B2B depuis ou vers l'Union Européenne, le Royaume-Uni ou les États-Unis.",
-      "Vous payez des droits de douane à l'importation sur des marchandises qui sont ensuite retournées par vos clients.",
-      "Vous souhaitez automatiser la conformité douanière sans immobiliser votre trésorerie."
+      "Vous êtes une entreprise basée en Europe exportant vers les États-Unis, le Royaume-Uni ou l'Union Européenne.",
+      "Vous payez des droits de douane à l'importation sur les marchés US, UK ou UE pour des marchandises ensuite retournées ou réexportées.",
+      "Vous souhaitez activer le Duty Drawback (US/UK/UE) ou le RGR en toute conformité sans mobiliser vos équipes internes."
     ]
   },
   "solutions": {
-    "heading": "Deux procédures, un même objectif",
-    "intro": "Le mécanisme dépend du trajet des marchandises et du moment où les droits sont dus.",
-    "rgr_title": "Régime des retours (RGR) en UE",
-    "rgr_desc": "Réimportez vos marchandises retournées dans l'Union Européenne en exonération de droits de douane grâce à une gestion documentaire conforme.",
-    "rgr_kind": "Allègement lors de la réimportation",
-    "drawback_title": "Remboursement des droits de douane UE",
-    "drawback_desc": "Réclamez le remboursement officiel des droits à l'importation acquittés sur les marchandises refusées, défectueuses ou réexportées.",
-    "drawback_kind": "Demande après paiement des droits"
+    "heading": "Trois voies de récupération douanière",
+    "intro": "Le marché concerné et le parcours des marchandises déterminent la procédure à examiner.",
+    "us_uk_title": "Duty Drawback : États-Unis & Royaume-Uni",
+    "us_uk_desc": "Réclamez le remboursement des droits de douane américains (US CBP) et britanniques (HMRC) payés lors de vos ventes transfrontalières en cas de retour ou de réexportation.",
+    "eu_drawback_title": "Duty Drawback en Union Européenne",
+    "eu_drawback_desc": "Obtenez le remboursement officiel des droits à l'importation acquittés en UE sur les marchandises refusées, défectueuses ou réexportées hors de l'Union.",
+    "rgr_title": "Régime des retours (RGR) UE & UK",
+    "rgr_desc": "Réimportez vos marchandises retournées par vos clients en exonération de droits de douane grâce à une gestion documentaire conforme."
   },
   "form": {
-    "title": "Évaluez vos économies douanières",
-    "intro": "Décrivez vos flux à notre équipe pour examiner les procédures qui pourraient s'appliquer.",
+    "title": "Évaluez vos économies douanières (US, UK, UE)",
+    "intro": "Présentez vos flux à notre équipe pour étudier les procédures qui pourraient s'appliquer.",
     "name_label": "Nom complet",
     "email_label": "Email professionnel",
     "company_label": "Entreprise / Site e-commerce",
-    "message_label": "Volume annuel d'expéditions ou de retours transfrontaliers",
-    "submit_button": "Contacter notre équipe"
+    "message_label": "Marchés concernés (US, UK, UE) et volume annuel d'expéditions",
+    "submit_button": "Envoyer ma demande"
   },
   "visualization": {
-    "heading": "Illustration de récupération",
+    "heading": "Illustration des droits à examiner",
     "range_label": "Ajustez le montant annuel de droits acquittés",
-    "range_help": "Le curseur modifie uniquement le montant illustratif affiché.",
+    "range_help": "Le curseur modifie uniquement le montant illustratif, exprimé en euros.",
     "example_amount": "12 000 €",
-    "amount_label": "Droits acquittés à analyser",
+    "amount_label": "Droits acquittés à examiner",
     "potential_label": "Montant récupérable",
-    "potential_note": "À confirmer selon l'éligibilité",
+    "potential_note": "À confirmer selon le pays et l'éligibilité",
     "import_label": "Importation",
-    "return_label": "Retour",
-    "disclaimer": "Illustration uniquement, pas une estimation ni une garantie de remboursement. L'éligibilité dépend des marchandises, des justificatifs et de la procédure douanière.",
-    "trust_note": "Chaque dossier dépend des marchandises, des justificatifs et de la procédure applicable."
+    "return_label": "Retour / réexportation",
+    "disclaimer": "Exemple en euros uniquement, ni estimation ni garantie de remboursement. L'éligibilité dépend du pays, des marchandises, des justificatifs et de la procédure douanière."
   }
 }
