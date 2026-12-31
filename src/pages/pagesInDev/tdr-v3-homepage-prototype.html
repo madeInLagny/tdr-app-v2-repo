@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROTOTYPE: Trade Duty Refund homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Signika:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #3b6281;
+      --accent-hover: #4c7899;
+      --accent-pale: #8eb4c9;
+      --canvas: #11171b;
+      --surface: #172126;
+      --surface-2: #202c32;
+      --line: #33444d;
+      --text: #f4f7f8;
+      --muted: #b1bec4;
+      --font-heading: "Signika", sans-serif;
+      --font-body: "Roboto", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--text);
+      font-family: var(--font-body);
+    }
+    a { color: inherit; }
+    button, a { font: inherit; }
+    .prototype-nav {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 12px 4vw;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-mark { width: 28px; height: 28px; border: 1px solid var(--accent-pale); display: grid; place-items: center; color: var(--accent-pale); }
+    .brand strong { font-family: var(--font-heading); font-size: 18px; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .nav-links a:focus-visible, .cta:focus-visible, .switcher button:focus-visible { outline: 3px solid var(--accent-pale); outline-offset: 3px; }
+    .cta {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--accent);
+      border-radius: 2px;
+      padding: 11px 18px;
+      background: var(--accent);
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .cta.secondary { background: transparent; border-color: var(--line); color: var(--text); }
+    .eyebrow { color: var(--accent-pale); font-size: 13px; letter-spacing: .04em; }
+    h1, h2, h3 { font-family: var(--font-heading); }
+    h1 { max-width: 780px; margin: 16px 0 20px; font-size: clamp(44px, 7vw, 78px); line-height: .98; letter-spacing: -.035em; }
+    h2 { font-size: clamp(32px, 4vw, 48px); line-height: 1.05; }
+    p { line-height: 1.55; }
+    .lead { max-width: 650px; color: #d3dde1; font-size: clamp(18px, 2vw, 22px); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+    .variant { display: none; min-height: calc(100vh - 68px); }
+    .variant.active { display: block; }
+
+    /* Variant A: Operational hero */
+    .operational-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(320px, .82fr);
+      min-height: calc(100vh - 68px);
+    }
+    .operational-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 64px 6vw;
+      border-right: 1px solid var(--line);
+    }
+    .operational-panel {
+      display: grid;
+      align-content: center;
+      padding: 48px 4vw;
+      background:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        var(--surface);
+      background-size: 32px 32px;
+    }
+    .process {
+      max-width: 520px;
+      width: 100%;
+      border: 1px solid var(--line);
+      background: rgba(17,23,27,.94);
+    }
+    .process-head { display: flex; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--line); color: var(--muted); }
+    .process-row { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; min-height: 82px; border-bottom: 1px solid var(--line); }
+    .process-row:last-child { border-bottom: 0; }
+    .process-index { height: 100%; display: grid; place-items: center; border-right: 1px solid var(--line); color: var(--accent-pale); }
+    .process-row div:nth-child(2) { padding: 14px 16px; }
+    .process-row strong { display: block; font-family: var(--font-heading); font-size: 18px; }
+    .process-row small { color: var(--muted); }
+    .process-state { margin-right: 16px; color: var(--accent-pale); font-size: 12px; }
+
+    /* Variant B: Market signal */
+    .market-page { min-height: calc(100vh - 68px); display: flex; flex-direction: column; }
+    .market-header { display: grid; grid-template-columns: 1fr 1fr; min-height: 390px; border-bottom: 1px solid var(--line); }
+    .market-copy { display:flex; flex-direction:column; justify-content:center; padding: 56px 6vw; }
+    .market-copy h1 { max-width: 680px; }
+    .market-aside { border-left: 1px solid var(--line); background: var(--surface); display: grid; align-content: center; padding: 48px 6vw; }
+    .market-stat { border-top: 1px solid var(--line); padding: 18px 0; }
+    .market-stat strong { display: block; color: var(--accent-pale); font-family: var(--font-heading); font-size: 44px; }
+    .market-stat span { color: var(--muted); }
+    .markets { display: grid; grid-template-columns: repeat(3, 1fr); flex: 1; }
+    .market { display: flex; flex-direction: column; justify-content: space-between; min-height: 260px; padding: 32px; border-right: 1px solid var(--line); text-decoration: none; }
+    .market:last-child { border-right: 0; }
+    .market:hover { background: var(--surface); }
+    .market-code { color: var(--accent-pale); font-size: 13px; }
+    .market h2 { margin: 24px 0 8px; }
+    .market p { max-width: 320px; color: var(--muted); }
+
+    /* Variant C: Answer-led */
+    .answer-page { min-height: calc(100vh - 68px); padding: 64px 4vw 48px; }
+    .answer-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, .85fr) minmax(420px, 1.15fr); gap: 6vw; align-items: start; }
+    .answer-title h1 { font-size: clamp(42px, 5.5vw, 68px); }
+    .answer-box { border: 1px solid var(--line); background: var(--surface); }
+    .answer-box-head { display: grid; grid-template-columns: 1fr auto; align-items: center; min-height: 58px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .answer-box-head span { color: var(--muted); }
+    .answer-row { display: grid; grid-template-columns: 120px 1fr 28px; align-items: center; min-height: 92px; border-bottom: 1px solid var(--line); text-decoration: none; }
+    .answer-row:last-child { border-bottom: 0; }
+    .answer-row:hover { background: var(--surface-2); }
+    .answer-row .region { padding-left: 16px; color: var(--accent-pale); font-family: var(--font-heading); }
+    .answer-row strong { display: block; font-family: var(--font-heading); font-size: 20px; }
+    .answer-row small { color: var(--muted); }
+    .answer-arrow { color: var(--accent-pale); }
+
+    .switcher {
+      position: fixed;
+      z-index: 1000;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      display: grid;
+      grid-template-columns: 44px auto 44px;
+      align-items: center;
+      min-height: 52px;
+      border: 1px solid #6d8797;
+      border-radius: 4px;
+      background: #f4f7f8;
+      color: #11171b;
+      box-shadow: 0 12px 32px rgba(0,0,0,.35);
+    }
+    .switcher button { height: 52px; border: 0; background: transparent; color: #11171b; cursor: pointer; font-size: 20px; }
+    .switcher button:hover { background: #dce8ef; }
+    .switcher-label { min-width: 190px; text-align: center; font-size: 13px; font-weight: 500; }
+    .prototype-badge { position: fixed; right: 12px; top: 76px; z-index: 20; padding: 6px 8px; border: 1px solid var(--line); background: var(--canvas); color: var(--muted); font-size: 11px; }
+
+    @media (max-width: 900px) {
+      .nav-links a { display: none; }
+      .operational-hero, .market-header, .answer-grid { grid-template-columns: 1fr; }
+      .operational-copy { border-right: 0; border-bottom: 1px solid var(--line); padding: 48px 6vw; }
+      .operational-panel { padding: 32px 6vw 72px; }
+      .market-aside { border-left: 0; border-top: 1px solid var(--line); }
+      .markets { grid-template-columns: 1fr; }
+      .market { min-height: 190px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .answer-grid { gap: 32px; }
+      .answer-page { padding-top: 48px; }
+    }
+    @media (max-width: 560px) {
+      .prototype-nav { padding-inline: 16px; }
+      .brand strong { max-width: 140px; line-height: 1.1; }
+      .nav-links .cta { padding-inline: 12px; }
+      .operational-copy, .market-copy, .answer-page { padding-inline: 20px; }
+      h1 { font-size: 44px; }
+      .process-row { grid-template-columns: 38px 1fr; }
+      .process-state { display: none; }
+      .answer-row { grid-template-columns: 76px 1fr 24px; }
+      .switcher-label { min-width: 158px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="prototype-badge">PROTOTYPE / throwaway</div>
+  <header class="prototype-nav" aria-label="Prototype navigation">
+    <a class="brand" href="#" aria-label="Trade Duty Refund home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <strong>Trade Duty Refund</strong>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#">Solutions</a>
+      <a href="#">Industries</a>
+      <a href="#">Insights</a>
+      <a href="#">About</a>
+      <a class="cta" href="#message">Message Trade Duty Refund</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="variant active" data-variant="A" aria-label="Variant A: Operational hero">
+      <div class="operational-hero">
+        <div class="operational-copy">
+          <span class="eyebrow">EU / UK / US customs recovery</span>
+          <h1>Recover duties.<br>Unlock cash flow.</h1>
+          <p class="lead">Trade Duty Refund manages duty drawback and returns relief as one clear customs recovery process.</p>
+          <div class="actions">
+            <a class="cta" href="#message">Message Trade Duty Refund</a>
+            <a class="cta secondary" href="#markets">Explore by market</a>
+          </div>
+        </div>
+        <aside class="operational-panel" aria-label="A customs recovery process">
+          <div class="process">
+            <div class="process-head"><span>Customs recovery</span><span>01 / 03</span></div>
+            <div class="process-row">
+              <span class="process-index">01</span>
+              <div><strong>Assess eligibility</strong><small>Jurisdiction, goods and shipment history</small></div>
+              <span class="process-state">Ready</span>
+            </div>
+            <div class="process-row">
+              <span class="process-index">02</span>
+              <div><strong>Recover the duties</strong><small>Claims, evidence and process control</small></div>
+              <span class="process-state">Single contact</span>
+            </div>
+            <div class="process-row">
+              <span class="process-index">03</span>
+              <div><strong>Improve returns economics</strong><small>Cash flow and cross-border costs</small></div>
+              <span class="process-state">Outcome</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="variant" data-variant="B" aria-label="Variant B: Market signal">
+      <div class="market-page">
+        <div class="market-header">
+          <div class="market-copy">
+            <span class="eyebrow">The customs partner for cross-border trade</span>
+            <h1>One contact for duties recovered across borders.</h1>
+            <p class="lead">For importers selling cross-border in apparel, sport and luxury goods.</p>
+            <div class="actions"><a class="cta" href="#message">Message Trade Duty Refund</a></div>
+          </div>
+          <aside class="market-aside">
+            <div class="market-stat"><strong>EU</strong><span>Duty refunds and Returned Goods Relief</span></div>
+            <div class="market-stat"><strong>UK</strong><span>Duty drawback and customs recovery</span></div>
+            <div class="market-stat"><strong>US</strong><span>Drawback and customs refund support</span></div>
+          </aside>
+        </div>
+        <div class="markets" id="markets">
+          <a class="market" href="#">
+            <span class="market-code">01 / EUROPEAN UNION</span>
+            <div><h2>EU duty refund</h2><p>Recover import duties and manage Returned Goods Relief.</p></div>
+            <strong>Explore EU solution →</strong>
+          </a>
+          <a class="market" href="#">
+            <span class="market-code">02 / UNITED KINGDOM</span>
+            <div><h2>UK duty refund</h2><p>Turn customs overpayments and returns costs into recoveries.</p></div>
+            <strong>Explore UK solution →</strong>
+          </a>
+          <a class="market" href="#">
+            <span class="market-code">03 / UNITED STATES</span>
+            <div><h2>US drawback</h2><p>Build a controlled claim process for eligible US imports and exports.</p></div>
+            <strong>Explore US solution →</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="variant" data-variant="C" aria-label="Variant C: Answer-led">
+      <div class="answer-page">
+        <div class="answer-grid">
+          <div class="answer-title">
+            <span class="eyebrow">Cross-border customs answers</span>
+            <h1>What is costing your e-commerce operation?</h1>
+            <p class="lead">Find the customs recovery route that fits your goods, market and return flow.</p>
+            <div class="actions"><a class="cta" href="#message">Message Trade Duty Refund</a></div>
+          </div>
+          <div class="answer-box">
+            <div class="answer-box-head"><strong>Choose a problem</strong><span>3 pathways</span></div>
+            <a class="answer-row" href="#">
+              <span class="region">Cash</span>
+              <span><strong>Recover import duties</strong><small>Duty drawback and duty refunds</small></span>
+              <span class="answer-arrow">→</span>
+            </a>
+            <a class="answer-row" href="#">
+              <span class="region">Returns</span>
+              <span><strong>Reduce return costs</strong><small>Returned Goods Relief and customs relief</small></span>
+              <span class="answer-arrow">→</span>
+            </a>
+            <a class="answer-row" href="#">
+              <span class="region">Growth</span>
+              <span><strong>Sell cross-border profitably</strong><small>EU, UK and US process design</small></span>
+              <span class="answer-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="switcher" role="region" aria-label="Prototype variant switcher">
+    <button type="button" id="previous" aria-label="Previous variant">←</button>
+    <div class="switcher-label" id="switcher-label">A / Operational hero</div>
+    <button type="button" id="next" aria-label="Next variant">→</button>
+  </div>
+
+  <script>
+    const variants = [
+      { key: "A", name: "Operational hero" },
+      { key: "B", name: "Market signal" },
+      { key: "C", name: "Answer-led" }
+    ];
+    const sections = [...document.querySelectorAll(".variant")];
+    const label = document.querySelector("#switcher-label");
+    const requested = new URLSearchParams(location.search).get("variant");
+    let index = Math.max(0, variants.findIndex((item) => item.key === (requested || "A").toUpperCase()));
+
+    function showVariant(nextIndex) {
+      index = (nextIndex + variants.length) % variants.length;
+      sections.forEach((section) => section.classList.toggle("active", section.dataset.variant === variants[index].key));
+      label.textContent = `${variants[index].key} / ${variants[index].name}`;
+      const url = new URL(location.href);
+      url.searchParams.set("variant", variants[index].key);
+      history.replaceState(null, "", url);
+    }
+
+    document.querySelector("#previous").addEventListener("click", () => showVariant(index - 1));
+    document.querySelector("#next").addEventListener("click", () => showVariant(index + 1));
+    document.addEventListener("keydown", (event) => {
+      if (event.target.matches("input, textarea, [contenteditable='true']")) return;
+      if (event.key === "ArrowLeft") showVariant(index - 1);
+      if (event.key === "ArrowRight") showVariant(index + 1);
+    });
+    showVariant(index);
+  </script>
+</body>
+</html>
