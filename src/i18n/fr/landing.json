@@ -22,17 +22,35 @@
     ]
   },
   "solutions": {
+    "heading": "Deux procédures, un même objectif",
+    "intro": "Le mécanisme dépend du trajet des marchandises et du moment où les droits sont dus.",
     "rgr_title": "Régime des retours (RGR) en UE",
     "rgr_desc": "Réimportez vos marchandises retournées dans l'Union Européenne en exonération de droits de douane grâce à une gestion documentaire conforme.",
+    "rgr_kind": "Allègement lors de la réimportation",
     "drawback_title": "Remboursement des droits de douane UE",
-    "drawback_desc": "Réclamez le remboursement officiel des droits à l'importation acquittés sur les marchandises refusées, défectueuses ou réexportées."
+    "drawback_desc": "Réclamez le remboursement officiel des droits à l'importation acquittés sur les marchandises refusées, défectueuses ou réexportées.",
+    "drawback_kind": "Demande après paiement des droits"
   },
   "form": {
     "title": "Évaluez vos économies douanières",
+    "intro": "Décrivez vos flux à notre équipe pour examiner les procédures qui pourraient s'appliquer.",
     "name_label": "Nom complet",
     "email_label": "Email professionnel",
     "company_label": "Entreprise / Site e-commerce",
     "message_label": "Volume annuel d'expéditions ou de retours transfrontaliers",
-    "submit_button": "Envoyer ma demande"
+    "submit_button": "Contacter notre équipe"
+  },
+  "visualization": {
+    "heading": "Illustration de récupération",
+    "range_label": "Ajustez le montant annuel de droits acquittés",
+    "range_help": "Le curseur modifie uniquement le montant illustratif affiché.",
+    "example_amount": "12 000 €",
+    "amount_label": "Droits acquittés à analyser",
+    "potential_label": "Montant récupérable",
+    "potential_note": "À confirmer selon l'éligibilité",
+    "import_label": "Importation",
+    "return_label": "Retour",
+    "disclaimer": "Illustration uniquement, pas une estimation ni une garantie de remboursement. L'éligibilité dépend des marchandises, des justificatifs et de la procédure douanière.",
+    "trust_note": "Chaque dossier dépend des marchandises, des justificatifs et de la procédure applicable."
   }
 }

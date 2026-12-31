@@ -22,17 +22,35 @@
     ]
   },
   "solutions": {
+    "heading": "Due procedure, un unico obiettivo",
+    "intro": "La procedura dipende dal percorso delle merci e dal momento in cui i dazi sono dovuti.",
     "rgr_title": "Regime delle merci in reintroduzione (RGR) UE",
     "rgr_desc": "Reimporta nell'Unione Europea la merce resa in esenzione dai dazi doganali con una gestione documentale pienamente conforme.",
+    "rgr_kind": "Agevolazione al momento della reimportazione",
     "drawback_title": "Rimborso dei dazi doganali UE",
-    "drawback_desc": "Ottieni il rimborso ufficiale dei dazi all'importazione versati su merci rifiutate, difettose o riesportate."
+    "drawback_desc": "Ottieni il rimborso ufficiale dei dazi all'importazione versati su merci rifiutate, difettose o riesportate.",
+    "drawback_kind": "Richiesta dopo il pagamento dei dazi"
   },
   "form": {
     "title": "Valuta il tuo risparmio doganale",
+    "intro": "Parla con il nostro team dei tuoi flussi e valuta quali procedure potrebbero applicarsi.",
     "name_label": "Nome e cognome",
     "email_label": "Email aziendale",
     "company_label": "Azienda / Sito e-commerce",
     "message_label": "Volume annuo di spedizioni o resi internazionali",
-    "submit_button": "Invia richiesta"
+    "submit_button": "Contatta il team"
+  },
+  "visualization": {
+    "heading": "Esempio di recupero dei dazi",
+    "range_label": "Modifica l'importo annuo dei dazi pagati",
+    "range_help": "Il cursore modifica solo l'importo illustrativo visualizzato.",
+    "example_amount": "12.000 €",
+    "amount_label": "Dazi pagati da verificare",
+    "potential_label": "Importo recuperabile",
+    "potential_note": "Da verificare in base all'idoneità",
+    "import_label": "Importazione",
+    "return_label": "Reso",
+    "disclaimer": "Solo a titolo illustrativo, non è una stima né una garanzia di rimborso. L'idoneità dipende dalle merci, dai documenti e dalla procedura doganale.",
+    "trust_note": "Ogni caso dipende dalle merci, dai documenti e dalla procedura applicabile."
   }
 }

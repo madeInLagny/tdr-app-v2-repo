@@ -2,7 +2,14 @@ import gulp from "gulp";
 import fileInclude from "gulp-file-include";
 import i18n from "gulp-i18n-localize";
 import path from "path";
-import { readdirSync, statSync } from "fs";
+import {
+  copyFileSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  statSync,
+  writeFileSync,
+} from "fs";
 import { deleteAsync } from "del";
 import sitemap from "gulp-sitemap";
 import entities from "gulp-html-entities";
@@ -10,7 +17,11 @@ import flatten from "gulp-flatten";
 
 /* eBooks and downloads removed from delete/copy methods as these assets are static */
 const paths = {
-  specificHtml: ["src/pages/**/*.html", "!src/pages/pagesInDev/*.html"],
+  specificHtml: [
+    "src/pages/**/*.html",
+    "!src/pages/pagesInDev/*.html",
+    "!src/pages/eu-customs-recovery.html",
+  ],
   i18n: "src/i18n/tdr-app-v2-en/**/",
   blocks: "src/blocks/",
   dist: "dist/tdr-app-v2-en",
@@ -69,6 +80,72 @@ export const buildSpecificHtml = () => {
     .pipe(gulp.dest("dist/tdr-app-v2-en"));
 };
 
+const euLandingLocales = ["fr", "de", "it", "es", "pl"];
+const euLandingTemplate = "src/pages/eu-customs-recovery.html";
+const euLandingAssets = {
+  css: "src/css/custom/eu-customs-recovery.css",
+  js: "src/js/eu-customs-recovery.js",
+};
+
+const escapeHtml = (value) =>
+  String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+
+export const buildEuLocalizedLanding = async () => {
+  const template = readFileSync(euLandingTemplate, "utf8");
+
+  euLandingLocales.forEach((locale) => {
+    const data = JSON.parse(
+      readFileSync(path.join("src", "i18n", locale, "landing.json"), "utf8"),
+    );
+    const html = template.replace(
+      /\{\{([\w.-]+)\}\}/g,
+      (match, key) => {
+        const value = key.split(".").reduce((current, part) => {
+          if (current === undefined || current === null) return undefined;
+          return current[part];
+        }, data);
+
+        if (value === undefined || value === null) {
+          throw new Error(`Missing landing translation "${key}" for "${locale}"`);
+        }
+
+        return escapeHtml(value);
+      },
+    );
+    const outputDirectory = path.join("dist", locale);
+
+    mkdirSync(outputDirectory, { recursive: true });
+    writeFileSync(path.join(outputDirectory, "eu-customs-recovery.html"), html);
+  });
+};
+
+export const copyEuLandingCss = async () => {
+  euLandingLocales.forEach((locale) => {
+    const outputDirectory = path.join("dist", locale);
+    mkdirSync(outputDirectory, { recursive: true });
+    copyFileSync(
+      euLandingAssets.css,
+      path.join(outputDirectory, path.basename(euLandingAssets.css)),
+    );
+  });
+};
+
+export const copyEuLandingJs = async () => {
+  euLandingLocales.forEach((locale) => {
+    const outputDirectory = path.join("dist", locale);
+    mkdirSync(outputDirectory, { recursive: true });
+    copyFileSync(
+      euLandingAssets.js,
+      path.join(outputDirectory, path.basename(euLandingAssets.js)),
+    );
+  });
+};
+
 // Task to copy
 export const copyCss = () => {
   return gulp
@@ -121,6 +198,12 @@ export const watchSpecificFiles = () => {
   gulp.watch(paths.assets.css, copyCss);
   gulp.watch(paths.assets.js, copyJs);
   gulp.watch(paths.assets.images, copyImages);
+  gulp.watch(
+    [euLandingTemplate, "src/i18n/{fr,de,it,es,pl}/landing.json"],
+    buildEuLocalizedLanding,
+  );
+  gulp.watch(euLandingAssets.css, copyEuLandingCss);
+  gulp.watch(euLandingAssets.js, copyEuLandingJs);
 };
 
 // Task to create a site map from the html files in the dist directory,
@@ -169,6 +252,9 @@ export default gulp.series(
   cleandist,
   gulp.parallel(
     buildSpecificHtml,
+    buildEuLocalizedLanding,
+    copyEuLandingCss,
+    copyEuLandingJs,
     copyCss,
     copyJs,
     copyImages,

@@ -22,17 +22,35 @@
     ]
   },
   "solutions": {
+    "heading": "Dwie procedury, jeden cel",
+    "intro": "Właściwa ścieżka zależy od przepływu towarów i momentu zapłaty należności celnych.",
     "rgr_title": "Procedura powrotnego przywozu (RGR) w UE",
     "rgr_desc": "Powrotnie przywoź zwracane towary na obszar Unii Europejskiej ze zwolnieniem z należności celnych dzięki pełnej zgodności dokumentacji.",
+    "rgr_kind": "Ulga przy ponownym przywozie",
     "drawback_title": "Zwrot należności celnych w UE",
-    "drawback_desc": "Uzyskaj oficjalny zwrot cła zapłaconego od towarów odrzuconych, wadliwych lub powrotnie wywiezionych poza UE."
+    "drawback_desc": "Uzyskaj oficjalny zwrot cła zapłaconego od towarów odrzuconych, wadliwych lub powrotnie wywiezionych poza UE.",
+    "drawback_kind": "Wniosek po zapłacie należności"
   },
   "form": {
     "title": "Oszacuj swoje oszczędności celne",
+    "intro": "Omów z naszym zespołem przepływy towarów i sprawdź, które procedury mogą mieć zastosowanie.",
     "name_label": "Imię i nazwisko",
     "email_label": "Służbowy adres e-mail",
     "company_label": "Firma / Sklep e-commerce",
     "message_label": "Roczny wolumen przesyłek lub zwrotów transgranicznych",
-    "submit_button": "Wyślij zapytanie"
+    "submit_button": "Skontaktuj się z zespołem"
+  },
+  "visualization": {
+    "heading": "Przykład odzyskiwania cła",
+    "range_label": "Dostosuj roczną kwotę zapłaconego cła",
+    "range_help": "Suwak zmienia wyłącznie wyświetlaną kwotę przykładową.",
+    "example_amount": "12 000 €",
+    "amount_label": "Zapłacone cło do weryfikacji",
+    "potential_label": "Kwota możliwa do odzyskania",
+    "potential_note": "Do potwierdzenia po sprawdzeniu kwalifikowalności",
+    "import_label": "Import",
+    "return_label": "Zwrot",
+    "disclaimer": "To wyłącznie przykład, a nie szacunek ani gwarancja zwrotu. Kwalifikowalność zależy od towarów, dokumentacji i procedury celnej.",
+    "trust_note": "Każdy przypadek zależy od towarów, dokumentacji i właściwej procedury."
   }
 }

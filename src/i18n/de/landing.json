@@ -22,17 +22,35 @@
     ]
   },
   "solutions": {
+    "heading": "Zwei Verfahren, ein Ziel",
+    "intro": "Welcher Weg passt, hängt vom Warenverkehr und dem Zeitpunkt der Zollzahlung ab.",
     "rgr_title": "Rückwarenregelung (RGR) in der EU",
     "rgr_desc": "Führen Sie retournierte Waren zollfrei in die Europäische Union wieder ein – mit lückenloser und prüfungssicherer Zolldokumentation.",
+    "rgr_kind": "Zollentlastung bei der Wiedereinfuhr",
     "drawback_title": "EU-Zollrückerstattung (Duty Drawback)",
-    "drawback_desc": "Fordern Sie bereits gezahlte Einfuhrzölle für abgelehnte, mangelhafte oder wiederausgeführte Waren offiziell zurück."
+    "drawback_desc": "Fordern Sie bereits gezahlte Einfuhrzölle für abgelehnte, mangelhafte oder wiederausgeführte Waren offiziell zurück.",
+    "drawback_kind": "Antrag nach Zahlung der Abgaben"
   },
   "form": {
     "title": "Zolleinsparpotenzial berechnen",
+    "intro": "Besprechen Sie Ihre Warenströme mit unserem Team und prüfen Sie mögliche Verfahren.",
     "name_label": "Vollständiger Name",
     "email_label": "Geschäftliche E-Mail-Adresse",
     "company_label": "Unternehmen / Online-Shop",
     "message_label": "Jährliches Versand- oder Retourenvolumen",
-    "submit_button": "Anfrage absenden"
+    "submit_button": "Team kontaktieren"
+  },
+  "visualization": {
+    "heading": "Beispiel zur Zollrückerstattung",
+    "range_label": "Jährlich gezahlte Zölle anpassen",
+    "range_help": "Der Regler ändert nur den angezeigten Beispielbetrag.",
+    "example_amount": "12.000 €",
+    "amount_label": "Gezahlte Zölle zur Prüfung",
+    "potential_label": "Mögliche Rückerstattung",
+    "potential_note": "Abhängig von der Anspruchsberechtigung",
+    "import_label": "Einfuhr",
+    "return_label": "Rücksendung",
+    "disclaimer": "Nur ein Beispiel, keine Rückerstattungsschätzung oder -zusage. Die Anspruchsberechtigung hängt von den Waren, den Nachweisen und dem Zollverfahren ab.",
+    "trust_note": "Jeder Fall hängt von den Waren, den Nachweisen und dem anwendbaren Verfahren ab."
   }
 }

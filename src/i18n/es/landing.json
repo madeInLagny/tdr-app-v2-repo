@@ -22,17 +22,35 @@
     ]
   },
   "solutions": {
+    "heading": "Dos procedimientos, un mismo objetivo",
+    "intro": "La vía adecuada depende del recorrido de las mercancías y del momento en que se abonan los derechos.",
     "rgr_title": "Régimen de mercancías de retorno (RGR) en la UE",
     "rgr_desc": "Reimporte mercancías devueltas en la Unión Europea con exención de derechos de aduana mediante una gestión documental conforme.",
+    "rgr_kind": "Exención al reimportar",
     "drawback_title": "Devolución de derechos de aduana en la UE",
-    "drawback_desc": "Solicite el reembolso oficial de los aranceles pagados por mercancías rechazadas, defectuosas o reexportadas."
+    "drawback_desc": "Solicite el reembolso oficial de los aranceles pagados por mercancías rechazadas, defectuosas o reexportadas.",
+    "drawback_kind": "Solicitud tras el pago de los derechos"
   },
   "form": {
     "title": "Evalúe su ahorro aduanero",
+    "intro": "Comparta sus flujos comerciales con nuestro equipo para analizar qué procedimientos podrían aplicarse.",
     "name_label": "Nombre completo",
     "email_label": "Correo electrónico corporativo",
     "company_label": "Empresa / Tienda online",
     "message_label": "Volumen anual de envíos o devoluciones internacionales",
-    "submit_button": "Enviar consulta"
+    "submit_button": "Contactar con el equipo"
+  },
+  "visualization": {
+    "heading": "Ejemplo de recuperación de derechos",
+    "range_label": "Ajuste los derechos abonados al año",
+    "range_help": "El control solo cambia el importe ilustrativo mostrado.",
+    "example_amount": "12.000 €",
+    "amount_label": "Derechos abonados que se analizarán",
+    "potential_label": "Importe recuperable",
+    "potential_note": "Sujeto a comprobar su elegibilidad",
+    "import_label": "Importación",
+    "return_label": "Devolución",
+    "disclaimer": "Solo es un ejemplo; no constituye una estimación ni una garantía de reembolso. La elegibilidad depende de las mercancías, la documentación y el procedimiento aduanero.",
+    "trust_note": "Cada caso depende de las mercancías, la documentación y el procedimiento aplicable."
   }
 }
