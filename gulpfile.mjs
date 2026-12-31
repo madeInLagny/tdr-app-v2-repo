@@ -37,7 +37,8 @@ const paths = {
 // Function to dynamically determine available locales
 const getLocales = () => {
   const locales = readdirSync(path.join("src", "i18n")).filter((file) =>
-    statSync(path.join("src", "i18n", file)).isDirectory(),
+    statSync(path.join("src", "i18n", file)).isDirectory() &&
+    readdirSync(path.join("src", "i18n", file)).includes("index.json"),
   );
   return locales;
 };
@@ -80,7 +81,13 @@ export const buildSpecificHtml = () => {
     .pipe(gulp.dest("dist/tdr-app-v2-en"));
 };
 
-const euLandingLocales = ["fr", "de", "it", "es", "pl"];
+const euLandingLocales = [
+  { source: "tdr-app-v2-fr", destination: "fr" },
+  { source: "tdr-app-v2-de", destination: "de" },
+  { source: "tdr-app-v2-it", destination: "it" },
+  { source: "tdr-app-v2-es", destination: "es" },
+  { source: "tdr-app-v2-pl", destination: "pl" },
+];
 const euLandingTemplate = "src/pages/eu-customs-recovery.html";
 const euLandingAssets = {
   css: "src/css/custom/eu-customs-recovery.css",
@@ -98,9 +105,9 @@ const escapeHtml = (value) =>
 export const buildEuLocalizedLanding = async () => {
   const template = readFileSync(euLandingTemplate, "utf8");
 
-  euLandingLocales.forEach((locale) => {
+  euLandingLocales.forEach(({ source, destination }) => {
     const data = JSON.parse(
-      readFileSync(path.join("src", "i18n", locale, "landing.json"), "utf8"),
+      readFileSync(path.join("src", "i18n", source, "landing.json"), "utf8"),
     );
     const html = template.replace(
       /\{\{([\w.-]+)\}\}/g,
@@ -111,13 +118,13 @@ export const buildEuLocalizedLanding = async () => {
         }, data);
 
         if (value === undefined || value === null) {
-          throw new Error(`Missing landing translation "${key}" for "${locale}"`);
+          throw new Error(`Missing landing translation "${key}" for "${source}"`);
         }
 
         return escapeHtml(value);
       },
     );
-    const outputDirectory = path.join("dist", locale);
+    const outputDirectory = path.join("dist", destination);
 
     mkdirSync(outputDirectory, { recursive: true });
     writeFileSync(path.join(outputDirectory, "eu-customs-recovery.html"), html);
@@ -125,8 +132,8 @@ export const buildEuLocalizedLanding = async () => {
 };
 
 export const copyEuLandingCss = async () => {
-  euLandingLocales.forEach((locale) => {
-    const outputDirectory = path.join("dist", locale);
+  euLandingLocales.forEach(({ destination }) => {
+    const outputDirectory = path.join("dist", destination);
     mkdirSync(outputDirectory, { recursive: true });
     copyFileSync(
       euLandingAssets.css,
@@ -136,8 +143,8 @@ export const copyEuLandingCss = async () => {
 };
 
 export const copyEuLandingJs = async () => {
-  euLandingLocales.forEach((locale) => {
-    const outputDirectory = path.join("dist", locale);
+  euLandingLocales.forEach(({ destination }) => {
+    const outputDirectory = path.join("dist", destination);
     mkdirSync(outputDirectory, { recursive: true });
     copyFileSync(
       euLandingAssets.js,
@@ -199,7 +206,12 @@ export const watchSpecificFiles = () => {
   gulp.watch(paths.assets.js, copyJs);
   gulp.watch(paths.assets.images, copyImages);
   gulp.watch(
-    [euLandingTemplate, "src/i18n/{fr,de,it,es,pl}/landing.json"],
+    [
+      euLandingTemplate,
+      ...euLandingLocales.map(
+        ({ source }) => `src/i18n/${source}/landing.json`,
+      ),
+    ],
     buildEuLocalizedLanding,
   );
   gulp.watch(euLandingAssets.css, copyEuLandingCss);
