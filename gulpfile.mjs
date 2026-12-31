@@ -20,7 +20,7 @@ const paths = {
   specificHtml: [
     "src/pages/**/*.html",
     "!src/pages/pagesInDev/*.html",
-    "!src/pages/eu-customs-recovery.html",
+    "!src/pages/customs-recovery.html",
   ],
   i18n: "src/i18n/tdr-app-v2-en/**/",
   blocks: "src/blocks/",
@@ -41,21 +41,6 @@ const getLocales = () => {
     readdirSync(path.join("src", "i18n", file)).includes("index.json"),
   );
   return locales;
-};
-
-// Task to clean dist folder
-
-const cleandist = () => {
-  return deleteAsync([
-    "dist/tdr-app-v2-en/*.html",
-    "dist/tdr-app-v2-en/*.md",
-    "dist/tdr-app-v2-en/css",
-    "dist/tdr-app-v2-en/js",
-    "dist/tdr-app-v2-en/images",
-    // here we use a globbing pattern to match everything inside the `mobile` folder
-    // we don't want to clean this file though so we negate the pattern
-    /* "!dist/mobile/deploy.json", */
-  ]);
 };
 
 // Task to process and localize the specific HTML files
@@ -83,11 +68,11 @@ export const buildSpecificHtml = () => {
 
 const hreflangGroups = {
   europe: [
-    ["fr", "https://fr.tradedutyrefund.com/eu-customs-recovery.html"],
-    ["de", "https://de.tradedutyrefund.com/eu-customs-recovery.html"],
-    ["it", "https://it.tradedutyrefund.com/eu-customs-recovery.html"],
-    ["es", "https://es.tradedutyrefund.com/eu-customs-recovery.html"],
-    ["pl", "https://pl.tradedutyrefund.com/eu-customs-recovery.html"],
+    ["fr", "https://fr.tradedutyrefund.com/customs-recovery.html"],
+    ["de", "https://de.tradedutyrefund.com/customs-recovery.html"],
+    ["it", "https://it.tradedutyrefund.com/customs-recovery.html"],
+    ["es", "https://es.tradedutyrefund.com/customs-recovery.html"],
+    ["pl", "https://pl.tradedutyrefund.com/customs-recovery.html"],
   ],
   china: [["zh-CN", "https://zh.tradedutyrefund.com/index.html"]],
   india: [
@@ -99,65 +84,86 @@ const hreflangGroups = {
 const localizedLandingLocales = [
   {
     source: "tdr-app-v2-fr",
-    destination: "fr",
-    filename: "eu-customs-recovery.html",
-    canonicalUrl: "https://fr.tradedutyrefund.com/eu-customs-recovery.html",
+    legacyDestination: "fr",
+    filename: "customs-recovery.html",
+    canonicalUrl: "https://fr.tradedutyrefund.com/customs-recovery.html",
     hreflangGroup: "europe",
   },
   {
     source: "tdr-app-v2-de",
-    destination: "de",
-    filename: "eu-customs-recovery.html",
-    canonicalUrl: "https://de.tradedutyrefund.com/eu-customs-recovery.html",
+    legacyDestination: "de",
+    filename: "customs-recovery.html",
+    canonicalUrl: "https://de.tradedutyrefund.com/customs-recovery.html",
     hreflangGroup: "europe",
   },
   {
     source: "tdr-app-v2-it",
-    destination: "it",
-    filename: "eu-customs-recovery.html",
-    canonicalUrl: "https://it.tradedutyrefund.com/eu-customs-recovery.html",
+    legacyDestination: "it",
+    filename: "customs-recovery.html",
+    canonicalUrl: "https://it.tradedutyrefund.com/customs-recovery.html",
     hreflangGroup: "europe",
   },
   {
     source: "tdr-app-v2-es",
-    destination: "es",
-    filename: "eu-customs-recovery.html",
-    canonicalUrl: "https://es.tradedutyrefund.com/eu-customs-recovery.html",
+    legacyDestination: "es",
+    filename: "customs-recovery.html",
+    canonicalUrl: "https://es.tradedutyrefund.com/customs-recovery.html",
     hreflangGroup: "europe",
   },
   {
     source: "tdr-app-v2-pl",
-    destination: "pl",
-    filename: "eu-customs-recovery.html",
-    canonicalUrl: "https://pl.tradedutyrefund.com/eu-customs-recovery.html",
+    legacyDestination: "pl",
+    filename: "customs-recovery.html",
+    canonicalUrl: "https://pl.tradedutyrefund.com/customs-recovery.html",
     hreflangGroup: "europe",
   },
   {
     source: "tdr-app-v2-zh",
-    destination: "zh",
+    legacyDestination: "zh",
     filename: "index.html",
     canonicalUrl: "https://zh.tradedutyrefund.com/index.html",
     hreflangGroup: "china",
   },
   {
     source: "tdr-app-v2-en-in",
-    destination: "in",
+    legacyDestination: "in",
     filename: "index.html",
     canonicalUrl: "https://in.tradedutyrefund.com/index.html",
     hreflangGroup: "india",
   },
   {
     source: "tdr-app-v2-hi",
-    destination: "hi",
+    legacyDestination: "hi",
     filename: "index.html",
     canonicalUrl: "https://hi.tradedutyrefund.com/index.html",
     hreflangGroup: "india",
   },
 ];
-const euLandingTemplate = "src/pages/eu-customs-recovery.html";
-const euLandingAssets = {
-  css: "src/css/custom/eu-customs-recovery.css",
-  js: "src/js/eu-customs-recovery.js",
+const getLandingOutputDirectories = ({ source }) => [path.join("dist", source)];
+
+// Task to clean generated site and localized landing outputs
+const cleandist = () => {
+  const localizedLandingFiles = localizedLandingLocales.flatMap(
+    ({ source, legacyDestination }) =>
+      [legacyDestination, source].flatMap((directory) =>
+        ["html", "css", "js"].map((extension) => `dist/${directory}/*.${extension}`),
+      ),
+  );
+
+  return deleteAsync([
+    "dist/tdr-app-v2-en/*.html",
+    "dist/tdr-app-v2-en/*.md",
+    "dist/tdr-app-v2-en/css",
+    "dist/tdr-app-v2-en/js",
+    "dist/tdr-app-v2-en/images",
+    ...localizedLandingFiles,
+  ]);
+};
+
+const localizedLandingTemplate = "src/pages/customs-recovery.html";
+const localizedLandingAssets = {
+  css: "src/css/custom/customs-recovery.css",
+  js: "src/js/customs-recovery.js",
 };
 const renderHreflangs = (group) =>
   group
@@ -344,70 +350,69 @@ const renderSolutions = (solutions, source) => {
 };
 
 export const buildLocalizedLanding = async () => {
-  const template = readFileSync(euLandingTemplate, "utf8");
+  const template = readFileSync(localizedLandingTemplate, "utf8");
 
   localizedLandingLocales.forEach(
-    ({ source, destination, filename, canonicalUrl, hreflangGroup }) => {
-    const data = JSON.parse(
-      readFileSync(path.join("src", "i18n", source, "landing.json"), "utf8"),
-    );
-    const renderData = {
-      ...data,
-      generated: {
-        canonicalUrl,
-        hreflang: renderHreflangs(hreflangGroups[hreflangGroup]),
-        caseStudy: renderCaseStudy(data.case_study, source),
-        solutions: renderSolutions(data.solutions, source),
-      },
-    };
-    const html = template.replace(
-      /\{\{([\w.-]+)\}\}/g,
-      (match, key) => {
-        const value = key.split(".").reduce((current, part) => {
-          if (current === undefined || current === null) return undefined;
-          return current[part];
-        }, renderData);
+    ({ source, filename, canonicalUrl, hreflangGroup }) => {
+      const data = JSON.parse(
+        readFileSync(path.join("src", "i18n", source, "landing.json"), "utf8"),
+      );
+      const renderData = {
+        ...data,
+        generated: {
+          canonicalUrl,
+          hreflang: renderHreflangs(hreflangGroups[hreflangGroup]),
+          caseStudy: renderCaseStudy(data.case_study, source),
+          solutions: renderSolutions(data.solutions, source),
+        },
+      };
+      const html = template.replace(
+        /\{\{([\w.-]+)\}\}/g,
+        (match, key) => {
+          const value = key.split(".").reduce((current, part) => {
+            if (current === undefined || current === null) return undefined;
+            return current[part];
+          }, renderData);
 
-        if (value === undefined || value === null) {
-          throw new Error(`Missing landing translation "${key}" for "${source}"`);
-        }
+          if (value === undefined || value === null) {
+            throw new Error(`Missing landing translation "${key}" for "${source}"`);
+          }
 
-        return rawLandingMarkupKeys.has(key) ? value : escapeHtml(value);
-      },
-    );
-    const outputDirectory = path.join("dist", destination);
+          return rawLandingMarkupKeys.has(key) ? value : escapeHtml(value);
+        },
+      );
 
-    mkdirSync(outputDirectory, { recursive: true });
-    writeFileSync(path.join(outputDirectory, filename), html);
+      getLandingOutputDirectories({ source }).forEach((outputDirectory) => {
+        mkdirSync(outputDirectory, { recursive: true });
+        writeFileSync(path.join(outputDirectory, filename), html);
+      });
     },
   );
 };
 
 export const copyLocalizedLandingCss = async () => {
-  localizedLandingLocales.forEach(({ destination }) => {
-    const outputDirectory = path.join("dist", destination);
-    mkdirSync(outputDirectory, { recursive: true });
-    copyFileSync(
-      euLandingAssets.css,
-      path.join(outputDirectory, path.basename(euLandingAssets.css)),
-    );
+  localizedLandingLocales.forEach((locale) => {
+    getLandingOutputDirectories(locale).forEach((outputDirectory) => {
+      mkdirSync(outputDirectory, { recursive: true });
+      copyFileSync(
+        localizedLandingAssets.css,
+        path.join(outputDirectory, path.basename(localizedLandingAssets.css)),
+      );
+    });
   });
 };
 
 export const copyLocalizedLandingJs = async () => {
-  localizedLandingLocales.forEach(({ destination }) => {
-    const outputDirectory = path.join("dist", destination);
-    mkdirSync(outputDirectory, { recursive: true });
-    copyFileSync(
-      euLandingAssets.js,
-      path.join(outputDirectory, path.basename(euLandingAssets.js)),
-    );
+  localizedLandingLocales.forEach((locale) => {
+    getLandingOutputDirectories(locale).forEach((outputDirectory) => {
+      mkdirSync(outputDirectory, { recursive: true });
+      copyFileSync(
+        localizedLandingAssets.js,
+        path.join(outputDirectory, path.basename(localizedLandingAssets.js)),
+      );
+    });
   });
 };
-
-export const buildEuLocalizedLanding = buildLocalizedLanding;
-export const copyEuLandingCss = copyLocalizedLandingCss;
-export const copyEuLandingJs = copyLocalizedLandingJs;
 
 // Task to copy
 export const copyCss = () => {
@@ -463,15 +468,15 @@ export const watchSpecificFiles = () => {
   gulp.watch(paths.assets.images, copyImages);
   gulp.watch(
     [
-      euLandingTemplate,
+      localizedLandingTemplate,
       ...localizedLandingLocales.map(
         ({ source }) => `src/i18n/${source}/landing.json`,
       ),
     ],
     buildLocalizedLanding,
   );
-  gulp.watch(euLandingAssets.css, copyLocalizedLandingCss);
-  gulp.watch(euLandingAssets.js, copyLocalizedLandingJs);
+  gulp.watch(localizedLandingAssets.css, copyLocalizedLandingCss);
+  gulp.watch(localizedLandingAssets.js, copyLocalizedLandingJs);
 };
 
 // Task to create a site map from the html files in the dist directory,

@@ -45,8 +45,8 @@
     "title": "Ne laissez plus les retours internationaux détruire vos marges",
     "subtitle": "Exemple concret d'un pull en laine (valeur 300 €) fabriqué au Vietnam et importé en Union Européenne. L'article est vendu en ligne à des consommateurs UK et US, puis renvoyé sans avoir été utilisé. Découvrez les frais auxquels le vendeur est exposé et l'économie substantielle que TDR lui apporte.",
     "tabs": {
-      "us": "🇺🇸 Retour depuis les États-Unis",
-      "uk": "🇬🇧 Retour depuis le Royaume-Uni"
+      "us": "Retour depuis les États-Unis",
+      "uk": "Retour depuis le Royaume-Uni"
     },
     "us_scenario": {
       "step1": {

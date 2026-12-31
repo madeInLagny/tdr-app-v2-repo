@@ -45,9 +45,9 @@
     "title": "A returned wool jumper should not mean lost customs duties.",
     "subtitle": "A worked example for a wool jumper valued at €300, made in India and sold online to consumers in the US, UK or EU before being returned unused. The figures show the duties and import taxes that may be recoverable.",
     "tabs": {
-      "us": "🇺🇸 Return from the US",
-      "uk": "🇬🇧 Return from the UK",
-      "eu": "🇪🇺 Return from the EU"
+      "us": "Return from the US",
+      "uk": "Return from the UK",
+      "eu": "Return from the EU"
     },
     "us_scenario": {
       "title": "US Duty Drawback (US CBP)",

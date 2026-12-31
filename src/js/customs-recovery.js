@@ -1,4 +1,20 @@
 (() => {
+  const takeaways = document.querySelector(".takeaways");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (takeaways && !prefersReducedMotion && "IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        takeaways.classList.add("is-revealed");
+        revealObserver.disconnect();
+      },
+      { threshold: 0.2 },
+    );
+
+    revealObserver.observe(takeaways);
+  }
+
   const tabs = Array.from(document.querySelectorAll("[data-case-tab]"));
   const panels = Array.from(document.querySelectorAll("[data-case-panel]"));
 

@@ -45,8 +45,8 @@
     "title": "Nie pozwól, by międzynarodowe zwroty obniżały Twoje marże",
     "subtitle": "Konkretny przykład wełnianego swetra (wartość 300 €) wyprodukowanego w Wietnamie i zaimportowanego do Unii Europejskiej. Produkt jest sprzedawany online konsumentom w Wielkiej Brytanii i USA, a następnie zwracany w stanie nieużywanym. Poznaj koszty, na jakie narażony jest sprzedawca, oraz znaczące oszczędności, jakie zapewnia TDR.",
     "tabs": {
-      "us": "🇺🇸 Zwrot ze Stanów Zjednoczonych",
-      "uk": "🇬🇧 Zwrot z Wielkiej Brytanii"
+      "us": "Zwrot ze Stanów Zjednoczonych",
+      "uk": "Zwrot z Wielkiej Brytanii"
     },
     "us_scenario": {
       "step1": {

@@ -45,8 +45,8 @@
     "title": "No permita que las devoluciones internacionales reduzcan sus márgenes",
     "subtitle": "Ejemplo concreto de un jersey de lana (valor: 300 €) fabricado en Vietnam e importado en la Unión Europea. El artículo se vende en línea a consumidores del Reino Unido y Estados Unidos, y posteriormente se devuelve sin haber sido utilizado. Descubra los costes a los que se expone el vendedor y el ahorro sustancial que TDR le aporta.",
     "tabs": {
-      "us": "🇺🇸 Devolución desde Estados Unidos",
-      "uk": "🇬🇧 Devolución desde el Reino Unido"
+      "us": "Devolución desde Estados Unidos",
+      "uk": "Devolución desde el Reino Unido"
     },
     "us_scenario": {
       "step1": {

@@ -45,8 +45,8 @@
     "title": "Lassen Sie internationale Retouren Ihre Margen nicht länger belasten",
     "subtitle": "Praxisbeispiel eines Wollpullovers (Wert: 300 €), der in Vietnam hergestellt und in die Europäische Union eingeführt wurde. Der Artikel wird online an Verbraucher in Großbritannien und den USA verkauft und anschließend unbenutzt zurückgesendet. Entdecken Sie die Abgaben, denen der Händler ausgesetzt ist, und die erhebliche Ersparnis durch TDR.",
     "tabs": {
-      "us": "🇺🇸 Retoure aus den USA",
-      "uk": "🇬🇧 Retoure aus dem Vereinigten Königreich"
+      "us": "Retoure aus den USA",
+      "uk": "Retoure aus dem Vereinigten Königreich"
     },
     "us_scenario": {
       "step1": {
